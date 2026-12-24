@@ -1,0 +1,37 @@
+name: Daily Morning News Fetcher
+
+on:
+  schedule:
+    # 每天 UTC 23:17（东京时间 08:17 / 北京时间 07:17），为 09:30 简报留足 1 小时以上缓冲
+    - cron: '17 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run 64-source news fetcher
+        run: python3 fetch_news.py
+
+      - name: Commit and push daily_raw_news.md
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daily_raw_news.md last_run.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update daily_raw_news.md ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          else
+            echo "No changes to commit."
+          fi
