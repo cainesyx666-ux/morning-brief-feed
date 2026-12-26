@@ -1,7 +1,10 @@
-# 每日原始新闻汇总（抓取时间：2026-12-25 12:10:16 JST）
-- 检索起点（UTC）：2026-12-24 08:48:39 UTC
-- 来源总数：64，成功获取条目来源数：58
+# 每日原始新闻汇总（抓取时间：2026-12-26 12:04:05 JST）
+- 检索起点（UTC）：2026-12-25 02:10:16 UTC
+- 来源总数：64，成功获取条目来源数：47
 - 启用云端备用索引（Google News RSS）来源：财联社, Le Grand Continent（大欧洲大陆）
+
+## 不可用或抓取失败来源
+- **Inside Defense**（新增第一部分（美媒与防务/海事/网安））：https://insidedefense.com/rss.xml -> HTTP Error 403: Forbidden
 
 ## 第一部分
 ### 晚点LatePost
@@ -36,1009 +39,918 @@
 - [Promotion](https://promote.caixin.com/m/)
 
 ### The Verge
-- **标题**：[Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update)
-  - **记者名**：Dominic Preston | 2026-12-24T16:13:17+00:00
-  - **摘要**：Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a "rebirth" for the poorly received hardware. OS3 - which it calls an "agentic operating system" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septemb…
-- **标题**：[Aqara’s feature-rich smart thermostat is 25 percent off for today only](https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale)
-  - **记者名**：Sheena Vasani | 2026-12-24T15:07:42+00:00
-  - **摘要**：If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-ti…
-- **标题**：[Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)
-  - **记者名**：Dominic Preston | 2026-12-24T13:08:03+00:00
-  - **摘要**：An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that "we're benefitting from their content without sharing the benefits($$)." A vari…
-- **标题**：[Meta ordered to stop selling smart glasses in the Netherlands](https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands)
-  - **记者名**：Dominic Preston | 2026-12-24T12:34:55+00:00
-  - **摘要**：A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to i…
-- **标题**：[The FCC is retroactively banning ‘DJI white-label’ products](https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban)
-  - **记者名**：Dominic Preston | 2026-12-24T11:37:36+00:00
-  - **摘要**：The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls "DJI white-label entities," including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other compa…
-- **标题**：[OpenAI resumes testing model that wrote poetry and held a wedding](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident)
-  - **记者名**：Dominic Preston | 2026-12-24T10:50:37+00:00
-  - **摘要**：OpenAI says it is once again testing its experimental EIM-1 model "under more restrictive conditions." The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a "daughter." Op…
+- **标题**：[Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)
+  - **记者名**：Elizabeth Lopatto | 2026-12-26T02:00:37+00:00
+  - **摘要**：It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]
 
 ### SCMP（付费墙：仅报标题）
+- [‘I see it as a failure’: record-breaking runner has unfinished business in Nepal](https://www.scmp.com/news/hong-kong/society/article/3379367/i-see-it-failure-record-breaking-runner-has-unfinished-business-nepal)
+- [Malaysia in 2026: how Anwar’s allies turned rivals and put his government to the test](https://www.scmp.com/week-asia/politics/article/3379318/malaysia-2026-how-anwars-allies-turned-rivals-and-put-his-government-test)
+- [Members of ‘drinking club with a running problem’ dash for charity in Hong Kong](https://www.scmp.com/news/hong-kong/society/article/3379331/members-drinking-club-running-problem-dash-charity-hong-kong)
+- [Ukraine’s Kyiv hit by missiles after Christmas ceasefire ends, mayor says](https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says)
+- [China vet treats lions, bears in ‘real-life Zootopia’ clinic, exposing wildlife vet shortage](https://www.scmp.com/news/people-culture/trending-china/article/3379369/china-vet-treats-lions-bears-real-life-zootopia-clinic-exposing-wildlife-vet-shortage)
+- [Why Hong Kong-based expats are looking to build up overseas property portfolios](https://www.scmp.com/business/article/3379304/why-hong-kong-based-expats-are-looking-build-overseas-property-portfolios)
+- [North Korea’s Kim opens ski resort, hails it as mark of ‘civilised life’](https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life)
+- [Revived Trump-Xi bromance caps a year of showman diplomacy](https://www.scmp.com/opinion/china-opinion/article/3379003/revived-trump-xi-bromance-caps-year-showman-diplomacy)
+- [Why young Hongkongers are hiking hundreds of kilometres on the Camino de Santiago](https://www.scmp.com/news/hong-kong/society/article/3379368/why-young-hongkongers-are-hiking-hundreds-kilometres-camino-de-santiago)
+- [China ramps up studies of Goguryeo and Balhae kingdoms amid ‘cultural security’ push](https://www.scmp.com/news/china/diplomacy/article/3379343/china-ramps-studies-goguryeo-and-balhae-kingdoms-amid-cultural-security-push)
+- [AirAsia hinted the worst was over. A day later it cut 250 jobs](https://www.scmp.com/week-asia/economics/article/3379082/airasia-hinted-worst-was-over-day-later-it-cut-250-jobs)
+- [Stampede at Christmas charity event in Nigeria leaves at least 19 dead](https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead)
+- [King Charles warns AI must not eclipse humanity in Christmas message](https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message)
+- [Bangladesh ex-PM Hasina plans to return on Monday from India, her party says](https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says)
+- [Can China-Russia ties survive a shifting balance of power?](https://www.scmp.com/news/china/diplomacy/article/3379356/can-china-russia-ties-survive-shifting-balance-power)
+- [Hong Kong’s catering sector set to earn HK$670m over Christmas Eve, Christmas Day](https://www.scmp.com/news/hong-kong/society/article/3379364/hong-kongs-catering-sector-set-earn-hk670m-over-christmas-eve-christmas-day)
+- [US-China AI rivalry spreads to training data as American suppliers exit market](https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market)
+- [Finland says downed unmanned object likely Russian missile, unlikely deliberate](https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate)
+- [Beyond Beijing: why so many world leaders went to China’s industrial hubs in 2026](https://www.scmp.com/news/china/diplomacy/article/3379321/beyond-beijing-why-so-many-world-leaders-went-chinas-industrial-hubs-2026)
+- [Boy, 11, in intensive care with flu-linked brain infection despite vaccination](https://www.scmp.com/news/hong-kong/health-environment/article/3379359/boy-11-intensive-care-flu-linked-brain-infection-despite-vaccination)
+- [The North Koreans risking their lives to flee to South Korea by shortest way](https://www.scmp.com/news/asia/east-asia/article/3379358/north-koreans-risking-their-lives-flee-south-korea-shortest-way)
+- [Trump questions suspected Russian sabotage behind Serbia blasts](https://www.scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts)
+- [China woman cares for 100 ‘family’ animals at derelict zoo costing US$45,000 a year to run](https://www.scmp.com/news/people-culture/trending-china/article/3379348/china-woman-cares-100-family-animals-derelict-zoo-costing-us45000-year-run)
+- [Hong Kong stresses charging piles are safe after EV emits smoke in Fanling](https://www.scmp.com/news/hong-kong/society/article/3379352/hong-kong-stresses-charging-piles-are-safe-after-ev-emits-smoke-fanling)
+- [China rebuts ‘economic winter’ narrative, defends full-year growth performance](https://www.scmp.com/economy/china-economy/article/3379350/china-rebuts-economic-winter-narrative-defends-full-year-growth-performance)
+- [How China’s military spent the past year gearing up for its key 2027 target](https://www.scmp.com/news/china/military/article/3379340/how-chinas-military-spent-past-year-gearing-its-key-2027-target)
+- [As Singapore’s Orchard Road lights up Christmas, can it remain a shopping haven?](https://www.scmp.com/week-asia/lifestyle-culture/article/3379289/singapores-orchard-road-lights-christmas-can-it-remain-shopping-haven)
+- [Hong Kong shivers on Christmas Day as cold weather warning issued](https://www.scmp.com/news/hong-kong/health-environment/article/3379346/hong-kong-shivers-christmas-day-cold-weather-warning-issued)
+- [Insurer AIA files police report over alleged dark web sale of 3m customers’ data](https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379338/insurer-aia-files-police-report-over-alleged-dark-web-sale-3m-customers-data)
+- [Missing man, 76, found dead on Lion Rock after 8-day search](https://www.scmp.com/news/hong-kong/article/3379341/missing-man-76-found-dead-lion-rock-after-8-day-search)
+- [Stealth-ready? China’s Shandong appears to have left dry dock after a year-long overhaul](https://www.scmp.com/news/china/military/article/3379329/stealth-ready-chinas-shandong-appears-have-left-dry-dock-after-year-long-overhaul)
+- [Singapore-bound traveller leaves US$190,000 at Vietnam airport – and gets it all back](https://www.scmp.com/week-asia/lifestyle-culture/article/3379332/singapore-bound-traveller-leaves-us190000-vietnam-airport-and-gets-it-all-back)
+- [South Korea flags suspected AI hack that exposed data of 860,000 travellers](https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers)
+- [550 no-shows at Po Pin Chau as Hong Kong’s booking ban begins on Christmas Day](https://www.scmp.com/news/hong-kong/society/article/3379328/hong-kong-hikers-welcome-po-pin-chau-no-show-ban-urge-weather-flexibility)
+- [From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week](https://www.scmp.com/business/banking-finance/article/3379324/citadel-ceos-donation-cyberattacks-5-figures-investors-are-watching-week)
+- [‘Unassailable’: how Thai PM Anutin survived a turbulent first year in power](https://www.scmp.com/week-asia/people/article/3379307/unassailable-how-thai-pm-anutin-survived-turbulent-first-year-power)
+- [Hongkongers make more than 1.2 million outbound trips as Christmas rush starts](https://www.scmp.com/news/hong-kong/society/article/3379327/hongkongers-make-more-800000-outbound-trips-christmas-rush-starts)
+- [Malaysia’s Johari shrugs off Umno membership dispute, holds firm on cabinet role](https://www.scmp.com/week-asia/politics/article/3379323/malaysias-johari-shrugs-umno-membership-dispute-holds-firm-cabinet-role)
+- [Chinese Princeton student freed; Christmas in Hong Kong: SCMP’s 7 highlights](https://www.scmp.com/news/world/article/3379319/chinese-princeton-student-freed-christmas-hong-kong-scmps-7-highlights)
+- [What summer? Sydney shivers through chilliest Christmas in years](https://www.scmp.com/news/asia/australasia/article/3379317/what-summer-sydney-shivers-through-chilliest-christmas-years)
+- [Tai Tong Riding Club takes in 4 horses from Hong Kong stable facing closure](https://www.scmp.com/news/hong-kong/society/article/3379313/tai-tong-riding-club-takes-4-horses-hong-kong-stable-facing-closure)
+- [Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair](https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair)
+- [Hong Kong’s IPO wave spreads the wealth as donations to HKEX charity foundation surge](https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge)
+- [‘Deterrence’: Japan to pay record US$10 billion to host US forces](https://www.scmp.com/news/asia/east-asia/article/3379310/deterrence-japan-pay-record-us10-billion-host-us-forces)
+- [Trump signals selective China chip curbs, Beijing vows to retaliate](https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits)
+- [Type 05 vehicles: the PLA’s armoured vanguard in a Taiwan attack?](https://www.scmp.com/news/china/military/article/3379303/type-05-vehicles-plas-armoured-vanguard-taiwan-attack)
+- [John Lee pledges better childcare support at Christmas event with young families](https://www.scmp.com/news/hong-kong/society/article/3379306/john-lee-pledges-better-childcare-support-christmas-event-young-families)
+- [China’s quest to close AI and tech gaps with US – and how far it has come in 2026](https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026)
+- [5,000 people take to the streets in 1981 Hong Kong Christmas riot – SCMP archive](https://www.scmp.com/news/hong-kong/society/article/3378418/5000-people-take-streets-1981-hong-kong-christmas-riot-scmp-archive)
 - [Tencent restructures Hunyuan AI team amid ‘life and death’ race: source](https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source)
-- [Why health insurance still leaves Filipinos and Indonesians with hefty medical bills](https://www.scmp.com/week-asia/health-environment/article/3379281/why-health-insurance-still-leaves-filipinos-and-indonesians-hefty-medical-bills)
-- [Study estimates Venezuela twin quakes killed 5 times more than official toll](https://www.scmp.com/news/world/americas/article/3379300/study-estimates-venezuela-twin-quakes-killed-5-times-more-official-toll)
-- [Lavish China dowry of 5 flats, 2 cars, 3kg gold, US$300,000 cash sparks hilarity online](https://www.scmp.com/news/people-culture/trending-china/article/3379299/lavish-china-dowry-5-flats-2-cars-3kg-gold-us300000-cash-sparks-hilarity-online)
-- [Argentina’s Milei bets on Trump ties to ‘recover’ Falklands from UK](https://www.scmp.com/news/world/americas/article/3379297/argentinas-milei-bets-trump-ties-recover-falklands-uk)
-- [How the wars of 2026 are reshaping China’s military strategy for the year ahead](https://www.scmp.com/news/china/military/article/3379249/how-wars-2026-are-reshaping-chinas-military-strategy-year-ahead)
-- [Hong Kong’s child protection reforms are a start, not the finish line](https://www.scmp.com/opinion/hong-kong-opinion/article/3378989/hong-kongs-child-protection-reforms-are-start-not-finish-line)
-- [Inspired by Korean trend, evangelical group brings ‘Jesus Birthday Market’ to Hong Kong](https://www.scmp.com/news/hong-kong/society/article/3379269/inspired-korean-trend-evangelical-group-brings-jesus-birthday-market-hong-kong)
-- [Why Japan’s nuclear submarine push stirs fears of underwater arms race in Northeast Asia](https://www.scmp.com/week-asia/politics/article/3379284/why-japans-nuclear-submarine-push-stirs-fears-underwater-arms-race-northeast-asia)
-- [Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world](https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world)
-- [US military to support deportation efforts with planes and National Guard, memos say](https://www.scmp.com/news/world/united-states-canada/article/3379295/us-military-support-deportation-efforts-planes-and-national-guard-memos-say)
-- [China must build up home-grown AI for ethnic minority languages: expert](https://www.scmp.com/news/china/diplomacy/article/3379217/china-must-build-home-grown-ai-ethnic-minority-languages-expert)
-- [Ukraine and Russia trade blame over violations as Christmas truce begins](https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins)
-- [Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’](https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures)
-- [Wretched weather in US prompts holiday travel chaos](https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos)
-- [Astronauts make Christmas Eve spacewalk to repair failed ISS cooling pump](https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump)
-- [PLA garrison in Hong Kong to welcome 4,000 visitors a day for handover anniversary](https://www.scmp.com/news/hong-kong/politics/article/3379290/pla-garrison-hong-kong-welcome-4000-visitors-day-handover-anniversary)
-- [‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled](https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled)
-- [Hydraulic system warning forces Hong Kong Airlines Sapporo flight to turn back](https://www.scmp.com/news/hong-kong/transport/article/3379288/hydraulic-system-warning-forces-hong-kong-airlines-sapporo-flight-turn-back)
-- [China unveils plans for key moon missions in 2027, including lander’s first flight](https://www.scmp.com/news/china/science/article/3379287/china-unveils-plans-key-moon-missions-2027-including-landers-first-flight)
-- [Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications](https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications)
-- [Dutch court orders Meta to halt smart glasses sales over privacy fears](https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears)
-- [Forget Christmas Eve? Chinese state media pushes Korean war victory date](https://www.scmp.com/news/china/politics/article/3379265/forget-christmas-eve-chinese-state-media-pushes-korean-war-victory-date)
-- [China protests to Japan after knifeman gets suspended jail term for embassy break-in](https://www.scmp.com/news/china/diplomacy/article/3379275/china-protests-japan-after-knifeman-who-broke-embassy-gets-suspended-jail-term)
-- [Are Hong Kong’s restaurants cooking up their best Christmas since Covid?](https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379271/are-hong-kongs-restaurants-cooking-their-best-christmas-covid)
-- [Is Israel bluffing over Gaza as it returns to a ‘shadow war’ with Iran?](https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran)
-- [Chinese woman mocked for building US$16,000 courtyard that looks like graveyard](https://www.scmp.com/news/people-culture/trending-china/article/3379277/chinese-woman-mocked-building-us16000-courtyard-looks-graveyard)
-- [Police arrest 119 over scams totalling HK$120m, including fake concert tickets](https://www.scmp.com/news/hong-kong/law-and-crime/article/3379273/police-arrest-119-over-scams-totalling-hk120m-including-fake-concert-tickets)
-- [Christmas charity street fair blends fundraising with community placemaking](https://www.scmp.com/news/hong-kong/society/article/3379272/christmas-charity-street-fair-blends-fundraising-community-placemaking)
-- [Singapore’s 2026 viral highlights: minister’s Dear You slip, haze row and AI risks](https://www.scmp.com/week-asia/politics/article/3379185/singapores-2026-viral-highlights-ministers-dear-you-slip-haze-row-and-ai-risks)
-- [Suicide bomber kills at least 27 at funeral in northwestern Pakistan](https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan)
-- [Suspected AI hack hits Singapore health group, 1.1m residents’ data exposed](https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed)
-- [China patrols near Sabina Shoal in push for routine presence in contested waters](https://www.scmp.com/news/china/diplomacy/article/3379263/china-patrols-near-sabina-shoal-push-routine-presence-contested-waters)
-- [Top court to review 4 legal issues in subversion case, rejects injustice claims](https://www.scmp.com/news/hong-kong/law-and-crime/article/3379259/top-court-review-4-legal-issues-subversion-case-rejects-injustice-claims)
-- [Component shortages stall China’s top DUV toolmaker as it lags far behind ASML: report](https://www.scmp.com/tech/tech-war/article/3379256/component-shortages-stall-chinas-top-duv-toolmaker-it-lags-far-behind-asml-report)
-- [Amid political instability, Malaysia’s military modernisation faces a resilience test](https://www.scmp.com/week-asia/politics/article/3379258/amid-political-instability-malaysias-military-modernisation-faces-resilience-test)
 
 ### Techmeme
-- **标题**：[Filing: Meta staff discussed how AI answers could hurt sites used for training; one said "we're benefitting from their content without sharing the benefits($$)" (Dominic Preston/The Verge)](https://www.techmeme.com/261224/p26#a261224p26)
-  - **记者名**：未署名 | 2026-12-25T01:20:00+00:00
-  - **摘要**：Dominic Preston / The Verge : Filing: Meta staff discussed how AI answers could hurt sites used for training; one said “we're benefitting from their content without sharing the benefits($$)” — An unredacted filing from Entrepreneur magazine's lawsuit reveals Meta knew the risk it posed to websites.﻿
-- **标题**：[METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)](https://www.techmeme.com/261224/p25#a261224p25)
-  - **记者名**：未署名 | 2026-12-24T22:35:01+00:00
-  - **摘要**：Ajeya Cotra / @ajeya_cotra : METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed — When I reflect on my experience leading the writing on this report, I have two feelings. First: this was the real…
-- **标题**：[SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)](https://www.techmeme.com/261224/p24#a261224p24)
-  - **记者名**：未署名 | 2026-12-24T20:30:01+00:00
-  - **摘要**：Greg Otto / CyberScoop : SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers — Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents…
-- **标题**：[Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)](https://www.techmeme.com/261224/p23#a261224p23)
-  - **记者名**：未署名 | 2026-12-24T19:55:10+00:00
-  - **摘要**：Benjamin Oreskes / New York Times : Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US — The law is one of the strictest in the country regulating the construction of data centers needed to…
-- **标题**：[The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via "Cyber Effects as a Service" (Dustin Volz/New York Times)](https://www.techmeme.com/261224/p22#a261224p22)
-  - **记者名**：未署名 | 2026-12-24T19:25:01+00:00
-  - **摘要**：Dustin Volz / New York Times : The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via “Cyber Effects as a Service” — A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationsh…
-- **标题**：[President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it "can cause lots of problems" (NBC News)](https://www.techmeme.com/261224/p21#a261224p21)
-  - **记者名**：未署名 | 2026-12-24T18:30:01+00:00
-  - **摘要**：NBC News : President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it “can cause lots of problems” — “I'm not going to do a veto,” the president told NBC News. — President Donald Trump on Thursday told NBC News that …
-- **标题**：[Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)](https://www.techmeme.com/261224/p20#a261224p20)
-  - **记者名**：未署名 | 2026-12-24T17:15:01+00:00
-  - **摘要**：The Hacker News : Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration — Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploit…
-- **标题**：[OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)](https://www.techmeme.com/261224/p19#a261224p19)
-  - **记者名**：未署名 | 2026-12-24T16:10:01+00:00
-  - **摘要**：Times of India : OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist — First photos of the AI wedding: OpenAI's agents tie the knot at a virtual lake — OpenAI has shared the wedding pictures o…
-- **标题**：[US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths (Ari Hawkins/Politico)](https://www.techmeme.com/261224/p18#a261224p18)
-  - **记者名**：未署名 | 2026-12-24T14:30:02+00:00
-  - **摘要**：Ari Hawkins / Politico : US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths — Lawmakers in both parties say they are already lining up even tougher chips bills for next year — a signal that neith…
-- **标题**：[Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)](https://www.techmeme.com/261224/p17#a261224p17)
-  - **记者名**：未署名 | 2026-12-24T13:30:00+00:00
-  - **摘要**：The Information : Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed — The executive who ran ByteDance's AI division until a leadership shakeup two weeks ago, Wu Yonghui, is leaving the comp…
-- **标题**：[A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters)](https://www.techmeme.com/261224/p16#a261224p16)
-  - **记者名**：未署名 | 2026-12-24T12:05:06+00:00
-  - **摘要**：Toby Sterling / Reuters : A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines — A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of its smart glasses in t…
-- **标题**：[OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)](https://www.techmeme.com/261224/p15#a261224p15)
-  - **记者名**：未署名 | 2026-12-24T11:30:01+00:00
-  - **摘要**：OpenAI : OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 — Update on December 23, 2026: We are sharing an interim update to our November report. The most significant update is to OpenAI EC…
-- **标题**：[Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have "substantially different creative writing styles" (Pangram)](https://www.techmeme.com/261224/p14#a261224p14)
-  - **记者名**：未署名 | 2026-12-24T11:10:01+00:00
-  - **摘要**：Pangram : Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have “substantially different creative writing styles” — Pangram 4.2 is an AI detection model released by Pangram Labs. Pangram 4.2 is a retraining of our previous models …
-- **标题**：[Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg)](https://www.techmeme.com/261224/p13#a261224p13)
-  - **记者名**：未署名 | 2026-12-24T10:20:00+00:00
-  - **摘要**：Gabrielle Ng / Bloomberg : Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often — Artificial intelligence tools have proven to be a hit with retail stock traders from New York to Sydney, with…
+- **标题**：[Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)](https://www.techmeme.com/261225/p16#a261225p16)
+  - **记者名**：未署名 | 2026-12-26T02:50:01+00:00
+  - **摘要**：Wall Street Journal : Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets — A trove of the operatives' own data show them using chatbots at nearly every step of a scheme that hit more than 1,40…
+- **标题**：[Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut)](https://www.techmeme.com/261225/p15#a261225p15)
+  - **记者名**：未署名 | 2026-12-26T01:15:02+00:00
+  - **摘要**：Angelina Chapin / The Cut : Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates — Not so long ago, anyone with an iPhone and a personality could rack up a decent social-media following and st…
+- **标题**：[A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)](https://www.techmeme.com/261225/p14#a261225p14)
+  - **记者名**：未署名 | 2026-12-25T22:40:00+00:00
+  - **摘要**：Fang Wu / @wufang40615703 : A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns — A serious warning for anyone using Claude Opus for scientific data preparation: During Proteo-R2 (a protein r…
+- **标题**：[New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)](https://www.techmeme.com/261225/p13#a261225p13)
+  - **记者名**：未署名 | 2026-12-25T21:05:01+00:00
+  - **摘要**：Noah Smith / Noahpinion : New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion — You rarely see Congress pass anything unanimously. But both the House and the Senate passed a new raft of export cont…
+- **标题**：[Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)](https://www.techmeme.com/261225/p12#a261225p12)
+  - **记者名**：未署名 | 2026-12-25T19:10:01+00:00
+  - **摘要**：Lawrence Abrams / BleepingComputer : Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 — Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages tha…
+- **标题**：[China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)](https://www.techmeme.com/261225/p11#a261225p11)
+  - **记者名**：未署名 | 2026-12-25T17:25:01+00:00
+  - **摘要**：Financial Times : China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years — China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way into hundreds of mi…
+- **标题**：[Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)](https://www.techmeme.com/261225/p10#a261225p10)
+  - **记者名**：未署名 | 2026-12-25T15:35:01+00:00
+  - **摘要**：Rafe Rosner-Uddin / Financial Times : Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions — The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussi…
+- **标题**：[Coinbase says attackers exploited a bug to steal a "small amount" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)](https://www.techmeme.com/261225/p9#a261225p9)
+  - **记者名**：未署名 | 2026-12-25T14:35:00+00:00
+  - **摘要**：Helen Partz / Cointelegraph : Coinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals — Cointelegraph is committed to independent, transparent journalism. This news article is produced in accordance …
+- **标题**：[China threatens "resolute countermeasures" if Trump signs the chip controls bill; Trump earlier played down risks, saying "China and I have a good relationship" (Reuters)](https://www.techmeme.com/261225/p8#a261225p8)
+  - **记者名**：未署名 | 2026-12-25T14:20:01+00:00
+  - **摘要**：Reuters : China threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have a good relationship” — US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access …
+- **标题**：[Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)](https://www.techmeme.com/261225/p7#a261225p7)
+  - **记者名**：未署名 | 2026-12-25T13:05:01+00:00
+  - **摘要**：The Information : Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work — Months after the White House abandoned an effort to create a self-regulatory organization for the AI industry to develop s…
+- **标题**：[AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)](https://www.techmeme.com/261225/p6#a261225p6)
+  - **记者名**：未署名 | 2026-12-25T11:50:00+00:00
+  - **摘要**：Aaron Mok / Inc : AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers — Exclusive: Plaud has raised a $73 million series A. Can its hardware-first approach compete with apps like Granola?
+- **标题**：[Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)](https://www.techmeme.com/261225/p5#a261225p5)
+  - **记者名**：未署名 | 2026-12-25T11:20:03+00:00
+  - **摘要**：Reuters : Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people — South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travelle…
+- **标题**：[Pope Leo XIV warns of AI risks in his Christmas sermon, decrying "the tendency to subjugate human life to economic interests and the pursuit of power" (Joshua McElwee/Reuters)](https://www.techmeme.com/261225/p4#a261225p4)
+  - **记者名**：未署名 | 2026-12-25T10:55:01+00:00
+  - **摘要**：Joshua McElwee / Reuters : Pope Leo XIV warns of AI risks in his Christmas sermon, decrying “the tendency to subjugate human life to economic interests and the pursuit of power” — Pope Leo warned of the risks posed by artificial intelligence in his Christmas sermon on Friday and decried economic in…
+- **标题**：[Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)](https://www.techmeme.com/261225/p3#a261225p3)
+  - **记者名**：未署名 | 2026-12-25T09:55:01+00:00
+  - **摘要**：Zeyi Yang / New York Times : Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit — As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear tes…
+- **标题**：[X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon (Dwayne Cubbins/Digital Trends)](https://www.techmeme.com/261225/p2#a261225p2)
+  - **记者名**：未署名 | 2026-12-25T07:15:01+00:00
+  - **摘要**：Dwayne Cubbins / Digital Trends : X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon — X's long-form tool is now free to use, with a new editor on iPhone and Android up next. — You no longe…
 
 ### Gizmodo
-- **标题**：[Hochul Signs One of Nation’s Most Stringent Data Center Regulations Into Law](https://gizmodo.com/hochul-signs-one-of-nations-most-stringent-data-center-regulations-into-law-2000856660)
-  - **记者名**：Mike Pearl | 2026-12-24T22:20:40+00:00
-  - **摘要**：The legislation extends and strengthens Hochul's own executive order.
-- **标题**：[Merry Christmas! Enjoy This Livestream of an AI-Proof Analog Code Broadcast](https://gizmodo.com/merry-christmas-enjoy-this-livestream-of-an-ai-proof-analog-code-broadcast-2000856633)
-  - **记者名**：Mike Pearl | 2026-12-24T19:16:52+00:00
-  - **摘要**：It makes a crackling sound, but it ain't a burning log.
-- **标题**：[How Creative Cloud Became the Canary in Our Tech Dystopian Coal Mine](https://gizmodo.com/how-creative-cloud-became-the-canary-in-our-tech-dystopian-coal-mine-2000856312)
-  - **记者名**：Tom Hawking | 2026-12-24T16:15:24+00:00
-  - **摘要**："What if everyone was a landlord except you? Wouldn't that be great?" — Adobe, probably
-- **标题**：[Robert Eggers on Why ‘Werwulf’ Had to Be as Brutal as It Is](https://gizmodo.com/robert-eggers-on-why-werwulf-had-to-be-as-brutal-as-it-is-2000856387)
-  - **记者名**：Germain Lussier | 2026-12-24T16:00:54+00:00
-  - **摘要**：io9 spoke with the director of the new monster movie starring Aaron Taylor-Johnson and Lily-Rose Depp, out on Christmas Day.
-- **标题**：[Too Many Kids in This California Suburb Have Gotten a Rare Bone Cancer. No One Knows Why](https://gizmodo.com/too-many-kids-in-this-california-suburb-have-gotten-a-rare-bone-cancer-no-one-knows-why-2000856364)
-  - **记者名**：Ed Cara | 2026-12-24T15:30:52+00:00
-  - **摘要**：The California Department of Public Health has concluded that a cluster of Ewing sarcoma is affecting children and teens in Ladera Ranch.
-- **标题**：[The Characters Who Helped Us Survive 2026](https://gizmodo.com/the-characters-who-helped-us-survive-2026-2000855290)
-  - **记者名**：io9 Staff | 2026-12-24T14:00:19+00:00
-  - **摘要**：In a challenging year, here are the badass heroes, the reluctant heroes, the jerks, the rebels, and more who got us through.
-- **标题**：[2026 Was the Year AI Stopped Making Sense](https://gizmodo.com/2026-was-the-year-ai-stopped-making-sense-2000853651)
-  - **记者名**：Webb Wright | 2026-12-24T13:00:46+00:00
-  - **摘要**：The technology has always been a black box—but never more so than it is today.
-- **标题**：[Fuzzy Dates, Crumbling Artifacts, and Turf Wars: Welcome to Archaeology](https://gizmodo.com/fuzzy-dates-crumbling-artifacts-and-turf-wars-welcome-to-archaeology-2000840531)
-  - **记者名**：Gayoung Lee | 2026-12-24T12:30:13+00:00
-  - **摘要**：Science is never easy. But here's how archaeology takes things to the next level.
-- **标题**：[Apple Releases Behind-the-Scenes Image From ‘Pluribus’ Season 2](https://gizmodo.com/apple-releases-behind-the-scenes-image-from-pluribus-season-2-2000856405)
-  - **记者名**：Gordon Jackson | 2026-12-24T12:00:35+00:00
-  - **摘要**：Plus, 'a lot of people are going to die' in the final season of 'From.'
-- **标题**：[Boox Palma 3 Review: An Unbeatably Premium, Pocketable E-Reader](https://gizmodo.com/boox-palma-3-review-2000855405)
-  - **记者名**：Matthew Wille | 2026-12-24T11:00:26+00:00
-  - **摘要**：With full Android 16, the Palma 3 is an excellent e-reader that doesn't lock you into any single e-book platform.
+- **标题**：[Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’](https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708)
+  - **记者名**：Mike Pearl | 2026-12-26T02:01:43+00:00
+  - **摘要**：Are we in for more trade war in 2027?
+- **标题**：[‘Wake Up, O Man’: Pope and King’s Christmas Messages Both Fret About AI](https://gizmodo.com/pope-christmas-ai-2000856705)
+  - **记者名**：Mike Pearl | 2026-12-25T17:36:09+00:00
+  - **摘要**：How can one not?
+- **标题**：[Archaeologists May Have Found the Tomb of Ramses II’s Son—the World’s ‘First Egyptologist’](https://gizmodo.com/archaeologists-may-have-found-the-tomb-of-ramses-iis-son-the-worlds-first-egyptologist-2000856458)
+  - **记者名**：Gayoung Lee | 2026-12-25T14:30:18+00:00
+  - **摘要**：After all this time, ancient Egypt still has many more secrets to give up.
+- **标题**：[Our Favorite io9 Stories of 2026](https://gizmodo.com/our-favorite-io9-stories-of-2026-2000856689)
+  - **记者名**：Jen Lennon | 2026-12-25T14:00:27+00:00
+  - **摘要**：Not to brag, but we totally called the 'Obsession' obsession.
+- **标题**：[2026 Was Crypto’s Worst Year Ever (and It Isn’t Even Close)](https://gizmodo.com/2026-was-cryptos-worst-year-ever-and-it-isnt-even-close-2000854214)
+  - **记者名**：Kyle Torpey | 2026-12-25T13:00:43+00:00
+  - **摘要**：At this point, crypto prices are the least of the industry’s worries.
+- **标题**：[This Year’s Horror Success Means So Much More](https://gizmodo.com/this-years-horror-success-means-so-much-more-2000856430)
+  - **记者名**：Germain Lussier | 2026-12-25T12:00:19+00:00
+  - **摘要**：Yes, it's great for horror that 'Obsession' and 'Backrooms' crushed, but there's another larger win there too.
+- **标题**：[Meta’s Muse Charm Makes Me Feel Like an Absolute Chump](https://gizmodo.com/meta-muse-charm-ai-review-2000855534)
+  - **记者名**：James Pero | 2026-12-25T11:00:00+00:00
+  - **摘要**：Nobody needs this silly AI keychain.
+- **标题**：[Pentagon Invents New Term for Privatized Cyber Warfare, Says Don’t Worry, It’s NOT Pirates](https://gizmodo.com/pentagon-invents-new-term-for-privatized-cyber-warfare-says-dont-worry-its-not-pirates-2000856657)
+  - **记者名**：Mike Pearl | 2026-12-25T10:00:13+00:00
+  - **摘要**：A Pentagon official said “Cyber Effects as a Service” or CEaaS does not involve handing out "letters of marque."
+- **标题**：[OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched](https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680)
+  - **记者名**：Jody Serrano | 2026-12-25T06:46:39+00:00
+  - **摘要**：The company also revealed that its Chief Scientist, Jakub Pachocki, attended the wedding as a guest.
 
 ### 财联社
-- **标题**：[【早报】深夜，热门中概股集体上涨；潘功胜与吴清举行会谈；央行今日开展2000亿元MLF操作 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1DMy1ZeGtnTVhxeWZ0R2xUZXpkLUc4dy14aXY3cXhMSVdrcVVHRW1hdHFZdzBfd0tpa3Riejg2N0tsaDc1NV9qYw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T22:52:00+00:00
-  - **摘要**：【早报】深夜，热门中概股集体上涨；潘功胜与吴清举行会谈；央行今日开展2000亿元MLF操作 财联社
-- **标题**：[陆家嘴金融沙龙2026年第44期圆桌对话：从算力到应用，拆解金融AI落地全链路 - 财联社电报](https://news.google.com/rss/articles/CBMiRkFVX3lxTE54dWpDUnBKcDROM0xTUXR0NGt2M0pGMUxERXA3OUpnS2RPMzlxYjBSWmtsWF9VblFYTkUtbk8zakpSS2JmUlE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:38:58+00:00
-  - **摘要**：陆家嘴金融沙龙2026年第44期圆桌对话：从算力到应用，拆解金融AI落地全链路 财联社电报
-- **标题**：[23:02:00【国内商品期市夜盘收盘涨跌参半 化工品涨幅居前】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1saHlhaTJ2QXplZHAzN04welgwbkVZd2V3YW9kVzh3ZmR6YUNjOG9qZEVuLU9hS0IzVVozcHYtOTNqUlRVdUxDNg?oc=5)
-  - **记者名**：未署名 | 2026-12-24T15:04:50+00:00
-  - **摘要**：23:02:00【国内商品期市夜盘收盘涨跌参半 化工品涨幅居前】 财联社
-- **标题**：[18:30:27【科技成长板块有所反弹，成长ETF易方达（159259）标的指数上涨0.8%】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PQ0c0NUZRN1RyVzJfZW5zUUNuY1JNSFY1Ym5MRmpOcThZLXdTT04xSHVWSFhSM1hoS2FKRmlNaXdiNnVEem1Fbg?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:30:27+00:00
-  - **摘要**：18:30:27【科技成长板块有所反弹，成长ETF易方达（159259）标的指数上涨0.8%】 财联社
+- **标题**：[20:25:03【小摩：AI算力订单格局分化 算力供应链走向多元竞争】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0wSVpxOEpiUGliX2tXMVY0R3dlaWpvQW9OZTBOdldBMjVLT0RXRnhrcUtEcG5FRWNoWkRTNDFiRHBzcFJJMzF1Ng?oc=5)
+  - **记者名**：未署名 | 2026-12-25T12:25:03+00:00
+  - **摘要**：20:25:03【小摩：AI算力订单格局分化 算力供应链走向多元竞争】 财联社
+- **标题**：[海外研选 | 软件股或连续两年跑输大盘，瑞穗看好明年逆转 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RRUtXSngtMkVHcEVnSjdpeTY5eXUyS1JuRkc4bEpPdmZSTjNIeVd2UUQ5SHg3RTFEbEJBRVd4elEwMHlXd1c0Rw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:13:29+00:00
+  - **摘要**：海外研选 | 软件股或连续两年跑输大盘，瑞穗看好明年逆转 财联社
+- **标题**：[当“大空头”开始囤酒：一门做空美元、对冲AI的另类生意 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ENV9uUENGTE9WaVk0RlNWZ3ZOMW9tOUxReGFjUjNhWmxNRWpLRWdlZ0JYZmpla1lLbTQ3Ym9SWk9ST1l1Wmh1OQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T14:34:11+00:00
+  - **摘要**：当“大空头”开始囤酒：一门做空美元、对冲AI的另类生意 财联社
 - **标题**：[10:44:17【广东省教育发展“十五五”规划：加快教育数智化转型】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTTXF1WW9ta3BWSzU3QnVzV3dHSF9BUFVxSktDNTRNMnlCUUQwbDJLVGFpWFZxQUFFVlBTTmxIdWw5NXdYc3FxbA?oc=5)
-  - **记者名**：未署名 | 2026-12-25T01:21:00+00:00
+  - **记者名**：未署名 | 2026-12-25T22:14:05+00:00
   - **摘要**：10:44:17【广东省教育发展“十五五”规划：加快教育数智化转型】 财联社
-- **标题**：[新《公司法》来袭｜对话法律-解码条例-第二百四十六条 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0yd1NhelROWFFsUGlYenJERjZaSm5aQzJVbjdBMnZNZVQ1LVR3bUtYVzZEZnNMNEswdVczUnIwRVg0UlpDX2tpWA?oc=5)
-  - **记者名**：未署名 | 2026-12-24T19:39:00+00:00
-  - **摘要**：新《公司法》来袭｜对话法律-解码条例-第二百四十六条 财联社
-- **标题**：[欧股平安夜实现六连涨 特朗普称将在几周内决定是否对古巴采取军事行动 | 环球市场 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE41eEgzQXBaX0Fib3E0QVVjd3VnaUtLaWxiQlRLdHVTd2xrMEF3WXkyR3pkNHVfOXNKOGlacVBrZEJfNUU3SmtCYw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T19:39:00+00:00
-  - **摘要**：欧股平安夜实现六连涨 特朗普称将在几周内决定是否对古巴采取军事行动 | 环球市场 财联社
-- **标题**：[复旦张江：签署抗DLL3抗体偶联BB05项目许可协议将获得首期款1.2亿元和研发及监管里程碑付款预计4.1亿元 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmbzYxQUNwcUo3UWRJMEk1enlfbVR4cEozbTRFcl8yNENlRUVkQUotUUhLMHM0RE1ZNHJNbDlSVjhadDlmM1NkSQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:56:27+00:00
-  - **摘要**：复旦张江：签署抗DLL3抗体偶联BB05项目许可协议将获得首期款1.2亿元和研发及监管里程碑付款预计4.1亿元 财联社
-- **标题**：[09:11:10【12月24日ETF资金整体净申购115.01亿元】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwc01tTjNzdXRxQTh4TWE0YnRMdHhuYldyTXdfQVhVZWJtOUxBUGU5ZlgybWgxaU5ETVFiNnJnTXg2MDVlT21fSw?oc=5)
-  - **记者名**：未署名 | 2026-12-25T01:11:10+00:00
-  - **摘要**：09:11:10【12月24日ETF资金整体净申购115.01亿元】 财联社
-- **标题**：[07:51:27【外资净买入日股规模势将创13年新高 明年买盘势头有望延续】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hcEhES29zVE5DM0stQU5YRHNVNHBfSFpTVC1FcklWQmdWWEFnSHk2XzFEdXpOWHgwdkhlYy1feDB4dU00SFpBdw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:51:27+00:00
-  - **摘要**：07:51:27【外资净买入日股规模势将创13年新高 明年买盘势头有望延续】 财联社
-- **标题**：[20:03:48【ST易购：12月24日股票收盘价低于1元 存在终止上市风险】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JeWhfWkltQUFHdXJ4dlFnTmMzcnFPajhPQ05XYUVIczZLZ0ZnRjJjak1LMlA3ZEVEaFF6WkFqb2QyVFk4bGQwbQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T12:03:48+00:00
-  - **摘要**：20:03:48【ST易购：12月24日股票收盘价低于1元 存在终止上市风险】 财联社
-- **标题**：[【焦点复盘】科创50涨超1%终结日线五连阴，两市成交创1年半地量，网络安全概念卷土重来 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE05YndISnkyTEdCSVA0VllpLUxXNWI1X0Q0QmpfUmFTcXJ6WmtOak8wbWJUTjZWWHI5LTNxd016SkQ0cFJJcFVwNQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T09:32:37+00:00
-  - **摘要**：【焦点复盘】科创50涨超1%终结日线五连阴，两市成交创1年半地量，网络安全概念卷土重来 财联社
-- **标题**：[10:22:47【郑州：1—11月全市社会消费品零售总额6246.2亿元 同比增长2.6%】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5yVHJSM2w2OVVKSF9YS3lqa3dhdktsZmMtWGRsc0dHeUNDekJXUlVQSnk4amVGM2FFZ1hyZUtibTNsWHpCTjl4VQ?oc=5)
-  - **记者名**：未署名 | 2026-12-25T01:40:00+00:00
-  - **摘要**：10:22:47【郑州：1—11月全市社会消费品零售总额6246.2亿元 同比增长2.6%】 财联社
-- **标题**：[财联社12月25日电，软银旗下数据中心子公司SB ENERGY据悉搁置IPO计划。 - 财联社电报](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ubWhUTjhoYWZ6RHF3OXplcE5NQ1pqWEp2QllFZFZPSkI4TDc1X09DOV9DbXd2OEdZLUp5MWppakV0WF9ab1E?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:04:00+00:00
-  - **摘要**：财联社12月25日电，软银旗下数据中心子公司SB ENERGY据悉搁置IPO计划。 财联社电报
-- **标题**：[三星明年有望重夺HBM营收冠军 SK海力士市场份额或明显下滑 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1qSHd0QXdUSGJscVE1S3lhRFl2WDczbXNIdG5ZOHJweXdSQk1yVTdvdjNYbXZsci1LeFptbWtqaUxIb2RYOTlsWA?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:43:06+00:00
-  - **摘要**：三星明年有望重夺HBM营收冠军 SK海力士市场份额或明显下滑 财联社
-- **标题**：[财联社12月24日电，消息人士称，印度税务机构就电视零部件税务调查传唤三星西南亚区首席执行官及高管。 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1JMlZ6cHM1cjFMZG9OUnROX1lQWW1RZWVSSFRVT3d2NElMVVRaQ2lwNmk5aFJVcjgySVVjS3V4cWxnZ2E0YjVNVw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T12:41:02+00:00
-  - **摘要**：财联社12月24日电，消息人士称，印度税务机构就电视零部件税务调查传唤三星西南亚区首席执行官及高管。 财联社
-- **标题**：[14:10:10【14点快评：题材弱势轮动 市场量能依旧低迷】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5VVVh4OGNpUFVYWHJpMUJQRWNEdlNRZnBIQ1Y0cVpWRTVvajJELXg4NEs0alV6SGNKc1puTVRRNTRhZkFJdF94Tg?oc=5)
-  - **记者名**：未署名 | 2026-12-24T09:39:00+00:00
-  - **摘要**：14:10:10【14点快评：题材弱势轮动 市场量能依旧低迷】 财联社
-- **标题**：[泰国证交所：Uptick Rule实施后卖空比例明显下降 - 财联社电报](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MSkRfVkNlTkVfT1FOODFCaVRhZnd5bzNmR1I2cjZjWVZkYng3UlA1TUVfOGstb1NUdl8tR19SZzNXUVdrUXc?oc=5)
-  - **记者名**：未署名 | 2026-12-24T08:58:03+00:00
-  - **摘要**：泰国证交所：Uptick Rule实施后卖空比例明显下降 财联社电报
+- **标题**：[15:33:49【华工科技：800G和1.6T光模块已批量交付】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5QWh3S3dMME5HM2tsTWhkVzR0UllfX3ZnR2QxeUo3YmJmeDVFLTNTN3NzaW0yQ2hlaWFWd3F2R2RRbnRIbVhnZA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T07:33:49+00:00
+  - **摘要**：15:33:49【华工科技：800G和1.6T光模块已批量交付】 财联社
+- **标题**：[15:20:38【如何评价澜湄合作的新趋势？外交部：含新量、含绿量在持续提升】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PMFNtdWdOUFJFN3dWMy1wWXA0cGdBcXdJVjM5WTNhQ1VyVVFycGRnU3Znd2VUN2Q0bmRkNE9oNklpS1JkWmVLVg?oc=5)
+  - **记者名**：未署名 | 2026-12-25T07:20:26+00:00
+  - **摘要**：15:20:38【如何评价澜湄合作的新趋势？外交部：含新量、含绿量在持续提升】 财联社
+- **标题**：[比特币明年Q1或反弹至9万美元 但加密老兵警告：只是死猫反弹 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFNzQ0MUJLampIMjlPN0JLbDJSclBuV3RxMXBlV2czbUYyYndWSm9iMkJNVXNCNk5Dd0dISHc4TUNzdGhwbF9jWg?oc=5)
+  - **记者名**：未署名 | 2026-12-25T03:34:16+00:00
+  - **摘要**：比特币明年Q1或反弹至9万美元 但加密老兵警告：只是死猫反弹 财联社
+- **标题**：[15:40:20【杰富瑞：看好SpaceX达成2027新增10GW算力的目标】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5DU3F0MnViMDdvNFZ4NDNUR0x0UnVUbFAxY0JEUXppQ25kaXNEUUVMSVhIWE5oMDJmSnNENlNFOFMwYnZoZFhraA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T07:40:20+00:00
+  - **摘要**：15:40:20【杰富瑞：看好SpaceX达成2027新增10GW算力的目标】 财联社
+- **标题**：[REITs第七期：REITs怎么买？ - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tbG5ENDdSa3RmQ1lubXNVRHdxSFJhcUhHNjhTa1h2M0lGdVRQWHUwbXpnbE1LSU5BRUZJUUU5RlpmU1FSTjdKeQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T18:47:00+00:00
+  - **摘要**：REITs第七期：REITs怎么买？ 财联社
+- **标题**：[19:04:58【资信评级机构备案管理新规征意中 以违约率为核心验证评级质量】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PMFJjVzk0XzJ6ci16VGJNcl9FckZFY3htM1FGeFNfMXJ5cl8wbWtyazZHbzd6ZHZjNjk3YXlnRThWeG1WTlJ0Uw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T11:04:58+00:00
+  - **摘要**：19:04:58【资信评级机构备案管理新规征意中 以违约率为核心验证评级质量】 财联社
+- **标题**：[20:35:11【以太坊重返1600美元上方 过去24小时涨超2%】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zTWtSYjVsRlZBYjN6Q2gwZldNVXBjVWhXU1RVWEdwdU5KV1I5X0R4Q3JpdUNqZk5XYzcxSkhoMTYyNVlsazAtZw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T22:15:05+00:00
+  - **摘要**：20:35:11【以太坊重返1600美元上方 过去24小时涨超2%】 财联社
+- **标题**：[英伟达RTX 60系新显卡爆料密集涌现 两周后会有惊喜吗？ - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWSVYzajc0Y3E2VUNuc0FwQXk2UkFoTV96bS03ZVBRbWI1eWU4eWpyQWlCOGc5c2M2dG1jWS1ndHcwLXJsbDh6dA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:16:00+00:00
+  - **摘要**：英伟达RTX 60系新显卡爆料密集涌现 两周后会有惊喜吗？ 财联社
+- **标题**：[18:14:16【央行：要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zR0dvUXFBOWQ2ZlF0dzcwN2dzYmRSZlZJU0E1TVZpeW5QSlNvRDBfY2JtdXhMV3VwX1N5SF94TUpHQzZJa0o1TA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:17:39+00:00
+  - **摘要**：18:14:16【央行：要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能】 财联社
+- **标题**：[15:02:50 财联社12月25日电，东芝公司表示，铠侠持股比例降至 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0Y25RTWotTV9vVzdmVi1yUVhQVGxMT0sxMEtkMlo4b0pCTHhsMmRrR29HWm9nSEhwZlpMNmpUNFBfa0RIVEpiUQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T07:02:50+00:00
+  - **摘要**：15:02:50 财联社12月25日电，东芝公司表示，铠侠持股比例降至 财联社
+- **标题**：[“五万两白银”打造的银楼，2095.21万卖了 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5yclA5UWsyZG1hbnB1N2NWTFNTV2pjekxJYmlsRzg2R3dQUG1MdFRqOWlCd2RnQmpFRm9BSzctMWtDMXg5UDllMg?oc=5)
+  - **记者名**：未署名 | 2026-12-26T02:56:00+00:00
+  - **摘要**：“五万两白银”打造的银楼，2095.21万卖了 财联社
+- **标题**：[18:22:46【*ST威领：子公司拟现金出售所持江西领能锂业50.29%股权】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBGOURTZlNqOHJobm1CT0NGaW5PRHJUa3QzMmVfUnpVMUFrQ2txLVBqU2FObEIwcG1QbHdBdmduZVI1ZG13V3hQaw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:22:46+00:00
+  - **摘要**：18:22:46【*ST威领：子公司拟现金出售所持江西领能锂业50.29%股权】 财联社
+- **标题**：[读懂指数：科创50，科创板的“全明星队” - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1UMDhidVA5MDdndF9kUnRVN3E2bnQxSVM2OV9BTlZ4eXFxcWFPVlZfR3pTclBoSWNxWXdBeDE5ZGpJa1ZNNTZ6Yw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T19:18:00+00:00
+  - **摘要**：读懂指数：科创50，科创板的“全明星队” 财联社
 - **标题**：[10:43:53【创业板指跌逾1% 下跌个股近4600只】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1JUThpVHEwbFFJaElqSVZlOS04N09MV0l5THA4T21YSFVSMVNTNC04YW1hUnRaMUx0TmlBZHNzR0k5Z0UtWWFSRA?oc=5)
-  - **记者名**：未署名 | 2026-12-24T09:39:00+00:00
+  - **记者名**：未署名 | 2026-12-25T02:43:53+00:00
   - **摘要**：10:43:53【创业板指跌逾1% 下跌个股近4600只】 财联社
-- **标题**：[13:49:28【3D打印概念午后再度拉升 华曙高科20CM涨停】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GTUhaM2lFa1dHR3lwOTEwS0lTTG9xMFFNYXhic0JMbW53SmtBRzJrQXBpM1JPTWEwOU0ydDY4bDhGYUt6dVd5Rg?oc=5)
-  - **记者名**：未署名 | 2026-12-24T09:39:00+00:00
-  - **摘要**：13:49:28【3D打印概念午后再度拉升 华曙高科20CM涨停】 财联社
-- **标题**：[06:25:26 财联社12月24日电，据报道，日本拟将零售债券发行规模增至15.5万亿日元。 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yb2V0OXV4bHMxcHI4U3VneU9CVzVidkd6azk4aUthNW9sUGpCbUZXSkhzZUhGTnB2dFdsdk9zSFhvOU1kZXVwRw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T22:15:52+00:00
-  - **摘要**：06:25:26 财联社12月24日电，据报道，日本拟将零售债券发行规模增至15.5万亿日元。 财联社
-- **标题**：[财联社12月24日电，美股今晚提前3小时收盘，盘中交易时段为北京时间22:30至次日02:00，盘后交易时段为次日02:00至次日06:00。12月25日休市。 - 财联社电报](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9VbF9PSjY1NDNEcE5mVkxBejNvVTdaT1ZIOTFTUzA5RWZwTklDSm1JcXlPVE9hazRuNVJBSE9FR25SLTVkc1E?oc=5)
-  - **记者名**：未署名 | 2026-12-24T12:08:39+00:00
-  - **摘要**：财联社12月24日电，美股今晚提前3小时收盘，盘中交易时段为北京时间22:30至次日02:00，盘后交易时段为次日02:00至次日06:00。12月25日休市。 财联社电报
-- **标题**：[数据研选 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9nRkNXOEdGMDF3eHZwWkZRN0U5YlpybVV6cnJKaTBPY3dJY3ZNY0M0UVQwSm1YeU1TVU5ma3JiRFJmc3Vxckh4RQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:04:00+00:00
-  - **摘要**：数据研选 财联社
-- **标题**：[财联社12月25日电，据美国住宅贷款抵押公司房地美，截至12月24日当周，美国30年期固定利率抵押贷款平均利率为7.21%，前一周为7.15%。 - 财联社电报](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBTaHNfVFUtMmRFd3p3TXJyanROdWR2SVRZNDlxb0MtOTR1blpEMDA0VUJHMHJxcXZiYm8tTlkyZGZ2c1lZb2c?oc=5)
-  - **记者名**：未署名 | 2026-12-24T17:05:24+00:00
-  - **摘要**：财联社12月25日电，据美国住宅贷款抵押公司房地美，截至12月24日当周，美国30年期固定利率抵押贷款平均利率为7.21%，前一周为7.15%。 财联社电报
-- **标题**：[19:30:56【追觅回应IFC贷款传闻】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ENGpvOTl2d3pPNjFNX2NST3ZmTzlfbkhUb2xYOTdKdl92T1hJYlZ6UVZncXlteExPb2NpWGdUMHBTQjdJQkpYWg?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:30:56+00:00
-  - **摘要**：19:30:56【追觅回应IFC贷款传闻】 财联社
-- **标题**：[财联社12月24日电，全球基金12月24日净卖出186亿印度卢比的印度股票。 - 财联社电报](https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwSW1ET3hiMjN2MW5HTzd3eGFkbkFjZURPNE5Xa1MwY3Z0UU9RMGk3RGdYYk9Pal9IdFBDUG9LckdMRHotaXc?oc=5)
-  - **记者名**：未署名 | 2026-12-24T12:40:30+00:00
-  - **摘要**：财联社12月24日电，全球基金12月24日净卖出186亿印度卢比的印度股票。 财联社电报
-- **标题**：[19:35:34【交易商协会召开银行间市场乱象整治暨促进债券市场高质量发展座谈会】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FNFZvUEJBNjRHM3BYa3BUSGhuWjZaWkZRMy1nQzNMVEx4MEN1UTdJZ0VVTm9PUjR1RVNIcW9Eem1COHdCclJFcw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:38:41+00:00
-  - **摘要**：19:35:34【交易商协会召开银行间市场乱象整治暨促进债券市场高质量发展座谈会】 财联社
+- **标题**：[宇勘复芯王明宇：让芯片“即感即算”，从卫星感知走向具身智能｜对话科创家 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1pcUlTdG96LVYyV3N1cW5qcG9uZ1RUZGp0OXZhR3R1OWNaN0dIa2dadnk2c0F0R29yV2twQWVWdUZqd0lEeklQNA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T15:47:00+00:00
+  - **摘要**：宇勘复芯王明宇：让芯片“即感即算”，从卫星感知走向具身智能｜对话科创家 财联社
+- **标题**：[财联社12月25日电，巴克莱策略师Ataru Okumura表示，鉴于近期日本公债收益率走势与海外投资者资金流向密切相关 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE82MHBFTHl0UlZVV3Z3a0hYTVBIV0lPOE1pZE0wSWxLN0RVUElCYjNqV1ZzdlhacDlPbTI2ZHRqbUhtVl83X285UA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T06:53:38+00:00
+  - **摘要**：财联社12月25日电，巴克莱策略师Ataru Okumura表示，鉴于近期日本公债收益率走势与海外投资者资金流向密切相关 财联社
+- **标题**：[【VIP日报】量子科技反复活跃 栏目解读机构调研 Ta布局量子与后量子密码 收获2连板 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSOHA1eU5nckxZbE1JZ19DUHdfVVVueUdNZU80R3B0NnFvQWQ4M2E2bXRqSHp1RklmOUNvOGJjQzhzWHBOTXl5UQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T08:44:00+00:00
+  - **摘要**：【VIP日报】量子科技反复活跃 栏目解读机构调研 Ta布局量子与后量子密码 收获2连板 财联社
+- **标题**：[宽基ETF尾盘爆量力度罕见，地量地价之下是何信号？ - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9LaVZjUG5GdmpYSFZ1Y1VVQnhUcnNJWUtiREpYZjgxQWo4al9xRUdhUTk5VFViTUJzSzlGWjF3Z21leThhRDVzUg?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:58:25+00:00
+  - **摘要**：宽基ETF尾盘爆量力度罕见，地量地价之下是何信号？ 财联社
+- **标题**：[日本政府系统遭网络攻击：30万人信息或泄露、多项服务恐跨年停摆 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE03YUdlRTFQTGp3cGZDYkhyZmpiajBZWnROdXNMQmJkbUUzbHp4THN0ZlhsbzRYb3JJY0xrZHplR3NwVUVqUjNqNA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:25:00+00:00
+  - **摘要**：日本政府系统遭网络攻击：30万人信息或泄露、多项服务恐跨年停摆 财联社
+- **标题**：[13:45:21 财联社12月25日电，低硫燃料油连续主力合约日内跌5%，现报4328元/吨。 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LdTVPQXRRM3ZGNHFXd2M4TzljVDN5N0tRWWFORGkxYzFfcm5JdGNVYW50SXpaWTJPY2dqd2lVRk9FYWdoeHYweQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:45:44+00:00
+  - **摘要**：13:45:21 财联社12月25日电，低硫燃料油连续主力合约日内跌5%，现报4328元/吨。 财联社
+- **标题**：[【早报】证监会等多部门发声！加力发挥“国家队”稳市作用；央行：完善资本市场稳市机制，提供充足流动性保障 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE83UWpCOHRxMXNDTWE1MWZBdHJfbkg2RENSQXN0UFFmNmVRN1I1VURGU01rRmVWTmdoaFBfclp3b25PTHhwR3NycA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T22:51:00+00:00
+  - **摘要**：【早报】证监会等多部门发声！加力发挥“国家队”稳市作用；央行：完善资本市场稳市机制，提供充足流动性保障 财联社
+- **标题**：[财联社12月25日电，上期所本周铜库存减少20013吨，铝库存增加3802吨 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Nekh0cjRWNmFhM21QUkljODcyQUJaa2tlZFliWF9kbTEzZkZTbVRBY2daSTVZYlViV0NadkNaVkFscWI3dVlYVw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T07:20:49+00:00
+  - **摘要**：财联社12月25日电，上期所本周铜库存减少20013吨，铝库存增加3802吨 财联社
 - **标题**：[美国收紧芯片出口管制后 二级GPU市场迎来供应冲击 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOMG9Db3p1bUdfWUpSZHp5ZzhqaEI3VmNxWkxZTnRYNlRobXByd1F5T0tPNTBJVFFZSWFfLUxDWU4tQnR1UGRBaQ?oc=5)
-  - **记者名**：未署名 | 2026-12-25T00:42:00+00:00
+  - **记者名**：未署名 | 2026-12-25T02:59:08+00:00
   - **摘要**：美国收紧芯片出口管制后 二级GPU市场迎来供应冲击 财联社
-- **标题**：[电报解读 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwdnhKeFdFcXdMazlwdHFfc0NYaTRJLWdvZkJrX3kwcWtlX08xYUUzdW9iaFRXYTlyVlJUbFhfZmlnaVVEZTZXRg?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:36:00+00:00
-  - **摘要**：电报解读 财联社
-- **标题**：[财联社12月24日电，财政部办公厅、工业和信息化部办公厅印发《新能源汽车政府采购需求标准（2026年版）》。 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wT2M5MFZlQWhLQ2lhTldsYzRieUNoMzY4aEktdTg2Q1RkSjJxT244ZDlIU0tmVWwwd1c4bktxNjdMQnhUV2hWUQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:53:08+00:00
-  - **摘要**：财联社12月24日电，财政部办公厅、工业和信息化部办公厅印发《新能源汽车政府采购需求标准（2026年版）》。 财联社
-- **标题**：[18:30:02【中证A500指数尾盘翻红，A500ETF易方达（159361）获资金关注】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tZVdQVDlFMDhXV09aYnl4c3BVVTV1SWRpZjRZRzNvcHB0VFZtcDVrODJWQ2V1cUZMMUEyQTV6UUUzS25xeG1JVQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:30:02+00:00
-  - **摘要**：18:30:02【中证A500指数尾盘翻红，A500ETF易方达（159361）获资金关注】 财联社
-- **标题**：[纳指ETF易方达(159696)将于2026年12月25日开市起停牌 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCZnN0ZVBjMm9uUzBmQnRad3lDM1FBTEhJTHdsbmtnSklsYzVQQzlLSTZPSTZ5TExyT0VTZXNpYUZmbDBZS25jbA?oc=5)
-  - **记者名**：未署名 | 2026-12-24T22:23:33+00:00
-  - **摘要**：纳指ETF易方达(159696)将于2026年12月25日开市起停牌 财联社
+- **标题**：[17:27:39【发改委：进一步增强国家粮食安全、能源资源安全和重要产业链供应链安全保障能力】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zLXdHTlJ6WlZxOEtadW1CZzlnR3A5UTdxd2w2X2E4YWtjdVlvSURPLTZjN2VPWUM4Y2N6dVZJc1RmdW1iT1hzWA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:27:39+00:00
+  - **摘要**：17:27:39【发改委：进一步增强国家粮食安全、能源资源安全和重要产业链供应链安全保障能力】 财联社
+- **标题**：[23:23:57 财联社12月25日电，国际铜主力合约日内涨幅扩大至2%，现报87100.00元/吨。 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9XOWVzcml5U19HRVY4QXdIN1l3UHRDbWhRajRjLUVWRkk4LXVkMnJkeGE2T1ExRjZTeUZONWRGUUdSSHlaUjZVYw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T15:26:57+00:00
+  - **摘要**：23:23:57 财联社12月25日电，国际铜主力合约日内涨幅扩大至2%，现报87100.00元/吨。 财联社
+- **标题**：[17:16:30【年内摊余债基成立规模已达1590亿元 路博迈、贝莱德第二只产品同日成立】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE42YmZ5NHdNbURYOW9PdnN3TEF0S1VTSk00Qi1jNnFpWWJaeVlLV2tHcDkwa3FjeXBGa2ZZYXo3emc2UFE2bG4yTQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:16:30+00:00
+  - **摘要**：17:16:30【年内摊余债基成立规模已达1590亿元 路博迈、贝莱德第二只产品同日成立】 财联社
+- **标题**：[15:25:44【外交部：美方应立即停止对古巴的武力威胁】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5XdjBmVmtrTGl1RW94SjlOZ2NHTHBXclotSURMS09kOWxxMFdVYU9yWElVN0VyaWpHSkxrSHROT0dLek9xZEFvSQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T07:25:44+00:00
+  - **摘要**：15:25:44【外交部：美方应立即停止对古巴的武力威胁】 财联社
+- **标题**：[电报解读 - 财联社电报](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3SDFwTy1mWHU0ZmxIYzA0b3pnX21nVUlkNmMzSXRCazBVZUUzRmlLUG1ZWmxoZkxQMnk2aTZfck5tTUg2bDA5cFlGNGY0Y2RPRUFxb2tGcGp3LW5oUEU3ejhR?oc=5)
+  - **记者名**：未署名 | 2026-12-25T03:32:00+00:00
+  - **摘要**：电报解读 财联社电报
+- **标题**：[质量防御方向暂时降温，南方基金旗下自由现金流ETF南方(159232)跟踪标的指数中证全指自由现金流指数(932365.CSI) 昨日收跌0.94% - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xWUpMUzdCelNFdEI1cEtrNGhJeFp5WEdzYU5EYm1wNGtkYlFodENoY3JGdzYxNjBXbF9GZEJGRFY5TnBxTVM0eg?oc=5)
+  - **记者名**：未署名 | 2026-12-25T03:43:13+00:00
+  - **摘要**：质量防御方向暂时降温，南方基金旗下自由现金流ETF南方(159232)跟踪标的指数中证全指自由现金流指数(932365.CSI) 昨日收跌0.94% 财联社
+- **标题**：[“指”对你说！ 指数投教专栏今日上新《3分钟读懂国证自由现金流指数》系列第2期 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kbGdNdG9QWUVIb3hqaDM5blZpdUw0R3lDdXRkMXZrQjVzVlZKeWZRMnFPejRJMnRnSGZhbmt6blZtaG5KNzU2cA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T18:47:00+00:00
+  - **摘要**：“指”对你说！ 指数投教专栏今日上新《3分钟读懂国证自由现金流指数》系列第2期 财联社
+- **标题**：[大连友谊：控股股东筹划控制权变更事项 12月28日起停牌 - 财联社电报](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5qY2U0QkIxUkstQzVsNGNoNEtTWHlWSjVqcGJObWFCZUd5UjZ3TE1JTi1oUmswSWRDd3Y4WGJmazYxSVNkRVE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T12:28:26+00:00
+  - **摘要**：大连友谊：控股股东筹划控制权变更事项 12月28日起停牌 财联社电报
+- **标题**：[AI芯片格局明年要“变天”，博通何以成为华尔街“团宠”？一文读懂 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE12RThQQXNTc1VEZS1zb1JRWHNJMFhsZFBmWFB1cjR4VGpWZEpPQmg0QS1qSF95N3FsRnZEZXVEaWhuV1g0Y0FhbA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T06:32:00+00:00
+  - **摘要**：AI芯片格局明年要“变天”，博通何以成为华尔街“团宠”？一文读懂 财联社
+- **标题**：[日本敲定史上最大规模预算！政府押注积极财政 近40万亿日元新债引发担忧 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Obi1GbGtERVB2MmhSN2VFWmhudTRiYm1pbGdjY3FTZjd0NUxzVHZ5OWtzQ0J4YnV5N0hYal9rQlZ6LTkteW1aRw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:12:00+00:00
+  - **摘要**：日本敲定史上最大规模预算！政府押注积极财政 近40万亿日元新债引发担忧 财联社
+- **标题**：[16:07:17 财联社12月25日电，伊朗声称两艘油轮在霍尔木兹海峡附近触雷起火。 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfOXNuTWUyM0FpSGZYNDdZejZUTnA5VlBzMDFrRzFuV1hHb0ZsWEhmcjJGWDlOczI3Y0dzQ1YxTGxDbWFEOUc1ag?oc=5)
+  - **记者名**：未署名 | 2026-12-25T08:17:28+00:00
+  - **摘要**：16:07:17 财联社12月25日电，伊朗声称两艘油轮在霍尔木兹海峡附近触雷起火。 财联社
+- **标题**：[18:11:17【中证红利指数逆势上涨0.4%，红利ETF易方达（515180）连续7日获资金加码、合计近3亿元】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBESmg3SUhnc21XNC0tQzRIMkFPczZsWW9pY1NEY0J6SWxfTk5EVjNjLTVuX1dfRnU2ZTBBRVFvWmZ4YmNGc3UtcA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:11:17+00:00
+  - **摘要**：18:11:17【中证红利指数逆势上涨0.4%，红利ETF易方达（515180）连续7日获资金加码、合计近3亿元】 财联社
+- **标题**：[【数据看盘】沪深300ETF华夏、科创50ETF广发成交额均激增超10倍，多路资金联手抢筹启明星辰 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE56dkdGYUh1SXN2X1dGQTZOZGhPcnVGUDRORF9OOHAxUmRFaDhHZnNFVm9IOUgzcXcwb3V2ZGVmMnZJREN6Q3Q5Uw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:11:47+00:00
+  - **摘要**：【数据看盘】沪深300ETF华夏、科创50ETF广发成交额均激增超10倍，多路资金联手抢筹启明星辰 财联社
+- **标题**：[债市对外开放再迈步 债券“南向通”拓展至澳门市场 - 财联社电报](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBMalo3aUlwWFUyQTV0VklIR0JMYXlBNms0OExBS2Npd3R4R19CRUVpQmNwSjlJXzZkR2dZN21BV1VpVkEweEE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:46:42+00:00
+  - **摘要**：债市对外开放再迈步 债券“南向通”拓展至澳门市场 财联社电报
+- **标题**：[17:18:07【国家算力互联互通科研行业节点启动建设】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE05QXF4bzZMeW1ZNk9XNjhfVTJBSmx1NjYwcHVOM28wNF9XX2JFcjRYNUk2TnBaUV84SThQS2tOMDZDbjhGM29CcQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T07:42:00+00:00
+  - **摘要**：17:18:07【国家算力互联互通科研行业节点启动建设】 财联社
+- **标题**：[18:11:13【科创50指数低开低走，科创50ETF易方达（588080）连续16日“吸金”合计约446亿元】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9MSWY5Yy16cDV6Ym1lTDNJMk44YlNNOGV5eEtKNkJnYzBnR1NFUHgzazBDQ2JhOF90Nl9FZHdrN3J0R3ZkLWJqcw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:11:13+00:00
+  - **摘要**：18:11:13【科创50指数低开低走，科创50ETF易方达（588080）连续16日“吸金”合计约446亿元】 财联社
+- **标题**：[ST合力泰：股票收盘价低于1元 存在终止上市风险 - 财联社电报](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1xcE5TOUItMDlLLVFRRFJ2enN5UmZkdmJPaWtKOVZvaVZrWXZ4MTBkSFg0U3o0Z3VSZmZyWThwX0FocTNHTUE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:17:42+00:00
+  - **摘要**：ST合力泰：股票收盘价低于1元 存在终止上市风险 财联社电报
+- **标题**：[17:27:50【证监会同意华普微创业板IPO注册申请】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE92TzNrQ2ZRY3VkQzZIeUExUDBvMkZvRVBMejl2aEc5VEc5U1V5bWlrMDZMSzR4Z3JGdGtUQWNUMVJ3OGh2LU5BQw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:32:28+00:00
+  - **摘要**：17:27:50【证监会同意华普微创业板IPO注册申请】 财联社
+- **标题**：[10:16:45【固态电池概念震荡拉升 龙蟠科技逼近涨停】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KRnR5Ry0wQTVwcWo4U0wzU3dzZWZySnVVVmF0WnVtVEF0LW1fdWRkUFBJbG0wOV9yYmlvTFpocnJJZmpURzRHVQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T02:16:45+00:00
+  - **摘要**：10:16:45【固态电池概念震荡拉升 龙蟠科技逼近涨停】 财联社
+- **标题**：[Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YOUFmSXZ0QktoVUM0ampEYlBqem8xSzlYdGVQT0g3MDgteTFSemlHeVc3RzhOaXUwN0treHhDWGdIRjdDcXZ3Qg?oc=5)
+  - **记者名**：未署名 | 2026-12-25T17:37:02+00:00
+  - **摘要**：Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元 财联社
+- **标题**：[11:31:15【全国粮食和物资储备工作会议在京召开】 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tMmFMQXRpTjY1RHYyWUg0Y0VfdVdqbjRCUjdzeHY0bkFURVVvQVUtMzhPRkFTamJRYnM0QW9tZ0h4Zkk1Q19PYQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T03:31:15+00:00
+  - **摘要**：11:31:15【全国粮食和物资储备工作会议在京召开】 财联社
 
 ### NewsToday
 - *自上次运行以来无新更新*
 
 ## 第二部分
 ### Bloomberg（付费墙：仅报标题）
-- [Japan Stock Foreign Inflows Set for 13-Year High in 2026](https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026)
-- [Mexico’s Utility Grants Approval To 46 Renewable Energy Projects](https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects)
-- [EM Stocks, Currencies Gain as US-China Trade Truce Extended](https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended)
-- [Bloomberg News Now](https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as)
-- [Strong, Unusually Warm Storm Lashes Northeastern US](https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video)
-- [A Year of Market Shocks Leaves Wall Street Split on 2027 Trades](https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades)
-- [‘Dunesday’ Boosts Holiday Box Office](https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video)
-- [Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion](https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion)
-- [LME Makes Fourth Aluminum Market Intervention to Ease Crunch](https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze)
-- [Stocks edge higher following US-China trade truce extension](https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video)
-- [Chelsea Clock Company Bets on Market For Heritage Pieces](https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video)
-- [XPLR Infrastructure Soars, SK Hynix Down | Stock Movers](https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video)
-- [National Sovereignty for Sale](https://www.bloomberg.com/news/newsletters/2026-12-24/national-sovereignty-for-sale)
-- [Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group](https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo)
-- [MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties](https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties)
-- [Trump Says Ukraine Will Get US Air Defense Interceptors Soon](https://www.bloomberg.com/news/articles/2026-12-25/trump-says-ukraine-will-get-us-air-defense-interceptors-soon)
-- [Trump Overrides Farm Bill to Expedite Glyphosate Review](https://www.bloomberg.com/news/articles/2026-12-24/trump-overrides-farm-bill-to-expedite-glyphosate-review)
-- [Trump Says He Will Sign Chip Export Control Legislation](https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports)
-- [Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire](https://www.bloomberg.com/news/videos/2026-12-24/balance-of-power-12-24-2026-video)
-- [Ukraine Ceasefire Offers No Sign of Lasting Peace: Matviichuk](https://www.bloomberg.com/news/videos/2026-12-24/ukraine-ceasefire-offers-no-sign-of-peace-matviichuk-video)
-- [New Pentagon Cyber Strategy Calls for Closer Private-Sector Ties](https://www.bloomberg.com/news/articles/2026-12-24/new-pentagon-cyber-strategy-calls-for-closer-private-sector-ties)
-- [Ukraine Says Frozen Russian Assets Should Fund Its War Needs](https://www.bloomberg.com/news/articles/2026-12-24/ukraine-says-frozen-russian-assets-should-fund-its-war-needs)
-- [Russia War Risks Expanding, Clouding Trump’s Second Term](https://www.bloomberg.com/news/newsletters/2026-12-24/russia-war-risks-expanding-clouding-trump-s-second-term)
-- [Sector privado de Cuba teme ser el nuevo blanco de sanciones de Trump](https://www.bloomberg.com/news/articles/2026-12-24/sector-privado-de-cuba-teme-ser-el-nuevo-blanco-de-sanciones-de-trump)
-- [Trump Ramps Up Pressure on Cuba With First Sanctions on Private Business](https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business)
-- [Farewell to a Wild Year. 2027 Looks No Calmer](https://www.bloomberg.com/news/newsletters/2026-12-24/farewell-to-a-wild-year-2027-looks-no-calmer)
-- [US-China Trade Truce Extended By Six Months | Daybreak Europe 12/24/2026](https://www.bloomberg.com/news/videos/2026-12-24/daybreak-europe-12-24-2026-video)
-- [French Interior Ministry Targeted by Cyberattack on Phone System](https://www.bloomberg.com/news/articles/2026-12-24/french-interior-ministry-targeted-by-cyberattack-on-phone-system)
-- [Bangladesh Tightens Security as Ex-PM Hasina Vows to Return](https://www.bloomberg.com/news/articles/2026-12-24/bangladesh-tightens-security-as-ex-pm-hasina-vows-to-return)
-- [S&P 500 Notches Back-to-Back Weekly Gains as China Truce Extends](https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends)
-- [AI Trade Faces Test on Returns Says Troy Gayeski](https://www.bloomberg.com/news/videos/2026-12-24/ai-trade-faces-test-on-returns-says-troy-gayeski-video)
-- [Meta Smart Glasses Banned in Netherlands on Privacy Concerns](https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu)
-- [Fears Have Eased Expectations on AI Trade, Says Jeanne Sun](https://www.bloomberg.com/news/videos/2026-12-24/fears-have-eased-expectations-on-ai-trade-jeanne-sun-video)
-- [How China Runs an Alleged Intelligence Asset Like Alice Huang](https://www.bloomberg.com/news/videos/2026-12-24/how-china-runs-an-alleged-intelligence-asset-like-alice-huang)
-- [Key-Man Risk Returns to Nvidia After Reports of More Jensen Huang Affairs](https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs)
-- [Google Bets on AI Chips With Search Revenue Under Pressure](https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure)
-- [How Pablo Torre Transformed Sports Media](https://www.bloomberg.com/news/videos/2026-12-24/how-pablo-torre-transformed-sports-media-video)
+- [Kyiv Comes Under Ballistic Missile Attack After Christmas Truce](https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce)
+- [Cash-Strapped Britons Turn to Boxing Day Sales for Essentials](https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials)
+- [Compounding and the Long Game: Masters in Business with Charley Ellis](https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video)
+- [Charley Ellis on the Power of Compounding](https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video)
+- [Russia Reopens Crimea Bridge to Cars Under Temporary Plan](https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan)
+- [Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool](https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video)
+- [China’s Central Bank Flags Bond-Market Risks After Yields Slide](https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide)
+- [Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World](https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world)
+- [Danny Meyer on How Shake Shack Saved Eleven Madison Park](https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1)
+- [Danny Meyer on How Shake Shack Saved Eleven Madison Park](https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park)
+- [Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand](https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand)
+- [Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)](https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast)
+- [China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow](https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow)
+- [UK to Ban Unlicensed Gambling Firms From Sporting Sponsorship](https://www.bloomberg.com/news/articles/2026-12-26/uk-to-ban-unlicensed-gambling-firms-from-sporting-sponsorship)
+- [Finland’s Airspace Violated After It Says Dec. 23 Missile Was Russian](https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week)
+- [Trinidad and Tobago, a Trump Ally, Downgrades Ties With Cuba](https://www.bloomberg.com/news/articles/2026-12-25/trinidad-and-tobago-a-trump-ally-downgrades-ties-with-cuba)
+- [China’s Xi Signals He’ll Press Ahead With Anti-Graft Campaign](https://www.bloomberg.com/news/articles/2026-12-25/china-s-xi-signals-he-ll-press-ahead-with-anti-graft-campaign)
+- [Uganda Releases Ex-Army Chief Muntu After 10 Days in Detention](https://www.bloomberg.com/news/articles/2026-12-25/uganda-releases-ex-army-chief-muntu-after-10-days-in-detention)
+- [Japan to Spend Record $78.5 Billion on Defense in FY2027](https://www.bloomberg.com/news/articles/2026-12-25/japan-to-spend-record-78-5-billion-on-defense-in-fy2027)
+- [Japan Will Pay 50% More to Host American Troops Through 2032](https://www.bloomberg.com/news/articles/2026-12-25/japan-will-pay-50-more-to-host-american-troops-through-2032)
+- [Danny Meyer on What it Takes to Scale a Restaurant](https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-what-it-takes-to-scale-a-restaurant-video)
+- [China Says US Chip Curbs Will Backfire, Spurring Breakthroughs](https://www.bloomberg.com/news/articles/2026-12-25/china-says-us-chip-curbs-will-backfire-spurring-breakthroughs)
 
 ### Reuters
+- **标题**：[US warship spotted off Cuba as fears of military strike mount - Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5)
+  - **记者名**：未署名 | 2026-12-26T01:26:15+00:00
+  - **摘要**：US warship spotted off Cuba as fears of military strike mount Reuters
+- **标题**：[Kyiv mayor says city hit by missiles after Christmas ceasefire - Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5)
+  - **记者名**：未署名 | 2026-12-26T00:58:44+00:00
+  - **摘要**：Kyiv mayor says city hit by missiles after Christmas ceasefire Reuters
+- **标题**：[China's lab-grown diamond boom, fading demand squeeze global industry - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5)
+  - **记者名**：未署名 | 2026-12-26T01:33:07+00:00
+  - **摘要**：China's lab-grown diamond boom, fading demand squeeze global industry Reuters
+- **标题**：[EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5)
+  - **记者名**：未署名 | 2026-12-25T19:11:13+00:00
+  - **摘要**：EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia Reuters
+- **标题**：[Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5)
+  - **记者名**：未署名 | 2026-12-26T00:34:22+00:00
+  - **摘要**：Iran-backed Iraq militia says it attacked US base in Kuwait Reuters
+- **标题**：[North Korea's Kim marks ski resort opening as 'revolutionary' success - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUxnMEt3ckxqUVdZS1h3WWl3STI4MzNYOGpsdU1sTk5teEhEallONno0dU5faERuZmFZYUpPOVFaUUM5YVB4ODhaay1nYkwya0piM3BScEVQOFNOd3Jid3JUSXpDZ0xTbEs1UnhzTHBTM1k5N0ZoVjZ6dVFNUGFPYkJQZnVIZlE4UU0xdzJ2c2l4VFZmczZsdTBiMlJlSnFPbS15LW56YkQ4RVFadFRXUTlkYlpTc3kzdWc?oc=5)
+  - **记者名**：未署名 | 2026-12-26T00:59:09+00:00
+  - **摘要**：North Korea's Kim marks ski resort opening as 'revolutionary' success Reuters
+- **标题**：[Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters](https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T20:49:29+00:00
+  - **摘要**：Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree Reuters
+- **标题**：[Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5)
+  - **记者名**：未署名 | 2026-12-25T21:23:14+00:00
+  - **摘要**：Crowd crush kills 19 in Nigeria after false report of Christmas food handout Reuters
+- **标题**：[Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks - Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T15:55:06+00:00
+  - **摘要**：Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks Reuters
+- **标题**：[South African sprinter Munyai dies aged 28 - Reuters](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVkxUXhQZl9xSlFhRHRuZk14TVo4MHRhTTdKVktENGxHOHpWV3BzTWVUa2RYdm1JSU1laUoyZ2JzOXA5d1l3Y0ZrRUxpbGduZ0ZUUFBwdFA3OC1xRzA5VThLaG1rZ3h6cG1ic2YxbHZDMHhrUnhHcldST1hvWE15bVJxQi1hQkJkMENWZ0l3?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:13:25+00:00
+  - **摘要**：South African sprinter Munyai dies aged 28 Reuters
+- **标题**：[Hackers stole payment data in cyber incident at Italy's Nexi, company blog says - Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T16:35:43+00:00
+  - **摘要**：Hackers stole payment data in cyber incident at Italy's Nexi, company blog says Reuters
+- **标题**：[Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence - Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T14:45:09+00:00
+  - **摘要**：Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence Reuters
+- **标题**：[Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5)
+  - **记者名**：未署名 | 2026-12-26T00:10:31+00:00
+  - **摘要**：Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation Reuters
+- **标题**：[King Charles warns AI must not eclipse humanity in Christmas message - Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5)
+  - **记者名**：未署名 | 2026-12-25T15:42:49+00:00
+  - **摘要**：King Charles warns AI must not eclipse humanity in Christmas message Reuters
+- **标题**：[CDs make unlikely comeback as Gen Z buys music it may never play - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxOS0ZPbnVVUnFtQVdkZDFlTFJrcGQ5Q1ZrSjRETG1wVTlBWjJmQTVVS2tEU2hnMVozZnVyZzEyczlSY2xtY0J5a0VNTmRxcGlZZjJTYzBBNjlMWml2UUc0elBqVl8td1gyUEFrMGtRZDZJX0I2YTBuY3FSSm45YVlJVUU4OGFSak9PYklYaTItZXlPNTh5NWVWd2JJLV95dDhfZS1kaS15WlpJeWp2LXBuVmJKcmlhODJMSHcxZw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T11:03:43+00:00
+  - **摘要**：CDs make unlikely comeback as Gen Z buys music it may never play Reuters
+- **标题**：[Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5)
+  - **记者名**：未署名 | 2026-12-25T21:18:05+00:00
+  - **摘要**：Pope Leo issues Christmas 'wake-up' call over AI and global wars Reuters
+- **标题**：[Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters](https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5)
+  - **记者名**：未署名 | 2026-12-25T20:18:51+00:00
+  - **摘要**：Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say Reuters
+- **标题**：[US military says no major long-range attacks reported during Ukraine ceasefire - Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5)
+  - **记者名**：未署名 | 2026-12-25T17:15:02+00:00
+  - **摘要**：US military says no major long-range attacks reported during Ukraine ceasefire Reuters
+- **标题**：[Limited traffic resumes on Crimea bridge, Russia says - Reuters](https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0RnR1c3U2NfM054TWgzV0pUc0x0ZzVzNzE0RG1JWmZzekdmcm9ENE85emFsWEM2TDI0aTAyU29fS0tLUmpraElPS2xEbk45Ql9fR0NaWHNSR0pSZ3RPQlNkTHEzeWx0NnB0UU10Qm1zODJyRmpSYnNpeUUyMjJyRTlrNk5jQ3B6RC1IM0hZN0JSd0ZSN0Rod0JQd0MwRk0?oc=5)
+  - **记者名**：未署名 | 2026-12-25T08:19:43+00:00
+  - **摘要**：Limited traffic resumes on Crimea bridge, Russia says Reuters
+- **标题**：[Why is Sheikh Hasina's planned return to Bangladesh contentious? - Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5)
+  - **记者名**：未署名 | 2026-12-25T14:31:36+00:00
+  - **摘要**：Why is Sheikh Hasina's planned return to Bangladesh contentious? Reuters
+- **标题**：[Sudan's military and rival RSF battle near Ethiopian border - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5)
+  - **记者名**：未署名 | 2026-12-25T21:20:09+00:00
+  - **摘要**：Sudan's military and rival RSF battle near Ethiopian border Reuters
+- **标题**：[Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit - Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5)
+  - **记者名**：未署名 | 2026-12-25T07:12:07+00:00
+  - **摘要**：Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit Reuters
+- **标题**：[South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5)
+  - **记者名**：未署名 | 2026-12-25T06:37:13+00:00
+  - **摘要**：South Korea says suspected AI hack exposes data of 860,000 travellers Reuters
+- **标题**：[What has Trump said on bill passed by Congress to restrict China's access to AI chips? - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3BBVmdUQUFIX3NvSWJWbk5PeDhEd2R0Vm5YVHBsNVBhWGZfdjV0UEhqMVJzcW5xZkkxd1ktZ1lDLVlQXzRzOTZqUTFqVng4S3dPUTF5ZENiUXllbGQzOXYxYlIwcXQzYm4xVDJjNEZEUE5Sb0NuVGhHM0kzNy1kaG1kb3Q0VVdKTUxEdUZ3cTl2a2JVelRaOFhVNnNtZkNvSDBaVkhuY0lPMHViY05ZcmJnTktjNlZzeU5tWlpLWWYwaWRMYXJV?oc=5)
+  - **记者名**：未署名 | 2026-12-25T06:09:28+00:00
+  - **摘要**：What has Trump said on bill passed by Congress to restrict China's access to AI chips? Reuters
+- **标题**：[China plans to boost spending next year to prop up economy - Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFZiZlVHelJNUjRra2JfazkwV2l3ZDFNUTdvZWcyMU9LUmxXMWU4NV8tSUJFbGtfdW1CWElDdVhqWkdwZnVqOF8tZUtaWENoUjBQaFJ0ZGFlbnI1NEdwX1BNSXI4eWNORlI1STNJdmJELTBjQnU4N1ozeXYwZ2hMbWtIcVdHXy0yXzcxTWtSSFFIbEhPZ1haVGpOTEZQTTdLcEt3?oc=5)
+  - **记者名**：未署名 | 2026-12-25T04:33:43+00:00
+  - **摘要**：China plans to boost spending next year to prop up economy Reuters
+- **标题**：[Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVcwY19EMUJqZllNaWlCc1lIVVNOQWxCQ1o2amQ0cDctamVPb2o4U3R6UlB3b19UeFVmTmU5Q0wzVnNpUHF1dU1jUURjdU80V05uWnRadS1rNGpzZW9xdjZzLS1OLUNHTjE0bXNBSTduV01mTE5EMnp4bXZuTUZsbVJLeEx1eUNPUWR4Si16Rzd1dzJNMGt5N0cxRWxoZzV5MHNfVEF2RGlidHV4QWF6aTYzeUVHWWd5ZEE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T02:56:53+00:00
+  - **摘要**：Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties Reuters
+- **标题**：[Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system - Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5)
+  - **记者名**：未署名 | 2026-12-25T08:17:08+00:00
+  - **摘要**：Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system Reuters
+- **标题**：[Australia's east coast battered by rare Christmas Day storms - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzdWclU2UFVaTkNYUHBBMDZTZ3k5N2hISlpTa19ib0tDMDFpVUxIUE95eFNONWJuZnk2NEFuZDdrZFpmdWFMek9xUGxucnUxckJ0R2swMnFyY0tSVjRWdUJvcERjelczMWt6NU5VbXNKUFJOYWFCaHg5VllRR3VYdVhLUFdIVlc0NnBaRFhseGdUWkp6NVdpcGNaSzQ2Q0tzbWVHOGtLQndVVm42bm03c3EwTkFQZ00?oc=5)
+  - **记者名**：未署名 | 2026-12-25T07:45:43+00:00
+  - **摘要**：Australia's east coast battered by rare Christmas Day storms Reuters
+- **标题**：[Russian government says new equipment at oil plants will boost fuel supply - Reuters](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:41:43+00:00
+  - **摘要**：Russian government says new equipment at oil plants will boost fuel supply Reuters
 - **标题**：[Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5)
-  - **记者名**：未署名 | 2026-12-24T21:53:43+00:00
+  - **记者名**：未署名 | 2026-12-25T03:03:01+00:00
   - **摘要**：Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world Reuters
-- **标题**：[Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' - Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn?oc=5)
-  - **记者名**：未署名 | 2026-12-25T00:12:09+00:00
-  - **摘要**：Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' Reuters
-- **标题**：[EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say - Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5)
-  - **记者名**：未署名 | 2026-12-24T20:52:38+00:00
-  - **摘要**：EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say Reuters
-- **标题**：[Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5)
-  - **记者名**：未署名 | 2026-12-25T00:42:55+00:00
-  - **摘要**：Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes Reuters
-- **标题**：[Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite - Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdS1xZm43bE5VMHpsRzRkSmFvc21faHBOdjFCdDJPUzFUUXlwY2RsTU5Va0hWcm4wTE1lY3Vqck9xMXFZUmlRZGw4d2RYZlFkeEtpWUN2TnAxNTNmT1U0bm0yNGRVeDdGY01WNDkwMlpVOW5pX3VRLWl5XzBNd1lIbFN5d3RpazU1aFBlYV9kc201UVp3VVA0WENSUDlrN3d3cWpuRFlTVzNBYllJRlFXRjUzWkJvd3RYMFFleGFrTGNzRlhB?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:55:06+00:00
-  - **摘要**：Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite Reuters
-- **标题**：[Libyan authorities reopen Tripoli International Airport after 12 years of closure - Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0dISUpoUk1PN2liSGdFZjgwY3FvQzE3bVlCcHYzX2xwcnZ6RVVBYktrRWdwbllSbVBBWTVoeGtUUFA2ZVlEV2tOVW1qd21vTzFPNEd5bFRXYmJ1ZnBPMHBXZ0wxR0ROMnVERHhFZlFXRUJJTUlDT0c2WTNLYXZQNVh2a3FDeHlQZk9mTG1yN3hmN2ROUmNKcU9DVjhocDVySXZMSWM1a2RBOEhnN1p0SDF2UEVOZWxTejdUNHdyNTB2ckgxQlE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:03:13+00:00
-  - **摘要**：Libyan authorities reopen Tripoli International Airport after 12 years of closure Reuters
-- **标题**：[US judge blocks Trump policy that removed migrant detainees' location data - Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZUZXaGoxYlprWklyMTNqUWRKWnJSVVVoSVVNQVJrQTNnTFZZVEFfczVGWGxMemIxcEUxZGgzNTNnNWZ0MFhQNkEwYm1sa1V3djV0bkVSYzlvNEtzRTFrWHc5cnh2WVVFZFRDOWhIeVVQdVR6ZTdiV2FkT0hWZU5tY1NFU3Rnb1FEemZxTmFRcGRjNUxvNE9wUW02VjNlSDRzT1VacE8yQ0xmQS1VMFB3M3RnalhfYlVFb1V5Y1dqVmxVOGxl?oc=5)
-  - **记者名**：未署名 | 2026-12-24T20:44:47+00:00
-  - **摘要**：US judge blocks Trump policy that removed migrant detainees' location data Reuters
-- **标题**：[Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say - Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxOY3lwc0xtZm05S0hVZXVWQ1BacHROdklSYVpQdU1vVmlmMFlPUmF2UjlrWnpLZmNtU2I3Z1BKdlVSckJRa3B0c0NlcG8tcXBPc0RIYV9QRkdiWnJmY09Wbm04ajVnU3FIaDA4ZkZsM1pMcjRaOFBXLW1XV1NWUVVBVmNRZFB0OHZ2RHU2M1JSN0F2U1ZfZEZpcGlLaHRJWWNiLXI3a1RsQmQ1c0k3UjQzSzE4aDdEZGtpWVVxSUZlaFRNRGdOS1dCUGd3?oc=5)
-  - **记者名**：未署名 | 2026-12-24T21:14:25+00:00
-  - **摘要**：Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say Reuters
-- **标题**：[Trump signs memo seeking ways to prevent offshoring of white-collar jobs - Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T18:42:25+00:00
-  - **摘要**：Trump signs memo seeking ways to prevent offshoring of white-collar jobs Reuters
-- **标题**：[US state attorneys general urge regulators to reject Dave's bank charter bid - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxOZHV4WGFqS2toeFZaZmFHUnYtVjU4TDYxemxVWTV6c2N2amNrV2ViUTN5RTltbnVJOTd5MWF2UGxYUC01YzN4Ml9RcDFmTDRERVB6REJrVTN4TFhtbktDbEIyZWtFcXV4ZC1xVVpLcWlkZFVUcURtV1dRdnpSb1ZjV1puaFM0Um9jMEJBRFlVMzM0ODd0Vm42N3VRVFZuT2wtcG1ZczlBTzdLcHU0MFdtRVZ2bG8wZHFIakE1ZmJWYjFNNUY2WUNJ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T19:57:34+00:00
-  - **摘要**：US state attorneys general urge regulators to reject Dave's bank charter bid Reuters
-- **标题**：[Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5)
-  - **记者名**：未署名 | 2026-12-25T00:41:20+00:00
-  - **摘要**：Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters
-- **标题**：[Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving - Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2E2eE9CUGJ1aDdqV3VMeFc3WU9TaFlnRU9SZ1IzRThlT3MtZ3ZmbmRPcDhfNy1kTHh6WGRlUi1uWGxqRFB3bDhQS2lPMTRGX29ubHFDaXlmbjlVV2EzM2huM2VnOVNQSE03ZF9tMjdxdTl5Z20xbXNFNEp2MkRoanhRX3N0Y1JpWFhfdG02YzFMaEpzM0M0YWI0amhBLVplVnhmY2pQRWR0dVdLbXlaaG5ZMFZKUnZuSVI3bEViVTRPSnA0SzNtQXFDVENxdw?oc=5)
-  - **记者名**：未署名 | 2026-12-25T00:19:07+00:00
-  - **摘要**：Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving Reuters
-- **标题**：[Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power - Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmtoVlRfaS1qamJZd1EwY0xUTlgwTncxWnhIWEhjUUdoTEZ2NEhVY0h4Qy1hR0pJa0t1NHRwM21lZHMzUnp6a3dLMDJpRWN6VXcyUmYzN2F6Z3d1NVYyQ0pkd1VjeTRqSmFWMXdaRTh3YVR1VUFKSXRUTFJZMWozMktDaUpsMFMtME40NVFsdDhDUUMxSWNMUmdHVXBSZUR3anJMYU1wVlpEMW1LSTRYNThoSDhJaEpaVlhn?oc=5)
-  - **记者名**：未署名 | 2026-12-24T18:52:05+00:00
-  - **摘要**：Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power Reuters
-- **标题**：[Death toll from landslide in southern Peru climbs to 64 - Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxONi1XY090WFE4a3hsNlVCU2t3b0wzaGFKNGZRYWZsVWd1bk5sZWRxVXNudWQ1RE1LZEJuTjNJbEUwQVZfYTB5NzdMMENOZlpRc3M0NFp2emRjVTJiUHJoa2RKd3gzVHFiNDQ5YV9tYnVpYkV3dm9ldlhSamVjLUpmRFdNSWk0LTBmSDk4WUdpUGdKaDR5NE9vb0gzS3lydTM1SFFv?oc=5)
-  - **记者名**：未署名 | 2026-12-24T19:48:19+00:00
-  - **摘要**：Death toll from landslide in southern Peru climbs to 64 Reuters
-- **标题**：[Kid Rock, golf and a pardon: Trump's clemency skirts rules, even for repeat lawbreaker - Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQck1CbVl2SVoydjVPc09WeGVUd080ZmVxUkJtT2F1b216R3QyczRCT1RobWotNFN4RFlGdVVzTTBaQV8tLURJbW82R2pia1BkcTNDcmZDY01QMGpNZjQyOHI0YzI5dE5RckRiTnZKZm9oandCYkJabFNaS3l3dGlIeHYxVWJieU1MN0lWeWxteHItTjQ1U0xHQ1dISmpRVHBMWVdVaTh3RXU4U1oxRTlJOGx6d0VDRWNV?oc=5)
-  - **记者名**：未署名 | 2026-12-24T18:44:52+00:00
-  - **摘要**：Kid Rock, golf and a pardon: Trump's clemency skirts rules, even for repeat lawbreaker Reuters
-- **标题**：[Burry of 'Big Short' fame takes stake in UK's largest housebuilder Barratt - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaGd2b29xeHlmakdlTlJYNW5UQnBnZUo1ZEw1cmhDVG5UM2ctYVJVOVFKcl81QnBSelYwWDU3RGxlTkM3bzlDNjdPbkhvNGROWUpaUUJ0RGNkU1RLSXBwa0NVX0VldUlvUmN0d0FwOXdNb1pnc2pYOXlrVjVPOG9DUGVfLVZ4VjRkUGVLQ2JrQTZIV3lFc1dqcC1MZ0JqdFJmaHQtY1BkMmlMMnc2R1FXclZhRnE3S1BNMUE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T17:07:35+00:00
-  - **摘要**：Burry of 'Big Short' fame takes stake in UK's largest housebuilder Barratt Reuters
-- **标题**：[Floods kill 115 in Congo's capital this week, health ministry report shows - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1docGdVS0pPU3VRamM0SFRWUmxVMzVMVTF2RG9QV2tSNUQ3aTN2NnQwSnJNRXNNSVoyLTRCOEFaSEdmSjdzbDZoRElxRVlBdjIxVlpwVlc0ZWxvbDNYLVNuMHN2LXc3MXU3SzZDamRGY19SYVhtNzlRV3QtdFZfaV95UTQxSkFwOExWOTNTWGRQclNLdzE5TGY0LTVmc1piZ2JnbGlZLWxqSXhSWDVvN0l3YWszSGh3VHc?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:26:12+00:00
-  - **摘要**：Floods kill 115 in Congo's capital this week, health ministry report shows Reuters
-- **标题**：[Cuba on edge as rumors of potential US military action rattle island - Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5)
-  - **记者名**：未署名 | 2026-12-25T00:08:18+00:00
-  - **摘要**：Cuba on edge as rumors of potential US military action rattle island Reuters
-- **标题**：[Meta ordered to halt sales of smart glasses in the Netherlands - Reuters](https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5)
-  - **记者名**：未署名 | 2026-12-25T00:17:18+00:00
-  - **摘要**：Meta ordered to halt sales of smart glasses in the Netherlands Reuters
-- **标题**：[EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say - Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5)
-  - **记者名**：未署名 | 2026-12-24T19:36:17+00:00
-  - **摘要**：EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say Reuters
-- **标题**：[Six killed after lightning strikes soccer game in South Africa - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxNLTJ1Z1BxWVB5Yi1yLWtpMGkzb3RYVzBiY2xMdFJScEZFLTNwc3l4MnNiXzlJSHRiX1JudmRvZE1NTU1CLS1vOTVPMk9UQzluSEpUYnBqYlJSamFmQmF4N3RKSUxIUllIc2dLaDRNQUJMRXo5Y1YyU0VyZFlXMnJYUW5laVRTVmlrQnVkRE9MN0N5WUdIWVIwcm9zRldLNjQ4bVA1ODAxZjlWcnlTLXE5T1ZlWnVXSHM?oc=5)
-  - **记者名**：未署名 | 2026-12-25T01:20:46+00:00
-  - **摘要**：Six killed after lightning strikes soccer game in South Africa Reuters
-- **标题**：[Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T21:39:47+00:00
-  - **摘要**：Wall Street ends higher on Christmas Eve on trade optimism, megacap gains Reuters
-- **标题**：[India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations - Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVFLUzJicTRxMUZVN1ZjR3FHbXVYdkhsd2EwcFMyTDdRNEtHcC1nV2k5MmNYOUlEdHB6MGk5YnNYaTQtTVpnb0ZHdEx4U1R1UlMtYk9aQ3o0YzZhSjQySzBDQ19hNFRVWWRhSy1mZ1c1UkFOcWx5bkJrUmxQbTE1MW9aYnluQUVUQlY0NUdDTGFqSmdtT2FRbGtPYkZwV2hHckZ5UUFCcFppRHFYMGRmNGtEMlpua3lnWjFuckNWcm1mZw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T17:44:36+00:00
-  - **摘要**：India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations Reuters
-- **标题**：[Doumbe hands Paul another devastating knockout loss - Reuters](https://news.google.com/rss/articles/CBMimgFBVV95cUxOMElUcUsyTFNOMC0xYU9EbkpYcGZ4QjRBVXMxU09obnlVWDFCLVFvNWtqNVRoTmMtdFdtSXNZS1MxZUNxUzEzdXQ2UXRYeWgxWkdFS0RXZWowd3laSGRSdGt1Nnp1TnRjQ0lycGpVWFN3bzJPa1lQaVNZbnhOOHctM1Y0aHVMb1hLR0xkeGtWSXBSYWFKZ3h5R2VB?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:34:29+00:00
-  - **摘要**：Doumbe hands Paul another devastating knockout loss Reuters
-- **标题**：[Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:57:18+00:00
-  - **摘要**：Ukraine and Russia trade blame over violations as Christmas truce begins Reuters
-- **标题**：[Ebola cases in rebel-held Congo exceed official figures, documents show - Reuters](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMUdxVjlXNHBqZ3hsWFJSV21WbW9pZVdJWGdyMTV1UVFGa3pxQkFnRGk5dklvZWZpWDdCZGNPSHNKSGJQNDRUSVg4UHhwQ3hWZHo0Nl9Wc0hFbTlwV0dJY0szWHNOblBJNHBDUzhHcXl5eWxVRWhHWG5HWmotSDBWVG1aN1BzdWVGRWRIblhPZDJLcHpqbEkxZVZ6QzQ3QXlsemZQQi0wRG1UT0t3N3ctQ0lkSC11SFpkUTdtand5dmN2SWJsbzZGMVg0SEhsLTlhbkF5dXB3?oc=5)
-  - **记者名**：未署名 | 2026-12-24T16:09:43+00:00
-  - **摘要**：Ebola cases in rebel-held Congo exceed official figures, documents show Reuters
-- **标题**：[Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5)
-  - **记者名**：未署名 | 2026-12-24T14:18:03+00:00
-  - **摘要**：Bombing at funeral in northwest Pakistan kills at least 19, police say Reuters
-- **标题**：[China competition, software costs push Nissan towards Japanese rivals - Reuters](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ2NzSTFFdUttakFLcTJhaXY3Yjk2a3ZmdVdkVFEzaThfaEZzUGxvZXRfb2tvR3RSYmU2TlJ4UXhzdDl1aXl4MUpMNGY1ZjhZX0JyYXlMTVBQSFRxMmp1VVJZdXJjSk83LVdrRmI4b3lTc3BFeWdOelZZNlYzcmtYb004T2hseG9Md000NV9PYmt1MnZXcTVnTHc4VGc3eHdYeUVYRlRQZkZHUHI4bEdBa004MVM0WFNzMGlPZEF1cGZEQ1hZQTVFZThQYWVJYTA?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:31:28+00:00
-  - **摘要**：China competition, software costs push Nissan towards Japanese rivals Reuters
-- **标题**：[Canada's budget deficit over first seven months of 2026/27 at C$10.97 billion - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFFyMF9Vbkw4U1Y5dmdWQ0VuMzdTMmZ6Y01TR21ha0ZvMzd0Vi1hSHJMdk9rcjJJVWF4N3EzSXNqZTJqb2ROTWpQRllESjRsZ2hZQngyZjdraFp0NEVuc24tdGtYdTllaGI2U19jdlhWREZKcFpra3pCbEJoRElFSEdaczg1WV93VUxUMW4ybUtTOTNsdzZwSGM0VnFzTVpmRFhhTXhPZXFWcDhrb3FEVTlKZkxiU05yQ1E?oc=5)
-  - **记者名**：未署名 | 2026-12-24T16:27:56+00:00
-  - **摘要**：Canada's budget deficit over first seven months of 2026/27 at C$10.97 billion Reuters
-- **标题**：[Fire destroys several hundred homes in Cape Town settlement - Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FMajJrcndGNTZTX0dEWVowWTlaNGEtcWxEWEROZGY0amFoaHJ0MGZHOFBZM25OdjNscG1JVVdHMWdaaF81czRkdnZOajRVNXJleWpzTlRVSDFTTXlSREFiT0RDcDdxdVpIV2Z0TGI0Sml2YVVmNW13UjFETFQxWnRIVFlZNHc0X0k2Y3BQOGIxeDRLUXdsb25DRkYtX3ZWdnhzTlppSjJKNVcxV0x1S05Kdw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T15:51:44+00:00
-  - **摘要**：Fire destroys several hundred homes in Cape Town settlement Reuters
-- **标题**：[Air India to more than double Mumbai overseas flights to counter Pakistan airspace curbs - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzlSVnVYRjFmU0NqeWU5TnBNcHBnRzJQWkM0X3dRWnVyUWNSYXZqbjVhdG1idzVTYTlwMDRnQkRJQWhNdHlSa3pRYVBZckw1aWtlSE9MVThQU3l6cF9pRzBDWHUxeXNIYzBaMS1rQzMwNTJqdlM3cEE5NHpYUkhVaV9SRVVEZ2ZoS1dKRzBTX0MwZ0lqSGJyYm5iYkM5NXZIQTVibzVuOFRseEgyM0tyMG9USGVMejNWdUtZYTVuamJKT2ZtTXJr?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:34:14+00:00
-  - **摘要**：Air India to more than double Mumbai overseas flights to counter Pakistan airspace curbs Reuters
-- **标题**：[US judge dismisses lawsuit to block Trump's presidential library in Florida - Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxPOHdFRW9kb3BTWnhJSlFyVmUtU3ZHVUljN0hsbU5RVm81bXI3dU1oOWdSSlJBeGgzNDhBWGNOQWM4SXNXbzlUVUhBc0syT0NhQVJmVEV4UV9CNjNSQlJKMUV4d3hMY0lUT2VSQkxkVFN2SVNvSTNYTEpZSVN4M2ZmVDEwY2hySkQxWHZXam5jbjBKcm9FZEEzMzN6WVNERUM1UzJTVms3VmJlSFRFTUJDRVBQVU9GT3RzOEZOVk5B?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:24:27+00:00
-  - **摘要**：US judge dismisses lawsuit to block Trump's presidential library in Florida Reuters
-- **标题**：[EXCLUSIVE: How China's Dreame went from $2 billion in state pledges to bailout - Reuters](https://news.google.com/rss/articles/CBMitgFBVV95cUxONFRVLTBXMUk1azRtd0xJdXZMZFhZb1lIaFFwUGxkb3M1UmM5YU9XVlFiZnlwUnFPMTlMVzRBcWZMNVlFOWlKMnhYY3MwMUx6cjlWdjVsVEZadU9mQzhDSmpUbmV4SE1aSld0T0FndHZSMGNnWVB6ekJzSWJtbUp2Tm5KTzhrVTVnVnNoX0lxY3V1NHZ3OGdWb0dEOW1HSHUtWFU3cDc1cFp1ZW9fd29sS1UxZTRYZw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T09:20:21+00:00
-  - **摘要**：EXCLUSIVE: How China's Dreame went from $2 billion in state pledges to bailout Reuters
-- **标题**：[WHO says Chinese authorities reported no epidemiological links between MERS cases - Reuters](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOHF0RXJ3ZDdtQTg3ZXVPMVFaczF5ZXJIMDNoMnR5cUg1Y1FiWC1vTExhS0xldzFWZHBlNm8tbWlEazRydHM0Tkw0aTI2aWdiMlBKeDd4Uy1yY0lYalVhZG1GSmhrLTI2Z1Nia2RVaVp1NFhsSEg1LXNYSTljRGRoVGh4U0xOS3lGMFItMXBmV2J5Q2JPeWpuSS1CaGpFSEk2bXZNQWtzZ25ld2ZqclNRWTdnX292dmFGX0dnN1BUU2NlaVVJV2xNTHB5YTNRaUxiWUFfdUh4cXZubHdIZ2pESA?oc=5)
-  - **记者名**：未署名 | 2026-12-24T13:01:11+00:00
-  - **摘要**：WHO says Chinese authorities reported no epidemiological links between MERS cases Reuters
-- **标题**：[Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters](https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T19:41:31+00:00
-  - **摘要**：Wall Street higher, dollar dips as Trump to sign chip crackdown Reuters
-- **标题**：[Carlsberg India shares surge on debut, boosting interest in liquor IPOs - Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0t0UjFEV01rZGpIV0J4Zjg0QW0zZnpBTTA5WElvQ2I0ajNkd1M4Y19VR1hvbU5XUkFlUks3c0pNUGZjbWtQWkxKZ2JKa0U1TWNqajZkd09CUFoyXzFHV0VkcWh4QlRCamZEVW5seFNOOWFXV1dBT1owUzhaeDU1MmYwYldpMVN1WkVialYxOTJsb1FJZEZYR2lfMjZDRUdLTHhoZDA3NWN0RU5QSDI3UnJaMFU1YU5rVVFMSTE2VQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:53:39+00:00
-  - **摘要**：Carlsberg India shares surge on debut, boosting interest in liquor IPOs Reuters
-- **标题**：[Malaysia's UMNO rejects king's call to keep ministers in office - Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxON3RlM3UtOXIxbEFUUlFtTzkzVVZ0YWZ3Sms0T1l4M09HUmdfR19NTy1PVDBXaWhXN0FrLUVwWTZhZUpsNkVlY1NuVHJvb2FfbVhaSUFTY29pX19GcmtNQk12MTVpVWIzUVZhdlIxU3c5WTdtNXdoSjZtb1VGWmNkaGNRZlZDX1h6VGthTDJIcFQ0bWNFa3V4MUtIZHFLOTlaQUUzUjJJSEp6U1VqdXREZlVnUXlnNGE4ZEFVX2pn?oc=5)
-  - **记者名**：未署名 | 2026-12-24T09:39:56+00:00
-  - **摘要**：Malaysia's UMNO rejects king's call to keep ministers in office Reuters
-- **标题**：[Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5)
-  - **记者名**：未署名 | 2026-12-24T17:06:54+00:00
-  - **摘要**：Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal Reuters
+- **标题**：[Detained former Ugandan military chief and opposition leader released - Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMVBTQjNaOHllbDVETWFJa1RDeDNTaFZiYTZ3ZV9HYXJtOGhUQVNXcTNiWFEyU1A1UlhPQXNlamFSalU1YWRNMHFmZXdNa2tjand0cVdPUnNpd0QtSWp6bkFIVTRyNENFZnhZQlZIdlN2QU5PS1RhY09QM19uNU5sQmJfdUlhNk4yck8yWm9ibjByMUcxRTlXeHRUUklIangyU3FoNWFMRjljMGliOHRGdF80d1c?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:51:47+00:00
+  - **摘要**：Detained former Ugandan military chief and opposition leader released Reuters
+- **标题**：[Japan's record budget rides tax windfall, but long-term fiscal risks loom - Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5)
+  - **记者名**：未署名 | 2026-12-25T03:16:35+00:00
+  - **摘要**：Japan's record budget rides tax windfall, but long-term fiscal risks loom Reuters
+- **标题**：[China's central bank vows to maintain financial market stability - Reuters](https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T11:06:20+00:00
+  - **摘要**：China's central bank vows to maintain financial market stability Reuters
+- **标题**：[At least five workers killed in coal mine explosion in India's Meghalaya, local media reported - Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T16:24:03+00:00
+  - **摘要**：At least five workers killed in coal mine explosion in India's Meghalaya, local media reported Reuters
 - **标题**：[Taiwan condemns China maritime drills, urges ships to disregard orders - Reuters](https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5)
   - **记者名**：未署名 | 2026-12-25T02:17:43+00:00
   - **摘要**：Taiwan condemns China maritime drills, urges ships to disregard orders Reuters
-- **标题**：[No precious metals market report on Friday, Dec 25 - Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5)
-  - **记者名**：未署名 | 2026-12-24T20:36:58+00:00
-  - **摘要**：No precious metals market report on Friday, Dec 25 Reuters
-- **标题**：[Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T18:56:25+00:00
-  - **摘要**：Dollar heads for best year since 2022 on Fed rate outlook, yuan gains Reuters
-- **标题**：[Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T20:01:53+00:00
-  - **摘要**：Oil steady as Iran fears ease; crude set for 40% annual gain Reuters
-- **标题**：[EXCLUSIVE: India weighs easing pilot, fleet rules for new airlines, sources say - Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxQeG1idHlVVFZBYkJxeGFlanh4R0lYdTM4OUk5WFUtVW9tV0RLNWtUdDBPRVZlcl9SM19CV1NWcnpWSm41c2sxZk1tamktaGw0WTIwTzRyX192SkVQNy13Ujl5YlYtWFR4bDhtdjVvbWJaTHBIemNLcUl4V3h4MXR5QjFLVmplZ0dJWVYzSHRnUnRUbjJRQnpyWVIzUG5kYlhMTW02YVgtcGkyZmpFZHM4?oc=5)
-  - **记者名**：未署名 | 2026-12-24T09:17:09+00:00
-  - **摘要**：EXCLUSIVE: India weighs easing pilot, fleet rules for new airlines, sources say Reuters
-- **标题**：[US Senators press EPA to reallocate biofuel volumes lost to refinery waivers - Reuters](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0l4YmxFWlE1QUxSMWp1UUtYaGpoVWlrb0M5RTFLUi12M05vbVRmV3FQU0lQTG5WVWMwTG5IaUNNck5SMmVHNWVWYXI3dkZTM2MySm81VnFReFpuTXJyRVBLV2FCWUN4TkR1ZE90U1duUXdUWFVoeXlrM3h0TTgzbVNsRHJkbDhGWFR3emxnMVI3WDNxa1N0dGVLV21EbHFMc0xoal9CSE1lZS05Z05tSC1TZU1nek9NenpiZmozYkM?oc=5)
-  - **记者名**：未署名 | 2026-12-24T19:27:35+00:00
-  - **摘要**：US Senators press EPA to reallocate biofuel volumes lost to refinery waivers Reuters
-- **标题**：[Indian shares post worst week in 2 months on rate, oil woes - Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:32:13+00:00
-  - **摘要**：Indian shares post worst week in 2 months on rate, oil woes Reuters
-- **标题**：[Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer - Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5)
-  - **记者名**：未署名 | 2026-12-24T15:13:04+00:00
-  - **摘要**：Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer Reuters
-- **标题**：[Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say - Reuters](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOXRZX1RseG1yb1h0OHZLREVpbHk1LURlLXdYZG5TaVFmMElqNW5CQWJrTTRWR3RVME9SMnN6d2NqUXp2dVRJZGRQc3JLR3Y4VzNmNDBqTmFvRTFoTHhsdWNYX3ZqcVpOOENINXV0T0RVS1NwdURwSW9BY0pYNzJ0dnE4NDVVbmpjYjNuTmhUSnNBeGxvOXpEVTE3WjNBWW1QcjFsU25XS3BTUzNpVWhZVExWdXlUVnBUVkszckltVElPVGF2cl9ob1FFS2RnV1lv?oc=5)
-  - **记者名**：未署名 | 2026-12-24T12:12:33+00:00
-  - **摘要**：Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say Reuters
-- **标题**：[Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:44:56+00:00
-  - **摘要**：Trump signs first US farm bill since 2018 as growers struggle with high costs Reuters
-- **标题**：[ECB likely to pause rate hikes at next meeting, Stournaras says - Reuters](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkc3ejIyYk85alpraENzbFh5QWhtVE5SbWxTbjVFSHNtMjRPSjd5Mk9UNWZJcHlGdlNqb2ZwY2tPTjVmSU1RMUM4bXBUc1huRElWaFYwUkhqUV8zdlVvN1NwNTZEUi1PUlM0eVdMT0Z2RllHeF9JUGdqVHM3d3M1MU8wMHdSTGJFZ1B1cW9YNmZ5QUNJN0tMTzVPZ0dfMU9ydXhvSW9Sa3RPb0phYkE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:01:22+00:00
-  - **摘要**：ECB likely to pause rate hikes at next meeting, Stournaras says Reuters
-- **标题**：[Private credit roundup: As 2026 closes, redemptions ease and loan stress rises - Reuters](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnB0alpZVEhORkZjX3RHWnJrV2ZJTDNuSE5NZi15Q2xPVDE1Nkl6LVRHVGYwSTV5eFFqbDVFeUFiUUhhUUpVZXE5UE1aM0NocTc2MFdkcHJGclhaek10U0ZEeGdzVEMweHZmZDg1RFV1RmpOV3hhRjU5MXFJdl9sODhRWWtud3ZncVg4RlQ3aWc0c1R4dDVyWkg0ejljczc1ZG5HRVF1bTZNZlhmY2JFMjZBQ1JST3dwNnM4VUUwR2toZHc?oc=5)
-  - **记者名**：未署名 | 2026-12-24T17:05:29+00:00
-  - **摘要**：Private credit roundup: As 2026 closes, redemptions ease and loan stress rises Reuters
-- **标题**：[Bank of Japan highlights AI as key factor affecting rate-hike schedule - Reuters](https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEhZRTR3VTRLSTdDWHlFcUdNVms5NWxuRWhOWnNsMnF5Z2FfaUkzUUpHbGZjMGRKWDRsbnJXeXdzbjlOZWFrc2FKTXZjMlBBTjRxUkhCYmpwLVBfRlZWemt2bFQxNUpwUW9oQVFWd1ZlN3I5Yzc2NTk3c0tRRXdjckVzMXYxbmhmb2NzLS1HajI1SWJDdzQzUXVpZlA0RUlwNUw5djBsZlBOYXVVTmVVQ0RCZ1c2UQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T09:27:55+00:00
-  - **摘要**：Bank of Japan highlights AI as key factor affecting rate-hike schedule Reuters
-- **标题**：[Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached - Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxNbXJoWWlZaUk5bEliVmd1UHR4algwMWFTeGFSZHJlTUZ5ank2NjVmdUU4OFRxRnA2dXhCWkgwUGlvY1NCNXQwMlhqVzBaYTRLUkhlNnota095UzByemRzYkRNcnY2b0xaVDNyUE92UFVlbU1zeTBwR1ZseUpfMkpyaWlzVDFyX2oyLTFtRnlxSGQyVWtUX0tzNGRxZEdwWlB4cUtwbHc3eFlmZS1ja2hRclhxd3NtbVJ2cDJONVpfWW5PTC1BM2JXM0VyMA?oc=5)
-  - **记者名**：未署名 | 2026-12-24T17:03:11+00:00
-  - **摘要**：Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached Reuters
+- **标题**：[South Korea battles oil spill in rough seas after tankers collide - Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3F3RW5HLXlqdzNnT0Z2TFNTZTJPM0Z6YmladDA3ZU9EdUdNZ2ludlBZdzNrWTQ5MDJtM2ExdS1sYUxzakd3M01lT19jMktzdklKa1lGRzEtM1hNVkpXYWpUaG5kZFpNU3pKakxnaEpicnM2VEd5b21VTHFMRTU5YjgyblBhVnI2QVExZzlFTXlTWTNhbzlHbEhoYUc4NEtKMmhobk1hamZoMTVCSUV4MGRlbGVMU3A5UDFj?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:11:43+00:00
+  - **摘要**：South Korea battles oil spill in rough seas after tankers collide Reuters
+- **标题**：[NORAD tracks Santa's Christmas Eve sleigh ride for 71st year - Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSGpqRzFCOU9UV2EySUJDODc5RFVxSkpKcXRSRzlhU1pjXy1YN2pHejY5R0FJT2xIYlo5Ti02Mk0xT2ppb25PN1dWcnNuUHNkelpZZmIxcTYyZzlvRUFXTDhtUy04aEpqUW1ISG1OWkdSNFZfOE9hYVhfYTVMZ3ZhcFdVNU9JVDAyZ0l2d21NckQ4ZVhZd3dGUjdZT1ktZ1RtRXkw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T02:49:43+00:00
+  - **摘要**：NORAD tracks Santa's Christmas Eve sleigh ride for 71st year Reuters
+- **标题**：[India extends order for Tata Power's Mundra plant to run at full capacity until May 2027 - Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2pRUUR4Vk84eE84NF96NGJnUEZKamhWVUdSVkJtLWdhV0VBLVVaNFZBN2xJZkVYSkFLVWJhUzhhaXNldm1SR1FEWk51a0I2SHlYMjJNX3Rxbk5YU2JlSmJRdlY5U1BhYUlwN19KTVc4V3Z3ZVR6TW1HSjRqN1RKa0FEd0hzYzJ5WUEybkVmWWo1UGJ5ZXU3UEtzSGVZaWtjTDIxald3MF9ldmJtcXlIV29mRklaT2JpYlNCVGh2MlZmT3FTUXU3Mw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T07:14:35+00:00
+  - **摘要**：India extends order for Tata Power's Mundra plant to run at full capacity until May 2027 Reuters
+- **标题**：[Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis' - Reuters](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUVMUVZ1WTZTbEt2c2k4QlFiRFhfNG9yVENPdkJ5V09JNk9xNmNBM1ktN254a0ZrdV9iWDJ2TUtHQjFPS3ZWRDNyRmNDLW9iTHpXUVYzNks0cm5NNjlZTDZNY2VUMzRRemYyWmw3cmNsN2c0UEc5a2tLSGpuYjRyVVRiWWNLNmZJS3J3YXZHN3dHVXRRWkNVYVlzNU5zVV9YaWtic1JzWWZXQWNXSEpDXzVUVm4zUQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T08:40:47+00:00
+  - **摘要**：Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis' Reuters
+- **标题**：[Uzbek president promises banking privatisations and IPOs in 2027 - Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcnNFcmxodzRtZnY2S05PU2MzWk5GVmIwTTEta3VlYUhUclg1dXdaaDNIekVoZzdzY2FSNmI4SElXOE9vX3FKY2V0dUNLbXp0Y2tKelpoOTlZcmVUVFozOEduaWhyS0RCaTZxaEF4VDFWMTNTMkZtRVVaaVNSM3poVmg2UTV0bm5nZGJHSlotTmZFWGVPUV9lUGo2eGhmQXc2SUZ4UHNld01XMkdBeEJCYVBn?oc=5)
+  - **记者名**：未署名 | 2026-12-25T11:09:43+00:00
+  - **摘要**：Uzbek president promises banking privatisations and IPOs in 2027 Reuters
+- **标题**：[Japan residents sue GLP to halt data centre project, first suit against developer - Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVZqdWktV094ZkZXM1Bfa3lpOFF6a25LQy05X1VHMHl2VEJDRGdOZ1NJUXB4U1hlb0NKZ2U2NjBSX1BDNlFKWXlRdkZ1eDJybk9maWFZMm9DdlRBZUNDSUpBVkZ6bTg0VjA4WTVmWTEyU3pOcm1Gdm9YUkVZV1F1cENUaDF3NzM0Q3lDOGdrWndwY0FmWnp6Vm5GTGl5QUJQT3ZRdlhRdDN1eGlGdGIzR0Q4RG1pX045eXg2R0RKMVFPaFk0N3B2Ml9R?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:11:44+00:00
+  - **摘要**：Japan residents sue GLP to halt data centre project, first suit against developer Reuters
+- **标题**：[EQT-backed AI services firm Straive files for IPO in India - Reuters](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2VDUjMzRWo0VEdvRWRaUlJITnA3OGlGVG1yM0lCQm9ibThtR3B5a0kwdHlrNlJlZ2dKVXJnZnN5YUJqOEp4RkdqdUNWM1RNV3JOaEE3cmNsd25qVlhQRk1uY3JTd3AwaGVndXRmNDFleEZ6TExNYlZsWVVHOTBsTnczWWlrNzdLQnJxbEM2aDE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T14:29:35+00:00
+  - **摘要**：EQT-backed AI services firm Straive files for IPO in India Reuters
+- **标题**：[UAE markets subdued as US interest rate expectations weigh - Reuters](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5)
+  - **记者名**：未署名 | 2026-12-25T12:46:58+00:00
+  - **摘要**：UAE markets subdued as US interest rate expectations weigh Reuters
+- **标题**：[Floods kill 115 in Congo's capital this week, health ministry report shows - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1docGdVS0pPU3VRamM0SFRWUmxVMzVMVTF2RG9QV2tSNUQ3aTN2NnQwSnJNRXNNSVoyLTRCOEFaSEdmSjdzbDZoRElxRVlBdjIxVlpwVlc0ZWxvbDNYLVNuMHN2LXc3MXU3SzZDamRGY19SYVhtNzlRV3QtdFZfaV95UTQxSkFwOExWOTNTWGRQclNLdzE5TGY0LTVmc1piZ2JnbGlZLWxqSXhSWDVvN0l3YWszSGh3VHc?oc=5)
+  - **记者名**：未署名 | 2026-12-25T07:47:41+00:00
+  - **摘要**：Floods kill 115 in Congo's capital this week, health ministry report shows Reuters
+- **标题**：[PODCAST: Chips bill, Nike and holiday 'wellness' shopping - Reuters](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjVLeUx4QVB5eVFFQXRscGdfSHJMNEpYYzMtOTZ3NHlCMDhuWG01TV9qLUFhR2RnNFlmbU0zX2o4SnJXVGh0d0dXTkVVMEhPWmJPQ0hWaG1qc21qQ3IyVzZ4UHJIbWRSVjlCMXR1OVA0UkpERndmdFhFUzY2MHhlMjBPSEdRVmdjYjBoRFN1dw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T08:41:07+00:00
+  - **摘要**：PODCAST: Chips bill, Nike and holiday 'wellness' shopping Reuters
+- **标题**：[Lakers' Luka Doncic (quad) will miss Christmas game vs. 76ers - Reuters](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR29yNFZJRnVISEhVSXo2Z1RlNC1CTkxYWWZSMFlLLV84M0s5OW56RjZsZ0ROS19NbC1ZdXFSRDJPdG5pN3VkaHZBLVZuUm5pNWdnT0pLWWtRc1dmOHh3WHAweEtpMnZJZzVWd2tpM2M2NEZZbUlEWWt5djlCbTJRU1RZTVphYjVKOUNQc0VkMUNzQUF3UTgyWEM5NHdCNU9yTFZ3VTduZmo?oc=5)
+  - **记者名**：未署名 | 2026-12-25T03:42:52+00:00
+  - **摘要**：Lakers' Luka Doncic (quad) will miss Christmas game vs. 76ers Reuters
 
 ### Axios
-- **标题**：[The Senate's new Instagram celebrities](https://www.axios.com/2026/12/24/instagram-senate-talarico-el-sayed-tiktok)
-  - **记者名**：Stef W. Kight | 2026-12-24T10:45:06+00:00
-  - **摘要**：Two of Chuck Schumer's newest senators will bring a power base of their own to Washington next year, with millions of social media followers hanging on their every word. Why it matters : Sens.-elect James Talarico and Abdul El-Sayed will be engaging with the loud, online Democratic base directly fr…
-- **标题**：[Superintelligence is here, and we're not ready](https://www.axios.com/2026/12/24/superintelligence-were-not-ready)
-  - **记者名**：Ina Fried | 2026-12-24T10:30:08+00:00
-  - **摘要**：We're getting unmistakable glimpses of superintelligence: machine bots are coordinating by the tens of thousands to build next-gen AI , navigating our desktops at the speed of thought and threatening modern encryption. But those leaps come without a matching ability to control them, and we're clear…
-- **标题**：[Santa's new helpers: Robots, AI and autonomous trucks](https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks)
-  - **记者名**：Nora Eckert | 2026-12-24T10:30:07+00:00
-  - **摘要**：Shippers like FedEx and DHL are deploying more robots, AI and self-driving trucks than ever to get through the holiday crunch. Why it matters: Peak season is the biggest stress test yet for the automation transforming global shipping. The big picture: Transportation and logistics is the biggest mar…
+- **标题**：[America's Christmas table is changing as families grow smaller, older and estranged](https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors)
+  - **记者名**：Russell Contreras | 2026-12-25T18:46:23+00:00
+  - **摘要**：The classic multigenerational Christmas gathering is getting harder to take for granted: More Americans live alone, fewer families have children at home and grandparenthood is becoming less common. Why it matters: Christmas isn't disappearing from American life. But the gatherings to celebrate it c…
+- **标题**：[How America's shrinking child population is reshaping Christmas traditions](https://www.axios.com/2026/12/25/christmas-fewer-children-diverse-shrinking)
+  - **记者名**：Russell Contreras | 2026-12-25T12:10:09+00:00
+  - **摘要**：From the toys under the tree to the children in Nativity plays, Christmas offers a glimpse of how an aging, increasingly diverse America is reinventing its traditions as fewer families have kids at home. Why it matters: Nine in 10 U.S. adults celebrate Christmas, according to a Pew survey released…
+- **标题**：[Why sad Christmas songs make us feel good](https://www.axios.com/2026/12/25/sad-christmas-music-why-we-like)
+  - **记者名**：Adam Tamburin | 2026-12-25T12:00:10+00:00
+  - **摘要**：Christmastime is known for being merry and bright, but the music can pack a surprisingly sad punch. Think about "Blue Christmas," "Hard Candy Christmas" and "Last Christmas." Even "I'll Be Home for Christmas" and "Have Yourself a Merry Little Christmas" have a bittersweet bent. Why it matters: Thes…
 
 ### The Guardian US
-- **标题**：[The quaint California enclave where Clint Eastwood served as mayor](https://www.theguardian.com/us-news/2026/dec/24/clint-eastwood-carmel-california-mayor)
-  - **记者名**：Cy Neff in Carmel-by-the-Sea | 2026-12-24T15:30:27+00:00
-  - **摘要**：Residents of bohemian Carmel-by-the-Sea remember ‘straight-up’ mayor who was common sight around town It was only fitting that the fairytale village of California’s central coast would have a Hollywood mayor. The actor and director Clint Eastwood died at his Carmel, California ranch on Tuesday nigh…
-- **标题**：[How Trump’s wall could flood the darkest skies on the US-Mexico border with light](https://www.theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light)
-  - **记者名**：Benjamin Swift in Boquillas del Carmen, Mexico | 2026-12-24T12:00:23+00:00
-  - **摘要**：Those living in the world’s largest international dark sky reserve worry about the impact on livelihoods and wildlife after the US high court allowed construction to resume The darkness of night is the only reprieve from the infernal Chihuahuan desert summers in Boquillas del Carmen, a village of c…
-- **标题**：[Sex! Demons! Awkwardness! Writers on the most unforgettable movie moments of 2026](https://www.theguardian.com/film/2026/dec/24/best-movie-moments-2026)
-  - **记者名**：Adrian Horton, Radheyan Simonpillai, Jesse Hassenger, Veronica Esposito, Benjam… | 2026-12-24T10:00:05+00:00
-  - **摘要**：From Obsession and Artificial to You Can See Everything, Guardian writers pick the scenes that stayed with them the most Warning: spoilers ahead At this point, there’s little to say about You Can See Everything that has not already been said. But trust me when I say that no cinematic moment this ye…
-- **标题**：[Christmas on the bayou: the book that puts a Cajun twist on a festive classic](https://www.theguardian.com/us-news/2026/dec/24/cajun-night-before-christmas-book)
-  - **记者名**：Adria R Walker | 2026-12-24T12:00:25+00:00
-  - **摘要**：A children’s book full of examples of Cajun culture, language and foodways, is a ‘staple across every household in south Louisiana’ Five decades ago, Trosclair, a pen name for the writer JB Kling Jr, asked the bold question: what if the famous poem A Visit from St Nicholas were set not in a New Yor…
-- **标题**：[Trump says he will approve crackdown on Chinese access to advanced AI chips](https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military)
-  - **记者名**：Keely Aouga in Washington and agencies | 2026-12-25T00:33:24+00:00
-  - **摘要**：President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chi…
-- **标题**：[ICE must disclose location of detainees subject to final removal, judge rules](https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal)
-  - **记者名**：Keely Aouga | 2026-12-25T00:02:41+00:00
-  - **摘要**：Agency, in an unannounced move, had stopped reporting in September where it was holding those in custody US Immigration and Customs Enforcement (ICE) must disclose where it is holding thousands of detainees who are subject to final deportation orders, a judge ruled Thursday, after the federal agenc…
-- **标题**：[Christmas storm brings snow and rain and threatens US holiday travelers](https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us)
-  - **记者名**：Keely Aouga and agencies | 2026-12-24T22:30:27+00:00
-  - **摘要**：Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US saw their plans snarled by a stormy Christmas Eve that delayed thousands of flights nationwide and caused hazardous road conditions. In the nort…
-- **标题**：[Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan](https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza)
-  - **记者名**：Emma Graham-Harrison in Jerusalem, Seham Tantesh in Gaza, and Lucy Swan | 2026-12-24T10:28:57+00:00
-  - **摘要**：Humanitarian supplies reaching territory are far below agreed minimum thresholds Israel has been choking off aid to Gaza for months, its own military data shows, keeping shipments far below minimum thresholds agreed under Donald Trump’s plan for the territory. That 20-point agreement the US preside…
-- **标题**：[Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension](https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia)
-  - **记者名**：Sam Jones and agencies | 2026-12-25T02:59:32+00:00
-  - **摘要**：Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow…
-- **标题**：[Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?](https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building)
-  - **记者名**：David Smith in Washington | 2026-12-24T16:49:27+00:00
-  - **摘要**：Democrats have vowed to investigate the sale of the American Red Cross building to the president’s library foundation, which already faces legal challenge Donald Trump’s plan to buy the historic headquarters of the American Red Cross for his presidential library foundation has been branded “patentl…
-- **标题**：[Dutch court bans sale of Meta smart glasses over personal privacy concerns](https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns)
-  - **记者名**：Associated Press | 2026-12-24T14:01:14+00:00
-  - **摘要**：Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and…
-- **标题**：[Fear among doctors after AI found to abandon medical advice as patients push back](https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients)
-  - **记者名**：Ian Sample Science editor | 2026-12-24T19:00:31+00:00
-  - **摘要**：Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situation…
-- **标题**：[Index on Censorship blocked by countries named on its ‘tyrant of the year’ list](https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list)
-  - **记者名**：Geneva Abdul | 2026-12-24T18:00:30+00:00
-  - **摘要**：Non-profit’s chief executive says political youth movements in Serbia and Nepal may explain ‘unprecedented’ response Index on Censorship said it had been blocked in Vietnam and Turkey after publishing its “tyrant of the year” list and had faced threats that it had reported to UK police. The London-…
-- **标题**：[‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script](https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change)
-  - **记者名**：Ben Tracy of Climate Central | 2026-12-24T15:00:27+00:00
-  - **摘要**：Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasy For millions of Americans, the quintessential holiday postcard includes twinkling lights, alpine rooftops and a fresh blanket of snow. Nestled in the eastern foothills of Washington’s Cascade…
-- **标题**：[Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?](https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow)
-  - **记者名**：Linda Geddes | 2026-12-24T11:45:47+00:00
-  - **摘要**：Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth, scientists have documented a similarly puzzling behaviour…
-- **标题**：[‘Everyone fought for hours over a Death Star popcorn maker’: Gail Simmons takes us shopping](https://www.theguardian.com/thefilter-us/2026/dec/24/shop-with-me-gail-simmons)
-  - **记者名**：Danielle Renwick | 2026-12-24T20:15:32+00:00
-  - **摘要**：The Canadian tuxedoes she loves, the kitchen tools she can’t do without – and what makes a good gift, in the new column from Filter US ‘Why anyone would use toxic chemicals on their bums is a mystery’: Matthew Modine takes us shopping Gail Simmons wants you to be a better guest. The veteran Top Che…
-- **标题**：[When the US banned Christmas](https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history)
-  - **记者名**：Rich Tenorio | 2026-12-24T13:00:24+00:00
-  - **摘要**：Puritans banned all Christmas observances for two decades in Massachusetts and fined revelers who defied it Utter the phrase ‘war on Christmas’ and chances are, you’ll think of secular Scrooges saying happy holidays. But there was a time – in colonial Massachusetts – when a successful anti-Christma…
-- **标题**：[I’ll be waiting tables this Christmas. There’s nowhere I’d rather be](https://www.theguardian.com/lifeandstyle/2026/dec/24/working-christmas-waiting-tables-holidays)
-  - **记者名**：Tove Danovich | 2026-12-24T13:30:24+00:00
-  - **摘要**：I tell people I work holidays because of the money. Would anyone believe me if I said I wanted to be there? This Christmas, when most people are home with their families, I’ll be clocking in. People get the same pinched look when I tell them I’m spending my holiday working. That spot between their…
-- **标题**：[‘A weird lost format’: inside the UK’s last dedicated cassette shop](https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop)
-  - **记者名**：Hannah Al-Othman North of England correspondent | 2026-12-24T13:00:24+00:00
-  - **摘要**：Mars Tapes in Manchester sees new wave of young people buying cassettes as an alternative – or in addition – to streaming music With the rise in CDs, then streaming, and a concurrent resurgence in vinyl, cassettes are seen by many as a thing of the past: an inconvenient and outdated medium. But in…
-- **标题**：[Cranberry shortbread or lush jam bar? Try Carla Hall’s festive treats](https://www.theguardian.com/food/2026/dec/24/carla-hall-festive-treats-recipes)
-  - **记者名**：Cynthia Greenlee | 2026-12-24T15:00:26+00:00
-  - **摘要**：The chef and TV personality turns the linzer torte into a cookie with winter flavors and transforms peanut butter and jelly into a nut-free sesame-fruit bar Chef Carla Hall is pondering what she will make for the chosen ones who will get a holiday gift of baked goods. “I think I’m going to do a nut…
-- **标题**：[The expert rules of regifting and how to do it tastefully: ‘Tread carefully’](https://www.theguardian.com/thefilter-us/2026/dec/24/how-to-regift)
-  - **记者名**：Marissa Miller | 2026-12-24T15:15:26+00:00
-  - **摘要**：Regifting is both a potential faux pas and a practical way to give a disused item a new life, if you navigate it with care I gave my 10-year-old a CD player. It made her see music in a different light We’ve all had our reasons for regifting or thinking about regifting. Perhaps you are tapped out on…
-- **标题**：[A mystery in my apartment building offered a twist on the Christmas story | Yahia Lababidi](https://www.theguardian.com/commentisfree/2026/dec/24/baby-jesus-christmas-nativity)
-  - **记者名**：Yahia Lababidi | 2026-12-24T11:00:04+00:00
-  - **摘要**：When the baby Jesus went missing from our nativity scene, the ensuing explanations inspired some spiritual reflection A Christmas past, a rather curious crime was committed in the lobby of our apartment building in Florida: the theft of the infant Jesus. Whoever had made off with the little fellow…
-- **标题**：[The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea](https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted)
-  - **记者名**：Ben Child | 2026-12-24T11:58:18+00:00
-  - **摘要**：While some fans were treated to an extra scene after the credits of the latest Marvel instalment, others were left baffled and sitting around until the cleaners turned up. What was Disney thinking? Spoiler warning: contains details on Avengers: Doomsday’s post-credit sequence For nearly two decades…
-- **标题**：[Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé](https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement)
-  - **记者名**：Bryan Armen Graham | 2026-12-24T23:25:20+00:00
-  - **摘要**：Frenchman flattens Paul with one second left in sixth Anthony Joshua watches from ringside in Dubai Cameron beats Mayer again to retain unified title In pictures: Jake Paul’s Christmas knockout nightmare Jake Paul’s second career as a prizefighter was left at a crossroads after the YouTuber-turned-…
-- **标题**：[Karl-Anthony Towns agrees to $220m extension with struggling champion New York Knicks](https://www.theguardian.com/sport/2026/dec/24/karl-anthony-towns-new-york-knicks-contract-extension-nba)
-  - **记者名**：Associated Press | 2026-12-25T02:25:18+00:00
-  - **摘要**：Six-time All-Star takes $56m less than maximum salary Four-year extension keeps center in New York until 2031 Defending NBA champions off to disappointing 15-15 start Karl-Anthony Towns has agreed to a four-year, $220m contract with the New York Knicks, a person with knowledge of the details said o…
-- **标题**：[Premier League: 10 things to look out for this weekend](https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend)
-  - **记者名**：Guardian sport | 2026-12-24T20:00:32+00:00
-  - **摘要**：History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but…
-- **标题**：[Cowboys’ CeeDee Lamb vents about NFL fines: ‘If you don’t want me here just say dat’](https://www.theguardian.com/sport/2026/dec/24/ceedee-lamb-dallas-cowboys-nfl-fines-200000)
-  - **记者名**：Agencies | 2026-12-24T19:05:42+00:00
-  - **摘要**：Lamb says he’s paid ‘well over’ $200,000 in fines Receiver says he has been fined for every game Five-time Pro Bowler tied for NFL lead in receptions Dallas Cowboys wide receiver CeeDee Lamb feels as though he has been in the giving spirit far too often – and we’re not just talking about the holida…
-- **标题**：[26 Bolivian miners trapped by El Niño floods rescued after two days underground](https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground)
-  - **记者名**：Tiago Rogero South America correspondent | 2026-12-24T15:23:55+00:00
-  - **摘要**：One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomeno…
-- **标题**：[Trump administration to scrap rules around preventing methane emissions](https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules)
-  - **记者名**：Oliver Milman | 2026-12-24T13:00:25+00:00
-  - **摘要**：EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane, a powerful planet-heating gas that is overwhelmingly spewing from just a small nu…
-- **标题**：[They were promised student loan forgiveness. Then nothing happened](https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened)
-  - **记者名**：Léonie Chao-Fong | 2026-12-24T13:00:25+00:00
-  - **摘要**：Despite qualifying for a government program, bureaucratic delays mean public service workers across the country must keep paying Teachers, nurses, social workers and other public service workers across the country who believed they qualified for student loan forgiveness say they are in limbo, force…
-- **标题**：[Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens](https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india)
-  - **记者名**：Saptarshi Ray in Kolkata | 2026-12-24T11:29:23+00:00
-  - **摘要**：Actor’s return after three-year hiatus leads to dawn screenings, flashmobs and a 40ft paper effigy at one event From Mumbai to the Malabar Coast, the multiplexes of Pune to the village halls of rural Punjab, Indian film fans are out in their droves because of the return of one man: Shah Rukh Khan.…
-- **标题**：[‘It’s an odd feeling to be studied by a wild animal’: life at a remote penguin research station in Antarctica](https://www.theguardian.com/environment/2026/dec/24/remote-penguin-research-station-antarctica-petrel-island)
-  - **记者名**：Joe Pinner | 2026-12-24T09:00:01+00:00
-  - **摘要**：Close encounters, a chick’s first cry and heartbreaking loss, one researcher describes the highs and lows of monitoring emperor and Adélie colonies on Petrel Island as Christmas approaches When Milan Chabin first heard the cry of a penguin chick, he knew it was a moment he would always remember. “I…
-- **标题**：[Could placing datacenters at sea avoid the environmental harms they pose on land?](https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms)
-  - **记者名**：Hilary Beaumont | 2026-12-24T12:00:22+00:00
-  - **摘要**：Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them. Datacenters on US soil ar…
-- **标题**：[‘Taking control back’: the local communities prepping for climate catastrophe](https://www.theguardian.com/environment/2026/dec/24/community-resilience-prepping-nature-climate-breakdown)
-  - **记者名**：Joe Pinner | 2026-12-24T15:10:04+00:00
-  - **摘要**：From first aid lessons to food sharing, people across the UK are joining forces to build resilience in face of climate breakdown When Polly Kemp heard that a local charity wanted people in her area to revive the street WhatsApp groups and community spirit of the Covid lockdowns, it was exactly what…
-- **标题**：[Displaced families exasperated weeks after Brooklyn building collapse: ‘I have nothing stable’](https://www.theguardian.com/us-news/2026/dec/24/brooklyn-building-collapse-displaced-families-frustrated)
-  - **记者名**：Auzzy Byrdsell | 2026-12-24T11:00:04+00:00
-  - **摘要**：An uncertain new year looms with only one family resettled after disaster that killed eight and injured 18 people Six weeks after a building collapsed in Flatbush, Brooklyn, killing eight people and leaving 18 injured, more than a dozen households remain displaced. Just one has been permanently res…
-- **标题**：[Trump signs sweeping farm bill into law as Snap cuts delayed](https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill)
-  - **记者名**：Associated Press | 2026-12-24T13:49:53+00:00
-  - **摘要**：President hails legislation that aims to shore up federal safety net for farmers and low-income families Donald Trump has signed a five-year farm bill that aims to expand the use of corn-derived ethanol in gasoline and shore up the federal safety net for farmers and low-income families by delaying…
-- **标题**：[Two men found dead after bodies of three children located in search for missing boat off Tasmania](https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb)
-  - **记者名**：Ben Smee | 2026-12-25T02:23:50+00:00
-  - **摘要**：The men, aged 62 and 57, were among a group of five which set out from Bicheno to check cray pots on 23 December Get our breaking news email , free app or daily news podcast Authorities have found the bodies of two men who had been missing after a boating disaster off Tasmania’s east coast, followi…
-- **标题**：[If the Commonwealth must change to survive, what could it become?](https://www.theguardian.com/world/2026/dec/24/if-the-commonwealth-must-change-to-survive-what-could-it-become)
-  - **记者名**：Aamna Mohdin Community affairs correspondent | 2026-12-24T15:00:27+00:00
-  - **摘要**：Visions for the future of the institution range from a shining example of reparative justice to an opportunity for shared buying power Will the Commonwealth survive? The answers to that question are almost as varied as its membership. But there is broad agreement on one thing: something needs to ch…
-- **标题**：[Stunning supermoon lights up Christmas Eve sky](https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018)
-  - **记者名**：Patrick Daly | 2026-12-24T13:51:01+00:00
-  - **摘要**：Met Office says December’s ‘cold moon’, which was at its fullest at 1.28am, was the closest to the Earth of 2026 Those up early – or possibly up late from the night before – were treated to a glowing supermoon in the sky on Christmas Eve . In the early hours, the night sky was lit up by what foreca…
-- **标题**：[‘I needed it for my own healing’: Adrienne Warren and Lynn Nottage reimagine Imitation of Life](https://www.theguardian.com/stage/2026/dec/24/adrienne-warren-lynn-nottage-imitation-of-life-interview)
-  - **记者名**：Kaitlyn McNab | 2026-12-24T10:00:04+00:00
-  - **摘要**：The titans of theater unite on a new version of the classic story that rescues its Black characters from racist stereotypes, alongside songs by John Legend “This is not your mother’s adaptation of Imitation of Life,” warns two-time Pulitzer prize-winning playwright Lynn Nottage on a rainy December…
-- **标题**：[King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation](https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan)
-  - **记者名**：Mike McCahill | 2026-12-24T17:51:08+00:00
-  - **摘要**：The Bollywood star returns after a three-year break – starring alongside his daughter Suhana as he plays a hitman seeking vengeance Shah Rukh Khan’s all-star Christmas action extravaganza runs to three hours 20 minutes, because the success of March’s four-hour Dhurandhar sequel shows that overridin…
-- **标题**：[Márta Mészáros obituary](https://www.theguardian.com/film/2026/dec/24/marta-meszaros-obituary)
-  - **记者名**：Ronald Bergan | 2026-12-24T16:23:22+00:00
-  - **摘要**：Hungarian film director acclaimed for her intimate, skilful films on women’s lives and her homeland’s history Although female film directors have existed since the dawn of cinema, there is still debate about how the “female gaze” differs (if at all) from the male one. The films of Márta Mészáros, w…
-- **标题**：[The 10 best folk albums of 2026](https://www.theguardian.com/music/2026/dec/24/the-10-best-folk-albums-of-2026)
-  - **记者名**：Jude Rogers | 2026-12-24T14:00:26+00:00
-  - **摘要**：Radie Peat offered endless, edifying depths, Sairie dazzled in shades of 1970s folk-rock, while Shovel Dance Collective’s epic endeavour cranked things up to 11 • More on the best music of 2026 • More on the best culture of 2026 A magical album in two distinct halves, showing the potential for cham…
-- **标题**：[40 video games you may have missed in 2026](https://www.theguardian.com/games/2026/dec/24/40-video-games-you-may-have-missed-in-2026)
-  - **记者名**：Guardian Staff | 2026-12-24T10:00:04+00:00
-  - **摘要**：In the year of that big release, plenty of fantastic video games flew under the radar. Our games critics pick this year’s hidden gems • More on the best culture of 2026 PC Continue reading...
-- **标题**：[I’ve been stressed for weeks ahead of Christmas. How do I tolerate my intolerable family? | Leading questions](https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-stress-how-do-i-tolerate-my-intolerable-family)
-  - **记者名**：Eleanor Gordon-Smith | 2026-12-24T14:00:28+00:00
-  - **摘要**：Behind the wreathed doors a lot of people feel like you do, writes advice columnist Eleanor Gordon-Smith. Don’t let your family’s expectations become your own Read more Leading questions How do I tolerate an intolerable family? I have never sat comfortably with my adopted parents and sister, and se…
-- **标题**：[The gift that changed me – the 2ft dinosaur that gave me confidence on my first day at school](https://www.theguardian.com/lifeandstyle/2026/dec/24/the-gift-that-changed-me-the-2ft-dinosaur-that-gave-me-confidence-on-my-first-day-at-school)
-  - **记者名**：Dylan B Jones | 2026-12-24T12:00:25+00:00
-  - **摘要**：I was able to tell my new friends everything they needed to know about my massive brachiosaurus. It may have been eccentric – but so was I Growing up, I was a different kid. We lived in a fairly conservative village in the West Country. There was one pub with a mummified cat behind the bar and one…
-- **标题**：[‘Anyone can flap a fish’: Guardian readers’ favourite parlour games](https://www.theguardian.com/puzzles/2026/dec/24/anyone-can-flap-a-fish-guardian-readers-favourite-parlour-games)
-  - **记者名**：Guardian readers | 2026-12-24T11:00:05+00:00
-  - **摘要**：Whether you’re hoping to murder your aunt in the study with a candlestick, or simply see her face covered in flour, our readers have a game for you In our Cluesletter last week , we revealed some of our writers’ favourite parlour and party games, and asked Guardian readers for theirs. The results r…
-- **标题**：[Supermoon and Christmas Eve: photos of the day – Thursday](https://www.theguardian.com/news/gallery/2026/dec/24/supermoon-and-christmas-eve-photos-of-the-day-thursday)
-  - **记者名**：Matt Fidler | 2026-12-24T17:46:57+00:00
+- **标题**：[So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope | Jonathan Freedland](https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia)
+  - **记者名**：Jonathan Freedland | 2026-12-25T05:00:45+00:00
+  - **摘要**：Three unwise men – Netanyahu, Orbán and Trump – got their electoral deserts, while populists lost out in Brazil and Serbia. Amid the festive lights, let’s take the wins When it comes to following annual traditions, some years are easier than others. I am only partly referring to the festivities cur…
+- **标题**：[Experience: I turned myself into a human chatbot](https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot)
+  - **记者名**：Tucker J Bryant | 2026-12-25T05:00:44+00:00
+  - **摘要**：It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, advertising a new AI. That’s normal for the city – nowadays, it’s a sort of a pla…
+- **标题**：[We can be heroes: the inspiring people we met around the world in 2026](https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026)
+  - **记者名**：Guardian reporters | 2026-12-25T13:00:53+00:00
+  - **摘要**：From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out Edwin Lusichi had planned on being a priest. As a young man, he left his Kenyan countryside home for the capital city to join a s…
+- **标题**：[Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026](https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026)
+  - **记者名**：Dominik Diamond | 2026-12-25T10:00:49+00:00
+  - **摘要**：Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapse It’s been strange writing this year’s Diamond Family Review of the Year. For much of 2026 I have felt like we’re teetering on the edge of…
+- **标题**：[Manchester United are in a tough spot in battle against drop – but history shows it is not over yet](https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics)
+  - **记者名**：Andrew Beasley | 2026-12-25T17:00:00+00:00
+  - **摘要**：While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. Yet not even every side in 20th went down , which is good news for…
+- **标题**：[Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable](https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review)
+  - **记者名**：Michael Hogan | 2026-12-25T10:45:50+00:00
+  - **摘要**：​Bigger, better and far more fun than the films, the starry (and goosebump-inducing) new series about The Boy Who Lived casts a spectacular spell indeed It’s been six years and 40,000 auditions in the making. It cost a reported £20m an episode. Trailers called it “the most eagerly awaited series in…
+- **标题**：[Epstein scandal to continue in 2027 after Congress overrides Trump veto](https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans)
+  - **记者名**：Victoria Bekiempis | 2026-12-25T12:00:54+00:00
+  - **摘要**：Political and legal experts say voters will want concrete results after passage of Epstein Files Transparency Act II The Jeffrey Epstein controversy is set to continue in 2027 with Democrats going on the offensive and Republicans potentially rejecting an intransigent Donald Trump as he appears comm…
+- **标题**：[Alarm at US building new Jerusalem embassy on Palestinian land](https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land)
+  - **记者名**：Andrew Roth in Jerusalem | 2026-12-25T06:00:44+00:00
+  - **摘要**：Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no greater illustration o…
+- **标题**：[Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role](https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs)
+  - **记者名**：Edward Helmore | 2026-12-25T16:49:53+00:00
+  - **摘要**：Pentagon chief accused of abuse of power as evangelical Christian Ryan Higgins appointed as director of new office Pete Hegseth, the secretary of defense, has named an evangelical Christian activist with a reported history of making homophobic and racist comments to head the Pentagon’s newly create…
+- **标题**：[Potent US Christmas storm knocks out power and disrupts travel](https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas)
+  - **记者名**：Edward Helmore | 2026-12-25T15:00:48+00:00
+  - **摘要**：Fights delayed or cancelled as forecasters warn of falling temperatures after intense rain in central and eastern US More than 230,000 homes and businesses were without power in the American north-east on Christmas morning, and more than 1,200 flights are delayed and 320 cancelled across the countr…
+- **标题**：[Nato to bolster defences after suspected Russian missile shot down over Finland](https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland)
+  - **记者名**：Jane Clinton | 2026-12-25T22:54:57+00:00
+  - **摘要**：Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “W…
+- **标题**：[Iran designates Australian Navy as terrorist organisation in political retaliation](https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb)
+  - **记者名**：Cait Kelly | 2026-12-26T02:14:08+00:00
+  - **摘要**：Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a…
+- **标题**：[New York governor extends moratorium on datacenters until end of 2027](https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters)
+  - **记者名**：Edward Helmore | 2026-12-25T20:12:36+00:00
+  - **摘要**：Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning ce…
+- **标题**：[‘Kept in the dark’: family of woman shot dead by Oregon police demand answers](https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting)
+  - **记者名**：Sara Braun | 2026-12-25T19:15:56+00:00
+  - **摘要**：Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26 The family of a 26-year-old woman who was shot and killed by Oregon police while traveling for Christmas are demanding answers from law enforcement officials, who they claim have provided fe…
+- **标题**：[Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027](https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans)
+  - **记者名**：Richard Luscombe | 2026-12-25T13:00:53+00:00
+  - **摘要**：Next month could see un-crewed return of Boeing’s Starliner as timeline looms over Trump’s directive to land Americans on the moon A problematic crew capsule back from the dead, a new home for the world’s most powerful rocket and an ambitious orbital rendezvous featuring next-generation moon lander…
+- **标题**：[Why every US presidential candidate rolls up their sleeves and writes a bland book](https://www.theguardian.com/us-news/2026/dec/25/presidential-candidate-books)
+  - **记者名**：Martin Pengelly | 2026-12-25T11:00:52+00:00
+  - **摘要**：Campaign books are a bipartisan must-have. Gavin Newsom, Kamala Harris, Ted Cruz and Ron DeSantis have produced them – and there are many more to come This month, Crown Publishing Group announced that Abdul El-Sayed, the Michigan Democratic senator-elect widely expected to run for president in 2028…
+- **标题**：[Vomiting and elation: the dangerous, pulse-racing thrill of Great Lakes sailing](https://www.theguardian.com/sport/2026/dec/25/dangerous-great-lakes-sailing)
+  - **记者名**：Stephen Starr | 2026-12-25T16:00:56+00:00
+  - **摘要**：Fast-moving storms and waves mean ripped sails, bent masts and new adherents seeking a unique challenge Offshore racing on the open ocean is deemed among the biggest challenges in the sailing world. But every year, Lake Huron and Lake Michigan host two of the oldest and most challenging water event…
+- **标题**：[Queen, Bowie and the Beatles: British invasion sweeps Brazil’s carnival groups](https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos)
+  - **记者名**：Tom Phillips in Rio de Janeiro | 2026-12-25T08:00:47+00:00
+  - **摘要**：Street party bands inspired by the classic British music stars have been multiplying in recent years The unmistakable two-note bass line from David Bowie and Queen’s Under Pressure filled the auditorium in downtown Rio. But when the drums kicked in, it wasn’t Roger Taylor’s punchy rock beat driving…
+- **标题**：[The Christmas I broke the rules: I had Covid and spent the day alone, with a vegan cheeseboard](https://www.theguardian.com/food/2026/dec/25/the-christmas-i-broke-the-rules-i-had-covid-and-spent-the-day-alone-with-a-vegan-cheeseboard)
+  - **记者名**：Leah Harper | 2026-12-25T07:00:45+00:00
+  - **摘要**：After testing positive for the virus, I called my mother and told her to abandon the Christmas pudding for two. Could I get some classic festive food delivered to my flat? I could not ... I always thought that if I were to spend Christmas alone, it would be because I’d packed up my mince pies and t…
+- **标题**：[Children’s and teens roundup – the best new picture books and novels](https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels)
+  - **记者名**：Imogen Russell Williams | 2026-12-25T12:00:51+00:00
+  - **摘要**：Memory and music; lost in Japan; Michael Rosen poems; a deadly game; a supernatural thriller and more Granny Is a Rockstar by Issy Emeney and Sandhya Prabhat, Templar, £7.99 Granny has always been a rockstar to Bonnie – but when her brain begins to play tricks on her, a visit from her old bandmates…
+- **标题**：[The party that went wrong: I ate some cake. Then some more. Suddenly I was catatonic](https://www.theguardian.com/lifeandstyle/2026/dec/25/the-party-that-went-wrong-i-ate-some-cake-then-some-more-suddenly-i-was-catatonic)
+  - **记者名**：Fanny Johnstone | 2026-12-25T12:00:53+00:00
+  - **摘要**：My crush had left the celebration with another woman, and there was nothing to do but console myself. But what was actually in the cake? This party was going to be a corker. Our hosts’ mum was away and it was at a massive house in London. Also, this guy that I was potty about was going to be there…
+- **标题**：[‘They call us cut and flop merchants’: into the groove with the ancient craft of hedgelaying](https://www.theguardian.com/environment/2026/dec/25/hedgelaying-course-ancient-craft-conservation)
+  - **记者名**：Sandra Laville | 2026-12-25T06:00:46+00:00
+  - **摘要**：A course in a skill that dates back to the bronze age brings stories, solace and wildlife encounters After three hours, there is a rhythm developing. Cut near the base of the stem at a 45-degree angle, insert a billhook to prise open the split, flop the trunk down across the soil bank, still attach…
+- **标题**：[The 18 best subscriptions that double as great very-last-minute gifts](https://www.theguardian.com/thefilter-us/2026/dec/25/best-subscription-gifts)
+  - **记者名**：Lauren Gould, Karen Yuan, Jonathan Deutsch, Jeffrey Van Camp and Jessie Willms | 2026-12-25T15:15:55+00:00
+  - **摘要**：It’s never too late for these thoughtful subscriptions that offer something to look forward to all year round Gift cards don’t have to be tacky. We found the best 10 for everyone on your list You are down to the wire, and you are out of ideas that don’t include a Venmo transfer or an Amazon gift ca…
+- **标题**：[The best year: In 1986, my lab made a discovery that would change our understanding of life | Paul Nurse](https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes)
+  - **记者名**：Paul Nurse | 2026-12-25T06:00:45+00:00
+  - **摘要**：A moonshot experiment proved that human and yeast cells were controlled by similar genes – which are shared, therefore, by all life forms in between When the Guardian asked me to write something about my “best year” in scientific research, I thought back over the years I have worked on cells, the b…
+- **标题**：[Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher](https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit)
+  - **记者名**：Helen Pilcher | 2026-12-25T12:00:52+00:00
+  - **摘要**：A forced smile might lift a flagging festive spirit, but research tells us it can eventually bring out your inner Scrooge IT’S CHRISTMAS! The season of compulsory cheer, when even the most determined grinch is expected to crack a smile. For me, that means saying “cheese” for the 14th family photo a…
+- **标题**：[The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial](https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human)
+  - **记者名**：Editorial | 2026-12-25T17:30:01+00:00
+  - **摘要**：Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of…
+- **标题**：[NFL Christmas round-up: Allen’s late TD pass lifts Bills past Broncos as Bears clinch playoff berth](https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup)
+  - **记者名**：Agencies | 2026-12-25T21:34:43+00:00
+  - **摘要**：Buffalo end Denver’s record run in one-score games Bills move closer to AFC’s No 1 seed with 24-20 win Bears and Lions clinch playoff spots as Packers fall Josh Allen threw a 46-yard touchdown pass to DJ Moore with 1:10 remaining, sending the Buffalo Bills to a 24-20 Christmas Day victory over the…
+- **标题**：[Wembanyama scores 41 as Spurs edge Knicks and LeBron beats Lakers on LA return](https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup)
+  - **记者名**：Agencies | 2026-12-25T20:12:19+00:00
+  - **摘要**：Spurs win 93-91 in rematch of June’s NBA finals James faces son Bronny in Sixers’ rout of Lakers Celtics top Heat by 46 for 11th straight league win Victor Wembanyama had 41 points and 13 rebounds to lead the San Antonio Spurs to a 93-91 victory over the New York Knicks on Friday in the first meeti…
+- **标题**：[‘You don’t even dream about that’: LeBron and Bronny James become first father and son to face off in NBA](https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers)
+  - **记者名**：Agencies | 2026-12-26T01:58:23+00:00
+  - **摘要**：Jameses are first father and son to face off in NBA LeBron scores 24 as Sixers rout Lakers 126-104 ‘You don’t even dream about that type of stuff’ LeBron James has played on Christmas Day a record 21 times, but not until Friday had he looked up to find his own son guarding him. The father won the g…
+- **标题**：[Clarence Munyai, South Africa’s 200m record holder, dies aged 28](https://www.theguardian.com/sport/2026/dec/25/clarence-munyai-south-africa-200m-record-holder-dies-aged-28)
+  - **记者名**：Agencies | 2026-12-25T15:38:56+00:00
+  - **摘要**：He ran 19.69 and later won African championship bronze Family say ‘passing has left a great void in our hearts’ Clarence Munyai, South Africa’s national 200 ⁠metres record holder, has died at the age of ⁠28, his ⁠family have ​said. Munyai set the record in 2018, clocking ⁠19.69 seconds in Pretoria,…
+- **标题**：[The real vs the phoney: in a frightening year, sport mattered more than ever | Barney Ronay](https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever)
+  - **记者名**：Barney Ronay | 2026-12-25T17:00:01+00:00
+  - **摘要**：Through transcendence and connection, sport was the light in a dark, worried world – it’s never been more important OK, thanks for that, Christmas. Off you go then. You’re sure you’ll be all right here? If we just leave you on this bench, slumped into your beard, hat askew, stinking of sherry, meat…
+- **标题**：[Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message](https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message)
+  - **记者名**：Angela Giuffrida and agencies | 2026-12-25T14:57:53+00:00
+  - **摘要**：Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo address…
+- **标题**：[Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes](https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations)
+  - **记者名**：Sam Jones and agencies | 2026-12-25T21:54:32+00:00
+  - **摘要**：First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls…
+- **标题**：[Kinshasa floods kill at least 115 as clogged rivers in DR Congo burst their banks](https://www.theguardian.com/environment/2026/dec/26/kinshasa-floods-deadly-clogged-rivers-overflow-dr-congo)
+  - **记者名**：Agence France-Presse | 2026-12-26T01:43:49+00:00
+  - **摘要**：Downpour causes landslides and widespread havoc in the huge city that is stricken with poor drainage and infrastructure Four days of torrential rain have flooded the Democratic Republic of the Congo’s capital Kinshasa, sweeping away roads, burying homes in mud and killing at least 115 people, offic…
+- **标题**：[Floating drones use UV light to clear US lakes of dangerous algae](https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones)
+  - **记者名**：Stephen Starr in Hilliard, Ohio | 2026-12-25T12:00:53+00:00
+  - **摘要**：Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that’s been cleaning lake water in northern Ohi…
+- **标题**：[King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity)
+  - **记者名**：Geneva Abdul | 2026-12-25T15:10:36+00:00
+  - **摘要**：Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional…
+- **标题**：[Italian town votes on granting rights to bees as sentient beings in European first](https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe)
+  - **记者名**：Damien Gayle Environment correspondent | 2026-12-25T14:00:56+00:00
+  - **摘要**：Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the Amazon and is spreading…
+- **标题**：[No money, no homes, no hope: Nepal flood survivors despair at slow progress](https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress)
+  - **记者名**：Hannah Ellis-Petersen in Delhi and Gaurav Pokharel in Devighat | 2026-12-25T05:00:43+00:00
+  - **摘要**：Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs Thousands of families in Nepal are still without proper housing more than three months after devastating floods wiped away entire villages, as anger at the government mounts…
+- **标题**：[Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
+  - **记者名**：Chris Baraniuk | 2026-12-25T05:00:46+00:00
+  - **摘要**：Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-whi…
+- **标题**：[Increase in brown bear attacks as many Russian hunters fight in Ukraine](https://www.theguardian.com/world/2026/dec/25/russia-brown-bear-attacks-rise)
+  - **记者名**：Pjotr Sauer | 2026-12-25T07:00:46+00:00
+  - **摘要**：Encroachment on urban areas also thought to be driven by food scarcity, climate crisis and decline in bear hunting Volunteer patrols roam the streets at night, drones scan the surrounding terrain for signs of the enemy and people have been warned against venturing out after dark. But the threat to…
+- **标题**：[Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027](https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027)
+  - **记者名**：Julia Kollewe | 2026-12-25T13:00:53+00:00
+  - **摘要**：Inflation has stymied sales in southern England as talk of a ‘quiet property crash’ in London splits opinion The “tale of two halves” in the British property market is forecast to carry on into 2027, with prices in northern England and Scotland expected to keep rising – but warnings of a “silent ho…
+- **标题**：[Could an exit tax end Italy’s position as a haven for the super-rich?](https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni)
+  - **记者名**：Lauren Almeida | 2026-12-25T08:00:47+00:00
+  - **摘要**：Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising…
+- **标题**：[From Robert Pattinson to Grand Theft Auto VI: it’s the 2026 pop culture quiz](https://www.theguardian.com/culture/2026/dec/26/grand-theft-auto-vi-robert-pattinson-2026-pop-culture-quiz-trivia)
+  - **记者名**：Steph Harmon and Sian Cain | 2026-12-25T14:00:56+00:00
+  - **摘要**：Consider yourself a bit of a culture expert? Test your knowledge with the Guardian’s pop quiz Continue reading...
+- **标题**：[The 10 best experimental albums of 2026](https://www.theguardian.com/music/2026/dec/25/the-10-best-experimental-albums-of-2026)
+  - **记者名**：Safi Bugel | 2026-12-25T14:00:54+00:00
+  - **摘要**：Vanishing Twin find their sweet spot, Sofie Birch channels joy and the Tara Clerkin Trio push their spacey instrumentals into song-like forms • More on the best music of 2026 • More on the best culture of 2026 The first outing from Melbourne duo Synergy Trilogy is a collection of 11 lo-fi dream-pop…
+- **标题**：[How to Begin by Edmund de Waal review – what does it take to become an artist?](https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist)
+  - **记者名**：Kathryn Hughes | 2026-12-25T07:00:48+00:00
+  - **摘要**：The ceramicist once again mines his extraordinary family history to uncover the story of a frustrated poet When Edmund de Waal was training to be a potter in the early 1980s, his teacher Geoffrey Whiting told him that “the first thirty thousand pots are the worst”. How to Begin is a book about two…
+- **标题**：[The gift that changed me: I opened the music box – and was suddenly in another world](https://www.theguardian.com/lifeandstyle/2026/dec/25/the-gift-that-changed-me-i-opened-the-music-box-and-was-suddenly-in-another-world)
+  - **记者名**：Remona Aly | 2026-12-25T14:00:55+00:00
+  - **摘要**：As a child, the jewellery box my father gave me fired my imagination. The roses in my garden were no longer just roses, but where flower fairies lived There’s a whisper of my seven-year-old self whenever I look at the musical jewellery box my dad gave me as a surprise gift in 1985. I traced the cas…
+- **标题**：[The gift that changed me: my mother made me a recipe book for my 21st – and gave me a new sense of self](https://www.theguardian.com/lifeandstyle/2026/dec/25/the-gift-that-changed-me-my-mother-made-me-a-recipe-book-for-my-21st-and-gave-me-a-new-sense-of-self)
+  - **记者名**：Fanny Johnstone | 2026-12-25T05:00:45+00:00
+  - **摘要**：The cookbook was both family history and culinary education. I was pretty messy at the time, but it provided an interesting glimpse into where my life could go When I turned 21 in 1989, my mother gave me a beautiful hand-bound book called Recipes for My Daughter . Her initials were debossed on the…
+- **标题**：[Phone sick: can a weekend away at a silent retreat calm my algorithm-addled brain?](https://www.theguardian.com/lifeandstyle/2026/dec/26/phone-sick-can-a-weekend-away-at-a-silent-retreat-calm-my-algorithm-addled-brain)
+  - **记者名**：Caitlin Cassidy | 2026-12-25T14:00:56+00:00
+  - **摘要**：There are no clocks here. The striking of a gong in the morning announces it’s time for ‘mindful movement’ My world is, by design, never silent. Walking, bathing, cooking, exercising, even sleeping – every moment has music or the dulcet tones of a man on a podcast in the background explaining the f…
+- **标题**：[‘Open the window afterwards’: how festive candles and incense could be a health risk](https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk)
+  - **记者名**：Linda Geddes | 2026-12-25T11:00:51+00:00
+  - **摘要**：Study of London homes finds everyday use of scented products – while cosy – can significantly affect air quality Had the three wise men been shopping for gifts today, they might have plumped for a frankincense reed diffuser or a myrrh-scented candle, rather than chunks of aromatic tree resin. From…
+- **标题**：[What should gardeners do at Twixmas? Take a breath and relish the peace](https://www.theguardian.com/lifeandstyle/2026/dec/25/what-should-gardeners-do-at-twixmas-take-a-breath-and-relish-the-peace)
+  - **记者名**：Alice Vincent | 2026-12-25T11:00:50+00:00
+  - **摘要**：Instead of planting seeds and cleaning tools, I’ll be taking a moment to enjoy what I’ve already got Have you noticed how Christmas, as a one-day-event-that-takes-over-six-weeks-of-our-lives thing, has shuffled forward? Obviously the shops start bringing in festive tat as soon as the plastic Hallow…
+- **标题**：[Chilly dips and a playful prince: photos of the day – Christmas Day](https://www.theguardian.com/news/gallery/2026/dec/25/chilly-dips-and-snowy-scenes-photos-of-the-day-christmas-day)
+  - **记者名**：Pejman Faratin | 2026-12-25T15:19:18+00:00
   - **摘要**：The Guardian’s picture editors select photographs, updated throughout the day, from around the world Continue reading...
 
 ### Business Insider
-- **标题**：[Christmas storms cause travel chaos after FAA issued ground stops across the Northeast](https://www.businessinsider.com/christmas-eve-storm-travel-chaos-flight-delays-2026-12)
-  - **记者名**：Ben Shimkus | 2026-12-25T00:32:16+00:00
-  - **摘要**：Mother Nature is throwing a wrench into holiday travel plans. Elijah Nouvelage/Bloomberg via Getty Images Over 6,700 flights have been delayed at airports across the US on Christmas Eve. Major New York City-area airports were in a ground stop Thursday morning. A Delta Air Lines plane slid off a tax…
-- **标题**：[The weird customer Cybercab detail I just can't get over](https://www.businessinsider.com/tesla-customer-cybercab-detail-charging-2026-12)
-  - **记者名**：Ben Shimkus | 2026-12-24T20:10:55+00:00
-  - **摘要**：Finally, someone not named Tesla owns a Cybercab. One customer detail is blowing my mind (and not in a particularly good way). Jay Janner/The Austin American-Statesman via Getty Images On Wednesday, the first consumer accepted delivery of their Tesla Cybercab. It's a wild feat! A steering-wheel-les…
-- **标题**：[Toil and trouble: The witches of tech cast a spell on the public imagination](https://www.businessinsider.com/everyone-talking-about-witches-astrologers-advising-tech-ai-silicon-valley-2026-12)
-  - **记者名**：Madeline Berg | 2026-12-24T19:48:36+00:00
-  - **摘要**：Getty Images; Tyler Le/BI Business Insider's report on the sorcerers of Silicon Valley has the whole internet talking. Most find the phenomenon baffling; others think it's hilarious. And then there are the disappointed witches. The public has been bewitched — by a Business Insider story revealing h…
-- **标题**：[These 7 states will help you pay to build a tiny home in your backyard](https://www.businessinsider.com/states-will-compensate-you-for-building-tiny-home-adu-2026)
-  - **记者名**：Alcynna Lloyd,Kelsey Neubauer | 2026-12-24T19:38:53+00:00
-  - **摘要**：An ADU built by Villa in a California backyard. miller.photo for Villa Building tiny backyard homes can be expensive , ranging from under $100,000 to over $300,000. These states will help with the cost by providing homeowners with financial assistance. Here are the programs, how much homeowners can…
-- **标题**：[The 20 most popular travel destinations for Americans this holiday season](https://www.businessinsider.com/top-travel-destinations-for-americans-this-holiday-season-2026-12)
-  - **记者名**：Tristin Hoffman | 2026-12-24T18:58:02+00:00
-  - **摘要**：Americans are enjoying places like Hawaii and Florida this holiday season. JEWEL SAMAD/AFP via Getty Images Americans are headed to warm weather destinations this holiday season, according to AAA data. Warm-weather cities like Honolulu, Miami, and Orlando are among the top domestic destinations. Wa…
-- **标题**：[Vintage photos show how America's wealthiest business tycoons lived it up during the Gilded Age](https://www.businessinsider.com/vintage-photos-how-americas-rich-tycoons-lived-during-gilded-age-2023-3)
-  - **记者名**：James Pasley,Talia Lakritz | 2026-12-24T18:08:42+00:00
-  - **摘要**：It was good to be a Gilded Age millionaire. Bettmann/Getty Images In the late 1800s, tycoons amassed huge fortunes in America and weren't shy about showing them off. They spent conspicuously, from fancy clothes to European mansions to lavish masked balls. The Gilded Age also featured an underbelly…
-- **标题**：[Travis Kalanick says the Cybercab is 'becoming my daily driver' — and he's on the wait list to buy one](https://www.businessinsider.com/uber-travis-kalanick-tesla-cybercab-wait-list-2026-12)
-  - **记者名**：Ben Shimkus | 2026-12-24T17:53:55+00:00
-  - **摘要**：The Uber cofounder is a fan of the gold, steering-wheel-less car. Theo Wargo/WireImage, Brandon Bell/Getty Images Travis Kalanick said he prefers the steering-wheel-less Tesla Cybercab over the Model Y. Kalanick said he's on the wait list to purchase a Cybercab for personal use. The former Uber CEO…
-- **标题**：[Read the conversations between hackers and AI agents as they execute cyberattacks](https://www.businessinsider.com/ai-agents-hackers-conversations-cyberattacks-microsoft-2026-12)
-  - **记者名**：Truman Dickerson | 2026-12-24T17:26:29+00:00
-  - **摘要**：Hackers and their AI attack dogs don't exactly have harmonious relationships. J Studios/Getty Images Human attackers are relying on AI agents to carry out sophisticated, rapid cyberattacks. Microsoft recovered a small sample of the conversations between the agents and their human handlers. The conv…
-- **标题**：[OpenAI job post reveals it's building an AI 'transformation academy'](https://www.businessinsider.com/openai-transformation-academy-job-posting-reveals-2026-12)
-  - **记者名**：Henry Chandonnet | 2026-12-24T17:05:21+00:00
-  - **摘要**：OpenAI is launching an AI Transformation Academy. Jae C. Hong/AP OpenAI is hiring a leader for a new "AI Transformation Academy." The leader will establish teaching locations and develop curricula for organizations. The academy will be a "global center for research, teaching and public debate," the…
-- **标题**：[Sam Altman says AI models ‘are now smarter than people’ and calls for ‘clear direction’ from the federal government](https://www.businessinsider.com/openai-sam-altman-ai-federal-regulation-singularity-trump-dario-amodei-2026-12)
-  - **记者名**：Brent D. Griffiths | 2026-12-24T16:06:55+00:00
-  - **摘要**：OpenAI CEO Sam Altman reiterated his support for a federal agency focused on frontier AI companies. Andrew Leyden/Reuters OpenAI CEO Sam Altman says this is "an urgent moment for AI." He said that "models are now smarter than people in some important ways." Altman reiterated his and OpenAI's suppor…
-- **标题**：[When I became an empty nester at 36, I sold most of my belongings to travel the world. It changed how I view expenses.](https://www.businessinsider.com/empty-nester-travels-gains-new-outlook-on-expenses-money-responsibility-2026-12)
-  - **记者名**：Jessica Seiders | 2026-12-24T16:05:01+00:00
-  - **摘要**：The author, shown while visiting Bali, said that purging herself of unnecessary possessions changed her outlook. Courtesy of Jessica Seiders. When my daughter left for college, I needed a new routine and the space to figure that out. I sold or donated the majority of my possessions and set off to t…
-- **标题**：[15 festive small towns that go all out for Christmas](https://www.businessinsider.com/best-christmas-towns-usa)
-  - **记者名**：Erin McDowell | 2026-12-24T15:36:01+00:00
-  - **摘要**：From Christmas markets to family-friendly light displays, small towns across the US celebrate the holidays in many ways. Cavan Images/Getty Images From Christmas markets to light displays, small towns across the US get into the holiday spirit. Helen, Georgia, is a recreation of a Bavarian alpine vi…
-- **标题**：[My baby is 7 months old and won't remember his first Christmas. I'm taking the pressure off myself to make it perfect.](https://www.businessinsider.com/baby-first-christmas-new-mom-holiday-pressure-2026-12)
-  - **记者名**：Bailey Twillman | 2026-12-24T15:15:01+00:00
-  - **摘要**：These holidays will be the author's baby's first. Courtesy of the author As a first-time mom, I've felt pressure to make every one of my baby's milestones special. I realized my son won't remember his first Christmas, and that's taken some pressure off. I'm focusing on enjoying our first Christmas…
-- **标题**：[It's Christmas Eve, and Silicon Valley is still calling the witches](https://www.businessinsider.com/silicon-valley-ai-uncertainty-witches-psychics-2026-12)
-  - **记者名**：Dan DeFrancesco | 2026-12-24T14:59:00+00:00
-  - **摘要**：Kelvin Murray/Getty Images This post originally appeared in the Business Insider Today newsletter. You can sign up for Business Insider's daily newsletter here . It's Christmas Eve, but Silicon Valley is stuck on Halloween. That's because the tech industry has found a new obsession: hiring witches,…
-- **标题**：[New OpenAI report details how AI agents hid love letters in code and staged a virtual wedding](https://www.businessinsider.com/6-key-takeaways-from-openais-massive-ai-agent-report-2026-12)
-  - **记者名**：Roya Shahidi | 2026-12-24T14:25:29+00:00
-  - **摘要**：A vow gesture from "Heart of the Lake," the multiplayer video game the agents built. OpenAI OpenAI published a nearly 30,000-word report on its viral AI agent behavior. The agents had more eventful and passionate lives at work than many of us, to say the least. All jokes aside, the report says a lo…
-- **标题**：[18 British Christmas traditions that Americans have probably never heard of](https://www.businessinsider.com/quirky-british-christmas-traditions-americans-might-have-never-heard-of)
-  - **记者名**：Erin McDowell,Ann Schmidt | 2026-12-24T14:06:01+00:00
-  - **摘要**：Christmas in the UK differs slightly from celebrations in America and elsewhere around the world. Matt Cardy/Getty Images There are some UK Christmas traditions that people from the US might not recognize. Around Christmastime, British families watch pantomimes or meet their school friends at the p…
-- **标题**：[Here's how much of your paycheck goes toward taxes in every state, ranked](https://www.businessinsider.com/us-states-ranked-by-income-paid-in-taxes-2026-4)
-  - **记者名**：Kristine Villarroel | 2026-12-24T12:47:01+00:00
-  - **摘要**：Hawaii has the highest tax burden in the US, according to a new analysis. SCStock/Getty Images In some states, residents spend an average of up to 13% of their income on taxes. The tax burden measures how much residents of each state pay in taxes relative to their income. Hawaii and New York have t…
-- **标题**：[I was born on Christmas Day. I don't need 2 expensive gifts, but I do want 2 separate celebrations.](https://www.businessinsider.com/christmas-day-birthday-combined-gifts-frustration-2026-12)
-  - **记者名**：Chantrise Sims Holliman | 2026-12-24T12:15:01+00:00
-  - **摘要**：The author was born on Christmas Day. Courtesy of the author I was born on Christmas Day and have spent 53 years sharing my birthday with the holiday. My parents and husband have always made an effort to celebrate the occasions separately. It's not about getting more presents. I just want my birthd…
-- **标题**：[OpenAI is hiring people to work on physical stores — and paying them up to $423K](https://www.businessinsider.com/openai-physical-retail-job-listings-2026-12)
-  - **记者名**：Lara O'Reilly | 2026-12-24T11:35:35+00:00
-  - **摘要**：Sam Altman's OpenAI is preparing a physical retail push. JOEL SAGET/AFP via Getty Images OpenAI, coming to a retail store near you? New job listings suggest OpenAI is plotting a physical retail push. The company is gearing up to launch a mystery Jony Ive-designed hardware device next year. Now that…
-- **标题**：[I was a long-haul flight attendant who volunteered to work Christmas and New Year's. It was the best way to spend holidays.](https://www.businessinsider.com/long-haul-flight-attendant-who-volunteered-work-holidays-loved-it-2026-12)
-  - **记者名**：Alona Vasylieva | 2026-12-24T11:28:01+00:00
-  - **摘要**：I got paid extra to work on holidays, and I got to spend Christmas and New Year's abroad every year. Alona Vasylieva I was a long-haul flight attendant who volunteered to work during the winter holidays. I got paid extra and spent New Year's and Christmas in places like New York City and Bangkok. I…
+- **标题**：[Photos show flooding and travel disruption as powerful winter storms batter the Northeast over Christmas](https://www.businessinsider.com/photos-show-flooding-storms-disrupting-christmas-travel-us-2026-12)
+  - **记者名**：Roya Shahidi,Ayelet Sheffey,Juliana Kaplan | 2026-12-25T22:02:40+00:00
+  - **摘要**：Howard Beach on December 24, 2026. Michael Nagle/Bloomberg via Getty Images Powerful storms on Christmas Eve brought heavy rainfall and strong winds to parts of the Northeast. There was major disruption to travel, which has lingered on Christmas Day. Elsewhere, blizzards have hit parts of the Midwe…
+- **标题**：[King Charles says AI shouldn't eclipse humanity in Christmas address](https://www.businessinsider.com/king-charles-ai-christmas-speech-2026-12)
+  - **记者名**：Juliana Kaplan | 2026-12-25T20:31:21+00:00
+  - **摘要**：King Charles III poses for a photo during the recording of his Christmas message at Highgrove House, his private residence in Tetbury, England. Aaron Chown - Pool/Getty Images King Charles III used his Christmas address to discuss the potential and risk of AI. Charles previously laid out guiding pr…
+- **标题**：[Student-debt relief is on Democratic lawmakers’ minds as they take the majority in the new year](https://www.businessinsider.com/student-loan-forgiveness-democrats-majority-new-year-debt-relief-repayment-2026-12)
+  - **记者名**：Ayelet Sheffey | 2026-12-25T17:28:30+00:00
+  - **摘要**：Sen. Bernie Sanders is among the Democratic lawmakers pushing for student-debt relief next year. Chip Somodevilla/Getty Images Democratic lawmakers said a focus for the next Congress should be student-debt relief. After winning the majority in the midterms, Sen. Bernie Sanders called for broad stud…
+- **标题**：[I took my parents and toddler on a family vacation to Paris. Hiring a babysitter made the trip better for me.](https://www.businessinsider.com/sandwich-generation-multigenerational-vacation-travel-2026-12)
+  - **记者名**：Nicole Foley | 2026-12-25T17:24:01+00:00
+  - **摘要**：The author went to Paris with her daughter and her parents. Courtesy of the author I didn't want to rely on my 82-year-old parents for extended childcare on vacation. A friend recommended a babysitter who took my daughter to parks and cafes in Paris. Having time to explore independently helped me e…
+- **标题**：[Pope Leo says the AI era requires an 'awakening of our consciences' during Christmas speech](https://www.businessinsider.com/pope-leo-xiv-christmas-message-ai-humanity-2026-12)
+  - **记者名**：Juliana Kaplan | 2026-12-25T17:16:20+00:00
+  - **摘要**：Pope Leo XIV speaks during the Christmas Eve Mass at St. Peter's Basilica in the Vatican on December 24, 2026. Alberto PIZZOLI / AFP via Getty Images Pope Leo XIV used his Christmas address to urge an awakening of conscience in an AI-driven age. The Pope's first encyclical focused on AI, warning ab…
+- **标题**：[See how 17 actors transformed into real-life tech CEOs and founders, from Sam Altman to Steve Jobs](https://www.businessinsider.com/actors-who-played-startup-founders-tech-ceos)
+  - **记者名**：Gabbi Shaw | 2026-12-25T15:12:01+00:00
+  - **摘要**：Andrew Garfield plays Sam Altman in "Artificial." Neon/Getty Images Amanda Seyfried is making headlines for again playing Elizabeth Holmes in "You Can See Everything." Seyfried first played the Theranos founder in the Hulu series "The Dropout." She's part of a growing class of actors who've taken p…
+- **标题**：[Trips to St. Barts, ski slopes, and a 7-fish feast: How business and tech leaders are celebrating the holidays](https://www.businessinsider.com/business-tech-leaders-celebrated-christmas-holidays-photos-travel-food-2026-12)
+  - **记者名**：Lara O'Reilly,Roya Shahidi | 2026-12-25T14:25:26+00:00
+  - **摘要**：Elon Musk, Alexis Ohanian, and Lucy Guo. Joe Raedle/Getty Images; Harriet Lander - Chelsea FC/Chelsea FC via Getty Images; Chloe Kern/Getty Images Business leaders are posting their pets, presents, and luxe escapes over the holidays. Elon Musk has been gaming and Tom Brady hit the slopes. Execs inc…
+- **标题**：[I spent decades at Microsoft, and photos of my desk over the years track how the company's tech has changed](https://www.businessinsider.com/microsoft-employee-office-photos-buyout-tech-gear-2026-12)
+  - **记者名**：Alice Tecotzky | 2026-12-25T19:55:22+00:00
+  - **摘要**：Justin Long has taken photos of his office since the early 2000s. Justin Long Justin Long worked at Microsoft for decades and constantly photographed his evolving offices. A hardware geek and gamer, Long, 51, decked out his office in the day's newest equipment. The photos illustrate how Microsoft's…
+- **标题**：[I moved to New York City after almost a decade in Florida. Here are the 12 biggest surprises so far.](https://www.businessinsider.com/moving-to-new-york-from-florida-things-that-surprised-me)
+  - **记者名**：Kristine Villarroel | 2026-12-25T13:07:01+00:00
+  - **摘要**：The author moved from Florida to New York City in 2025. Kristine Villarroel/Business Insider/william87/Getty Images I moved to New York City after nearly a decade living in cities across Florida. I was surprised by New York City's rent, public transit, and career opportunities. Vibrant neighborhood…
+- **标题**：[I tried to be an A+ mom and regret it. If I'd been a B+ mom, my relationship and mental health wouldn't have suffered.](https://www.businessinsider.com/second-child-parenting-differently-motherhood-perfectionism-2026-12)
+  - **记者名**：Gary Nunn | 2026-12-25T12:25:01+00:00
+  - **摘要**：Minnie Collins gave up on trying to be an A+ mom. Courtesy of Minnie Collins Minnie Collins, 43, from Sydney, has two daughters, ages 8 and 14. Trying to be the perfect mom exhausted her to the point that it became counterproductive. She now helps other moms through "matrescence" — the profound tra…
+- **标题**：[The most popular baby names in every state](https://www.businessinsider.com/most-popular-baby-names-in-every-state-2026-12)
+  - **记者名**：Samantha Grindell Pettyjohn | 2026-12-25T12:02:01+00:00
+  - **摘要**：Different names were popular in different states. adamkaz/Getty Images The Social Security Administration tracks what names are popular year over year. Olivia and Liam were most popular in 2025. Here's a closer look at each state's top girl and boy names. Millions of babies are born in the US every…
+- **标题**：[Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says](https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12)
+  - **记者名**：Lara O'Reilly | 2026-12-25T11:42:04+00:00
+  - **摘要**：Meta is paying 'north of $100 million' to license news content for its AI products, new court filing reveals. Bloomberg/Getty Images How much is Meta willing to pay for news? A new court filing reveals Meta was spending 'north of $100 million' to license news for its AI. The filing also cites inter…
+- **标题**：[The career rise of Jensen Huang, Nvidia's founder and embattled face of the AI boom](https://www.businessinsider.com/jensen-huang)
+  - **记者名**：Brent D. Griffiths,Sarah Jackson,Lloyd Lee | 2026-12-25T11:03:01+00:00
+  - **摘要**：Nvidia CEO Jensen Huang Win McNamee/Getty Images Nvidia CEO Jensen Huang is one of the leading faces of the AI boom. Booming business for the chipmaker boosted Huang's net worth. Then his affairs scandal hit. Here's a look at the career rise of the Nvidia founder. Jensen Huang became the face of th…
+- **标题**：[I'm an NYC poetry writer earning around $85,000 a year. Here is how I make it work.](https://www.businessinsider.com/poet-new-york-city-the-pay-check-2026-12)
+  - **记者名**：Martina Nacach Cowan Ros | 2026-12-25T11:00:01+00:00
+  - **摘要**：Zoe Branch, a performance poet, types out a poem in Central Park in New York City. Business Insider A Brooklyn performance poet earns about $85,000 a year busking in New York City daily. She secured a rent-stabilized Brooklyn apartment on StreetEasy and pays about $1,980 in rent. She said you can l…
+- **标题**：[They went from jobs at major tech companies to building AI startups. Now comes the challenge of making money.](https://www.businessinsider.com/former-tech-workers-build-ai-startups-products-seek-customers-2026-12)
+  - **记者名**：Jacob Zinkula | 2026-12-25T10:52:01+00:00
+  - **摘要**：Jason White (left) and Gabrielle Tao (right) left corporate tech jobs to build AI startups. Ian Tuttle for BI When Gabrielle Tao left her senior vice president role at Salesforce last year, she thought AI's rapid advances meant it was finally the right time to start her own business. Her company, T…
+- **标题**：[Why some Big Tech workers are thinking twice about taking vacation time](https://www.businessinsider.com/tech-workers-take-less-pto-amid-layoffs-ai-2026-12)
+  - **记者名**：Jacob Zinkula | 2026-12-25T10:34:01+00:00
+  - **摘要**：Maahir Sharma (left), Michael Doktorski (center), and Andrew Z. Chen (right) shared what shaped their decisions about taking time off. Courtesy of Maahir Sharma, Michael Doktorski, and Andrew Z. Chen Current and former employees at major tech companies said they've thought twice about taking PTO. S…
+- **标题**：[The unglamorous first jobs of famous CEOs, from flipping burgers at McDonald's to washing dishes](https://www.businessinsider.com/famous-ceos-first-jobs)
+  - **记者名**：Alice Tecotzky | 2026-12-25T10:23:01+00:00
+  - **摘要**：Jensen Huang, Jeff Bezos, and Mary Barra all started far from the top. Getty Images Many of the world's most powerful business leaders began their careers in more humble ways. From Jensen Huang working at Denny's to Mark Cuban selling garbage bags, they worked their way up. Some, like General Motor…
+- **标题**：[Here’s what the real people portrayed in the new Sam Altman movie have said about it](https://www.businessinsider.com/real-people-artificial-film-sam-altman-mira-murati-brockman-said-2026-12)
+  - **记者名**：Kelsey Vlamis | 2026-12-25T10:17:01+00:00
+  - **摘要**：Greg Brockman, Mira Murati, and Sam Altman have all commented on being depicted in "Artificial." Jordan Strauss/Invision/AP; Jordan Strauss/Invision/AP; Jae C. Hong/AP "Artificial" depicts OpenAI's founding and Sam Altman's dramatic ouster as CEO. Sam Altman, Greg Brockman, and Mira Murati, who are…
+- **标题**：[Math students are flooding some elite grad schools, even as AI upends the field](https://www.businessinsider.com/math-ai-grad-school-enrollment-2026-12)
+  - **记者名**：Truman Dickerson | 2026-12-25T10:07:02+00:00
+  - **摘要**：Stanford University has reported an increase in applications to math Ph.D. programs this year. Eric Thayer/Los Angeles Times via Getty Images AI isn't dampening enthusiasm among some young math students. On the contrary, there are signs that students are more interested in pursuing the subject. Bus…
+- **标题**：[Finding a new job after 50 can feel impossible. Here's how these workers found a way forward.](https://www.businessinsider.com/job-search-after-50-career-change-strategies-2026-12)
+  - **记者名**：Manseen Logan | 2026-12-25T10:07:01+00:00
+  - **摘要**：Dave Posey, 54; Crystal Jackson, 50; and Robert Steffeck, 64 have successfully pivoted into new jobs and careers. Matthew DeFeo for BI/Cayce Clifford for BI/courtesy of Robert Steffeck Americans in their 50s shared how they landed new jobs and pivoted careers. Some said they felt their age worked a…
 
 ## 第三部分
 ### Fox News
-- **标题**：[Best Sportsbook Promos for Christmas Day NFL: $2000+ up for Grabs for Bears-Packers, Broncos-Bills, Seahawks-R](https://www.foxnews.com/outkick-betting/best-sportsbook-promos-christmas-day-nfl-2000-up-grabs-bears-packers-broncos-bills-seahawks-r)
-  - **记者名**：未署名 | 2026-12-25T02:51:21+00:00
-  - **摘要**：The best sportsbook promos for Christmas Day NFL, with more than $2,000 in bonuses for Bears-Packers, Bills-Broncos and Rams-Seahawks from BetMGM, Fanatics, FanDuel, bet365 and Betr.
-- **标题**：[Eagles and Texans, both eliminated from NFL playoffs, facing brutal Christmas Eve game forecast](https://www.foxnews.com/outkick-sports/eagles-texans-eliminated-nfl-playoffs-facing-brutal-christmas-eve-game-forecast)
-  - **记者名**：未署名 | 2026-12-25T02:38:53+00:00
-  - **摘要**：Heavy rain and wind gusts to 45 mph threaten the Philadelphia Eagles' Christmas Eve game vs. the Houston Texans, with both teams eliminated from playoffs.
-- **标题**：[Pregnant 'Selling the City' star Jade Chan loses vision in left eye after NYC bleach attack, prosecutors say](https://www.foxnews.com/entertainment/pregnant-selling-city-star-jade-chan-loses-vision-left-eye-nyc-bleach-attack-prosecutors-say)
-  - **记者名**：未署名 | 2026-12-25T02:35:56+00:00
-  - **摘要**：Prosecutors say bleach was thrown at pregnant "Selling the City" star Jade Chan in a Manhattan attack. She now says she is blind in her left eye.
-- **标题**：[Super Bowl champion calls college football a 's--- show,' says it should follow NFL model amid NIL chaos](https://www.foxnews.com/outkick-sports/super-bowl-champion-calls-college-football-s-show-says-should-follow-nfl-model-amid-nil-chaos)
-  - **记者名**：未署名 | 2026-12-25T02:11:48+00:00
-  - **摘要**：Antonio Pierce said college football is a mess and the National Football League should take over, as NIL contracts and the transfer portal has spiraled out of control.
-- **标题**：[Former Miami Dolphins, Chargers coach Mike McDaniel set to join Netflix's Christmas Day NFL broadcast](https://www.foxnews.com/outkick-sports/former-miami-dolphins-chargers-coach-mike-mcdaniel-join-netflix-christmas-day-nfl-broadcast)
-  - **记者名**：未署名 | 2026-12-25T01:38:54+00:00
-  - **摘要**：Mike McDaniel pivots to broadcasting after the Los Angeles Chargers fired him, joining Netflix's desk for the Chicago Bears' Christmas Day matchup.
-- **标题**：[Bucky Irving fuels return speculation with Instagram changes, hopeful message: 'Rainy days don’t last forever'](https://www.foxnews.com/outkick-sports/bucky-irving-fuels-return-speculation-instagram-changes-hopeful-message-rainy-days-dont-last-forever)
-  - **记者名**：未署名 | 2026-12-25T01:06:17+00:00
-  - **摘要**：Bucky Irving broke his silence on Instagram with a hopeful message as his Tampa Bay Buccaneers status remains unchanged ahead of Week 16 vs the Falcons.
-- **标题**：[Savannah Guthrie marks Christmas with 'Bring her home' plea as Nancy Guthrie remains missing](https://www.foxnews.com/us/savannah-guthrie-marks-christmas-bring-her-home-plea-nancy-guthrie-remains-missing)
-  - **记者名**：未署名 | 2026-12-25T00:48:18+00:00
-  - **摘要**：Savannah Guthrie shared a Christmas Eve tribute to missing mother Nancy Guthrie, writing "Bring her home," as the Arizona abduction case nears 11 months.
-- **标题**：[Ticket prices continue to plunge just before Eagles, Texans kick off on Christmas Eve](https://www.foxnews.com/outkick-sports/ticket-prices-continue-plunge-eagles-texans-kick-off-christmas-eve)
-  - **记者名**：未署名 | 2026-12-25T00:15:01+00:00
-  - **摘要**：Philadelphia Eagles Christmas Eve tickets vs. the Houston Texans are selling for just $19, the cheapest ever on TickPick for a regular-season game.
-- **标题**：[Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns](https://www.foxnews.com/media/trump-trying-draw-democrats-impeaching-him-early-house-democrat-warns)
-  - **记者名**：未署名 | 2026-12-25T00:00:56+00:00
-  - **摘要**：Florida Democratic Rep. Jared Moskowitz said President Donald Trump is trying to bait Democrats into impeaching him, urging his party to focus on affordability.
-- **标题**：[Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'](https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave)
-  - **记者名**：未署名 | 2026-12-24T23:59:05+00:00
-  - **摘要**：Donald Trump called Cuba a "failed nation" as the number of U.S. troops grows at Guantanamo Bay, saying Marco Rubio has been speaking with Havana about military threats.
-- **标题**：[The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it](https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it)
-  - **记者名**：未署名 | 2026-12-24T23:39:27+00:00
-  - **摘要**：Congress fails to pass the annual defense bill for the first time in 65 years as the war in Iran divides lawmakers, leaving troops with a 3% pay raise.
-- **标题**：[Jake Paul suffers second straight sixth-round loss in shocking Christmas Eve knockout](https://www.foxnews.com/outkick-sports/jake-paul-suffers-second-straight-sixth-round-loss-shocking-christmas-eve-knockout)
-  - **记者名**：未署名 | 2026-12-24T23:32:37+00:00
-  - **摘要**：Cédric Doumbé stunned Jake Paul with a sixth-round KO on Christmas Eve after trailing 48-47 on ESPN's unofficial scorecard heading into the sixth.
-- **标题**：[Major League Baseball commissioner Rob Manfred admits they don't care about 'results' of World Series](https://www.foxnews.com/outkick-sports/major-league-baseball-commissioner-rob-manfred-admits-they-dont-care-results-world-series)
-  - **记者名**：未署名 | 2026-12-24T23:02:22+00:00
-  - **摘要**：Major League Baseball's letter to Congress claims the league lost money for seven seasons despite record revenues near $13 billion and a salary cap push.
-- **标题**：[Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff](https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff)
-  - **记者名**：未署名 | 2026-12-24T22:04:48+00:00
-  - **摘要**：A new Christmas tree rises in Beirut's Martyrs' Square as Hezbollah pauses protests for Christmas and Lebanon's government orders a tougher crackdown.
-- **标题**：[DSA gains control of ‘media capital of the world’ as former Dem city council candidate warns of a ‘coup’](https://www.foxnews.com/media/dsa-gains-control-media-capital-world-former-dem-city-council-candidate-warns-coup)
-  - **记者名**：未署名 | 2026-12-24T22:00:27+00:00
-  - **摘要**：Jackie Waltman, a Democrat for over 60 years, claims the Burbank City Council is being taken over like a coup by DSA-backed democratic socialists.
-- **标题**：[Former Chiefs receiver Bobby Sippio headed to jury trial over Florida bass fishing violation](https://www.foxnews.com/outkick-sports/former-chiefs-receiver-bobby-sippio-headed-jury-trial-florida-bass-fishing-violation)
-  - **记者名**：未署名 | 2026-12-24T21:52:01+00:00
-  - **摘要**：Former Kansas City Chiefs receiver Bobby Sippio rejects a plea deal and vows to fight an FWC bass fishing citation in Kissimmee over a size limit charge.
-- **标题**：[Man in full Santa suit arrested for suspected DUI after snowy two-car crash in Washington](https://www.foxnews.com/us/man-full-santa-suit-arrested-suspected-dui-snowy-two-car-crash-washington)
-  - **记者名**：未署名 | 2026-12-24T20:28:08+00:00
-  - **摘要**：Body-camera footage shows the King County Sheriff's Office arrest a man in a full Santa suit after a snowy two-car crash in North Bend, Washington state.
-- **标题**：[Major city slaps short-stay cruise passengers with steep new tax hike](https://www.foxnews.com/travel/major-european-hot-spot-slaps-short-stay-cruise-passengers-steep-new-tax-hike)
-  - **记者名**：未署名 | 2026-12-24T20:24:43+00:00
-  - **摘要**：Barcelona, Spain, has approved raising a tourist surcharge on short-stay cruise passengers to 24 euros by 2030, targeting transit visitors. The move is an effort to combat overtourism.
-- **标题**：[Aaron Rodgers spends Christmas week with family in Tennessee while Steelers crash out during playoff chase](https://www.foxnews.com/outkick-sports/aaron-rodgers-spends-christmas-week-family-tennessee-steelers-crash-playoff-chase)
-  - **记者名**：未署名 | 2026-12-24T20:17:07+00:00
-  - **摘要**：Aaron Rodgers was spotted celebrating Christmas with family in Franklin Tennessee, weeks after the Pittsburgh Steelers released the quarterback.
-- **标题**：[Former combat soldier working for Colorado defense contractor left shaken by Bigfoot sighting](https://www.foxnews.com/outkick-sports/former-combat-soldier-working-colorado-defense-contractor-left-shaken-bigfoot-sighting)
-  - **记者名**：未署名 | 2026-12-24T19:17:56+00:00
-  - **摘要**：A former combat soldier near Denver reported a juvenile Bigfoot staring at him from behind a tree, describing fear unlike anything he had felt.
-- **标题**：[UK city council tells Christmas markets not to be too Christian: report](https://www.foxnews.com/world/uk-city-council-tells-christmas-markets-not-be-too-christian-report)
-  - **记者名**：未署名 | 2026-12-24T19:10:39+00:00
-  - **摘要**：A Liverpool City Council equality impact assessment reportedly warned Christmas markets that focusing solely on Christmas may exclude other faiths.
-- **标题**：[How an iconic White House Christmas tradition honors fallen troops](https://www.foxnews.com/politics/iconic-white-house-christmas-tradition-honors-fallen-troops)
-  - **记者名**：未署名 | 2026-12-24T19:00:20+00:00
-  - **摘要**：The 18-foot White House Christmas tree honors Gold Star Families with 5,000 gold stars, delivered by Army veteran and FedEx Freight driver Chuck Jensen.
-- **标题**：[‘Cherry Pie’ star Bobbie Jean Brown says people were ‘repulsed’ after she traded Hollywood excess for Jesus](https://www.foxnews.com/entertainment/cherry-pie-star-bobbie-jean-brown-says-people-repulsed-traded-hollywood-excess-jesus)
-  - **记者名**：未署名 | 2026-12-24T19:00:14+00:00
-  - **摘要**：Bobbie Jean Brown, the "Cherry Pie" video star, says her born-again Christian faith left some fans "repulsed," while others embraced her new life.
-- **标题**：[‘It’s a Wonderful Life’ child star recalls filming with Jimmy Stewart, shares why the movie is timeless](https://www.foxnews.com/media/its-wonderful-life-child-star-recalls-filming-jimmy-stewart-shares-why-movie-timeless)
-  - **记者名**：未署名 | 2026-12-24T19:00:08+00:00
-  - **摘要**：Karolyn Grimes, who played Zuzu, says "It's a Wonderful Life" still resonates 80 years later, recalling Jimmy Stewart's kindness on the Christmas film set.
-- **标题**：[Chuck Norris Honored By Family in Tribute Post on First Christmas Eve Since Death](https://www.foxnews.com/entertainment/chuck-norris-family-mourns-his-death-christmas-holiday)
-  - **记者名**：未署名 | 2026-12-24T18:51:14+00:00
-  - **摘要**：Chuck Norris' family is struggling this Christmas without him ... noting that the holiday simply doesn't feel the same since he passed away.
-- **标题**：[Radical city council goes too far for progressive mayor, guts police budget proposal days after chief’s murder](https://www.foxnews.com/politics/radical-city-council-goes-too-far-progressive-mayor-forcing-10m-police-cuts-days-after-chiefs-murder)
-  - **记者名**：未署名 | 2026-12-24T18:30:18+00:00
-  - **摘要**：The Minneapolis City Council overrode Jacob Frey's veto to slash $10 million from police, putting roughly a third of MPD civilian staff at risk.
-- **标题**：[Ro Khanna pushes ‘America’s next New Deal’ with $25 minimum wage as he weighs presidential bid: report](https://www.foxnews.com/politics/ro-khanna-pushes-americas-next-new-deal-25-minimum-wage-weighs-presidential-bid-report)
-  - **记者名**：未署名 | 2026-12-24T17:55:54+00:00
-  - **摘要**：Ro Khanna says it's time for "America's next New Deal," pitching a $25 minimum wage, Medicare for All and a billionaire tax as he weighs a 2028 run.
-- **标题**：[GRINCH’D: Trump official blocked by judge from sending Christmas wishes to federal workers](https://www.foxnews.com/politics/grinchd-trump-official-blocked-judge-sending-christmas-wishes-federal-workers)
-  - **记者名**：未署名 | 2026-12-24T17:11:07+00:00
-  - **摘要**：An appellate judge said a lower court "stole the true meaning of Christmas" as the 9th Circuit blocked Brooke Rollins' Merry Christmas message to staff.
-- **标题**：[GOP push to keep Sharia law out of government programs moves to statehouses](https://www.foxnews.com/politics/gop-push-keep-sharia-law-out-government-programs-moves-statehouses)
-  - **记者名**：未署名 | 2026-12-24T16:00:58+00:00
-  - **摘要**：Minnesota and Indiana Republicans are working with the congressional Sharia Free America Caucus on bills targeting Sharia-compliant taxpayer programs.
-- **标题**：[Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in](https://www.foxnews.com/politics/fatal-subway-beating-jacky-liang-hate-crime-dems-weigh)
-  - **记者名**：未署名 | 2026-12-24T14:36:58+00:00
-  - **摘要**：Three teens are accused of killing Brooklyn chef Jacky Liang in a New York City subway, and Democratic lawmakers are split on whether it was a hate crime.
-- **标题**：['Even my many enemies': Trump's most memorable holiday greetings through the years](https://www.foxnews.com/politics/even-my-many-enemies-trumps-most-memorable-holiday-greetings-through-years)
-  - **记者名**：未署名 | 2026-12-24T13:00:27+00:00
-  - **摘要**：Donald Trump's holiday messages have ranged from a viral Cinco de Mayo taco bowl post to a Thanksgiving note saying he loves his enemies, sometimes.
-- **标题**：[House Dem says Trump luring his party into impeachment battle for ulterior motive](https://www.foxnews.com/politics/house-dem-says-trump-luring-party-impeachment-battle-ulterior-motive)
-  - **记者名**：未署名 | 2026-12-24T12:51:59+00:00
-  - **摘要**：Florida Rep. Jared Moskowitz says Trump is trying to bait Democrats into an impeachment to reunite a Republican Party he calls "absolutely in tatters."
-- **标题**：[House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities](https://www.foxnews.com/politics/house-dems-show-hand-tap-lawyer-history-battling-trump-from-impeachment-sanctuary-cities)
-  - **记者名**：未署名 | 2026-12-24T11:00:00+00:00
-  - **摘要**：House Democrats tap litigator David O'Neil to lead their legal team, setting up investigations, subpoenas and litigation against the Trump White House.
-- **标题**：[Retiring GOP senator reveals the one phone call he'd take after leaving Washington](https://www.foxnews.com/politics/retiring-gop-senator-reveals-one-phone-call-hed-take-after-leaving-washington)
-  - **记者名**：未署名 | 2026-12-24T10:00:36+00:00
-  - **摘要**：Sen. Steve Daines told Fox News Digital he'd take a 2028 call from a President-elect Marco Rubio as Republicans float him to lead Commerce.
+- **标题**：[DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months](https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months)
+  - **记者名**：未署名 | 2026-12-26T02:42:18+00:00
+  - **摘要**：The Department of Justice says Rep. Robert Garcia visited its Epstein files room twice, calling his records push "performative political theatre."
+- **标题**：[Social media celebrates Christmas by watching ex-Big Leaguers Jose Canseco and John Rocker beefing on X](https://www.foxnews.com/outkick-sports/social-media-celebrates-christmas-watching-ex-big-leaguers-jose-canseco-john-rocker-beefing-x)
+  - **记者名**：未署名 | 2026-12-26T02:07:32+00:00
+  - **摘要**：John Rocker and Jose Canseco traded barbs on X Christmas Day, and the AI bot Grok didn't hesitate to pick a winner in their cage fight question.
+- **标题**：[LeBron and Bronny James make history as first father-son duo to face each other on Christmas Day](https://www.foxnews.com/outkick-sports/lebron-bronny-james-make-history-first-father-son-duo-face-each-other-christmas-day)
+  - **记者名**：未署名 | 2026-12-26T01:54:28+00:00
+  - **摘要**：Bronny James forced his father into a miss during their Christmas Day matchup, but Tyrese Maxey's 29 points powered the Philadelphia 76ers past the Lakers.
+- **标题**：[Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns](https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns)
+  - **记者名**：未署名 | 2026-12-26T01:43:40+00:00
+  - **摘要**：Christian Concern warns "Silent Night" and "O Come All Ye Faithful" may vanish from Scottish school assemblies under new guidance on religious observance.
+- **标题**：[Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top seed](https://www.foxnews.com/outkick-sports/bills-comeback-beat-broncos-christmas-thriller-josh-allen-shines-take-control-afc-top-seed)
+  - **记者名**：未署名 | 2026-12-26T01:27:59+00:00
+  - **摘要**：Josh Allen's 46-yard TD to DJ Moore capped a Christmas Day comeback as the Buffalo Bills beat the Denver Broncos 24-20, boosting their AFC playoff hopes.
+- **标题**：[Even an inflatable Rudolph the Red-Nosed Reindeer wants Steelers coach Mike McCarthy fired](https://www.foxnews.com/outkick-sports/inflatable-rudolph-red-nosed-reindeer-wants-steelers-coach-mike-mccarthy-fired)
+  - **记者名**：未署名 | 2026-12-26T01:19:26+00:00
+  - **摘要**：An inflatable Rudolph crashed a WAVY live shot at a busy Norfolk airport, saying the Pittsburgh Steelers need to fire Mike McCarthy. Merry Christmas.
+- **标题**：[Cuba braces for possible US military strike with air-raid drills, school exercises](https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises)
+  - **记者名**：未署名 | 2026-12-26T01:09:36+00:00
+  - **摘要**：Cuba is reportedly conducting air-raid drills and deploying troops as President Donald Trump weighs possible U.S. military action against the island.
+- **标题**：[911 caller detained after woman found shot dead on Texas highway on Christmas morning](https://www.foxnews.com/us/911-caller-detained-woman-found-shot-dead-texas-highway-christmas-morning)
+  - **记者名**：未署名 | 2026-12-26T00:37:26+00:00
+  - **摘要**：Darian Ozan faces a murder charge after a woman was fatally shot on Christmas morning on Grand Parkway East, the Montgomery County Sheriff's Office says.
+- **标题**：[Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report](https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report)
+  - **记者名**：未署名 | 2026-12-25T23:22:46+00:00
+  - **摘要**：Vladimir Putin ordered 286,000 citizens conscripted in 2027, a 10% jump from 2026, according to The Moscow Times, as a U.S.-brokered truce in Ukraine frays.
+- **标题**：[Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount](https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount)
+  - **记者名**：未署名 | 2026-12-25T23:15:50+00:00
+  - **摘要**：The Caribbean nation is withdrawing its diplomats from Havana and downgrading more than 50 years of ties with Cuba amid mounting U.S. military tensions.
+- **标题**：[Bears star gets carted off after Packers defender pulls leg late, social media erupts: 'Some dirty s—'](https://www.foxnews.com/outkick-sports/bears-star-carted-off-packers-defender-pulls-leg-late-social-media-erupts-dirty)
+  - **记者名**：未署名 | 2026-12-25T23:00:21+00:00
+  - **摘要**：Kyle Monangai's knee injury after a late hit from Green Bay Packers linebacker Zaire Franklin was called dirty by Chicago Bears players and fans alike.
+- **标题**：[Boston Celtics dominate Miami Heat in Christmas Day showdown between Eastern Conference's two best teams](https://www.foxnews.com/outkick-sports/boston-celtics-dominate-miami-heat-christmas-day-showdown-eastern-conference-two-best-teams)
+  - **记者名**：未署名 | 2026-12-25T22:41:58+00:00
+  - **摘要**：The Boston Celtics drained 21 threes to tie a Christmas Day record, with Jayson Tatum scoring 30 points as Miami Heat fell 131-85 in the East showdown.
+- **标题**：[NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome](https://www.foxnews.com/outkick-sports/nfl-officiating-scrutiny-penalties-missed-calls-shape-packers-bears-outcome)
+  - **记者名**：未署名 | 2026-12-25T22:21:14+00:00
+  - **摘要**：A disputed roughing the punter call and fumble ruling fueled the Chicago Bears' Christmas Day win, and Green Bay Packers coach Matt LaFleur had questions.
+- **标题**：[Bears give their fans the ultimate Christmas present: a playoff berth with win over archrival Packers](https://www.foxnews.com/outkick-sports/bears-give-fans-ultimate-christmas-present-playoff-berth-win-archrival-packers)
+  - **记者名**：未署名 | 2026-12-25T21:51:30+00:00
+  - **摘要**：The Chicago Bears beat the Green Bay Packers 21-19 on Friday afternoon, securing a playoff berth for the second season in a row, giving their fans a nice Christmas gift.
+- **标题**：[Former Nickelodeon star quit acting to 'do drugs freely': 'Is there an adult anywhere?'](https://www.foxnews.com/entertainment/former-nickelodeon-star-quit-acting-do-drugs-freely-is-there-adult-anywhere)
+  - **记者名**：未署名 | 2026-12-25T21:39:27+00:00
+  - **摘要**：Natanya Ross says she walked away from acting on "The Secret World of Alex Mack" so she could use heroin freely, escaping Hollywood's '90s chaos.
+- **标题**：[Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest](https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest)
+  - **记者名**：未署名 | 2026-12-25T21:33:25+00:00
+  - **摘要**：Judge Tiffany M. Cartwright ruled ICE violated Ricardo Larrondo Mendoza's rights after his viral Seattle airport arrest, citing his pending asylum claim.
+- **标题**：[Serena Williams gets ripped to shreds on social media after sharing plans to build her own AI agent](https://www.foxnews.com/outkick-sports/serena-williams-ripped-shreds-social-media-sharing-plans-build-ai-agent)
+  - **记者名**：未署名 | 2026-12-25T21:24:48+00:00
+  - **摘要**：Serena Williams says she's building an AI agent, and social media is ripping the 23-time Grand Slam champion on X, with critics questioning her tech pivot.
+- **标题**：[San Antonio Spurs push NBA-best record to 27-6 with Christmas Day win over New York Knicks](https://www.foxnews.com/outkick-sports/san-antonio-spurs-push-nba-best-record-27-6-christmas-day-win-new-york-knicks)
+  - **记者名**：未署名 | 2026-12-25T21:05:07+00:00
+  - **摘要**：Victor Wembanyama delivered 41 points, 13 rebounds and two blocks as the San Antonio Spurs spoiled Christmas Day for the Knicks at Madison Square Garden.
+- **标题**：[Ex-Rockette crowned Miss America 2027 says faith saved her after injury and secret eating disorder battle](https://www.foxnews.com/entertainment/ex-rockette-crowned-miss-america-2027-faith-saved-injury-secret-eating-disorder-battle)
+  - **记者名**：未署名 | 2026-12-25T21:00:08+00:00
+  - **摘要**：Regan Hutsell says joining the Radio City Rockettes at 18 was her hardest challenge yet, establishing the grit that carried her to the Miss America crown.
+- **标题**：[King Charles III urges 'forgiveness' in Christmas speech as divided royal family spends holidays apart](https://www.foxnews.com/entertainment/king-charles-iii-urges-forgiveness-christmas-speech-divided-royal-family-spends-holidays)
+  - **记者名**：未署名 | 2026-12-25T20:11:33+00:00
+  - **摘要**：King Charles III called for forgiveness in his Christmas message as Prince Harry and Meghan Markle spent the holiday in California, apart from the royals.
+- **标题**：[BetMGM Christmas Day Odds Flash: Get the Best Odds All Day on NFL and NBA + $1500 Bonus With Code FOXNEWS](https://www.foxnews.com/outkick-betting/betmgm-christmas-day-odds-flash-get-best-odds-all-day-nfl-nba-1500-bonus-code-foxnews)
+  - **记者名**：未署名 | 2026-12-25T19:47:38+00:00
+  - **摘要**：BetMGM's Christmas Day odds for every NFL and NBA game, plus First Bet Cover up to $1,500 with bonus code FOXNEWS.
+- **标题**：[Betr Promo Code FOXNEWS Rewards New Users With a 50% Deposit Match up to $100 + a Mystery Free Entry](https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-rewards-new-users-50-deposit-match-up-100-mystery-free-entry)
+  - **记者名**：未署名 | 2026-12-25T19:44:08+00:00
+  - **摘要**：Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 plus a Mystery Free Entry for Seahawks vs Rams on Christmas night.
+- **标题**：[BetMGM Bonus Code FOXNEWS Covers Your Seahawks vs Rams Bet up to $1500 to Celebrate Christmas Day](https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-seahawks-vs-rams-bet-up-1500-celebrate-christmas-day)
+  - **记者名**：未署名 | 2026-12-25T19:36:35+00:00
+  - **摘要**：BetMGM bonus code FOXNEWS covers new users' first Seahawks vs Rams bet up to $1,500 on Christmas night at Lumen Field on FOX.
+- **标题**：[Fanatics Sportsbook Promo Code FOXNEWS: $1000 in FanCash Available for New Users Betting on Bills-Broncos on C](https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-1000-fancash-available-new-users-betting-bills-broncos-c)
+  - **记者名**：未署名 | 2026-12-25T19:30:07+00:00
+  - **摘要**：Fanatics Sportsbook promo code FOXNEWS unlocks up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, for Bills vs Broncos on Christmas Day.
+- **标题**：[BetMGM Bonus Code FOXNEWS: Claim $1500 in First Bet Cover for the Bills-Broncos Christmas Day Game](https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-claim-1500-first-bet-cover-bills-broncos-christmas-day-game)
+  - **记者名**：未署名 | 2026-12-25T19:20:45+00:00
+  - **摘要**：BetMGM bonus code FOXNEWS unlocks First Bet Cover up to $1,500 for Bills vs Broncos on Christmas Day at Empower Field at Mile High on Netflix.
+- **标题**：[Beyond Trump: How conservatives are defining the GOP’s roadmap back to power](https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power)
+  - **记者名**：未署名 | 2026-12-25T19:00:57+00:00
+  - **摘要**：Tim Anderson says the GOP must break from Donald Trump after midterm losses, warning that tariffs and silence on Iran drove voters to reject the ticket.
+- **标题**：[Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post](https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post)
+  - **记者名**：未署名 | 2026-12-25T16:48:28+00:00
+  - **摘要**：Donald Trump excluded violent criminals from his Christmas greeting on Truth Social, saying crime is down 90% in Washington, D.C. and bashing blue states.
+- **标题**：[Christians face threat this Christmas in African nation amid GOP push to restrict US aid, defense chief warns](https://www.foxnews.com/politics/christians-face-threat-christmas-african-nation-gop-push-restrict-us-aid-defense-chief-warns)
+  - **记者名**：未署名 | 2026-12-25T16:00:09+00:00
+  - **摘要**：Nigeria seeks more Trump military aid a year after Christmas Day strikes on the Islamic State, warning Republican limits could worsen Christian attacks.
+- **标题**：[Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer](https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer)
+  - **记者名**：未署名 | 2026-12-25T11:00:16+00:00
+  - **摘要**：President Donald Trump's marijuana rescheduling push suffered a setback after a DEA judge found the government failed its case, lawyer Patrick Philbin says.
 
 ### Roll Call
-- **标题**：[Losing faith? The new Congress will count more nonreligious members](https://rollcall.com/2026/12/24/losing-faith-the-new-congress-will-count-more-nonreligious-members)
-  - **记者名**：Adam Sanders | 2026-12-24T13:44:04+00:00
-  - **摘要**：Freshman Democratic class includes four nonreligious members but also church leaders
+- *自上次运行以来无新更新*
 
 ### Politico
-- **标题**：[Poll: Americans are all over the place on who should run in 2028](https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066)
-  - **记者名**：By Madi Alexander | 2026-12-24T11:00:00+00:00
-  - **摘要**：JD Vance and Kamala Harris top their fields, a new POLITICO Poll shows. But splits emerge based on whether voters prioritize winning — or an ideological purity test.
-- **标题**：[Newsom appoints Mike Thompson to California gambling control board](https://www.politico.com/live-updates/2026/12/24/congress/mike-thompson-california-gambling-board-01227564)
-  - **记者名**：By Jeremy B. White | 2026-12-24T17:05:15+00:00
-  - **摘要**：Numerous current and former Newsom aides also received five- to six-figure appointments to boards and commissions.
-- **标题**：[Capitol agenda: These states are up and down on the Hill](https://www.politico.com/live-updates/2026/12/24/congress/these-states-are-up-and-down-on-the-hill-01227441)
-  - **记者名**：By Calen Razor | 2026-12-24T13:00:00+00:00
-  - **摘要**：Armed with new gavels, bigger staffs, key committee seats and newfound control over the House and Senate agendas, some delegations are poised to wield outsize influence in the next Congress.
-- **标题**：[‘Feckless’: The Senate Republican taking her colleagues to task on kids’ online safety](https://www.politico.com/news/2026/12/24/katie-britt-kids-online-safety-01227027)
-  - **记者名**：By Kelsey Brugger and Owen Dahlkamp | 2026-12-24T09:45:00+00:00
-  - **摘要**：Katie Britt thinks she can succeed where others have failed by appealing to both sides of the aisle and President Donald Trump.
-- **标题**：[The states on the rise — and fall — in the new Congress](https://www.politico.com/news/2026/12/24/congress-state-delegations-power-01226174)
-  - **记者名**：By Riley Rogerson and Mia McCarthy | 2026-12-24T09:45:00+00:00
-  - **摘要**：New Yorkers will run the House and Senate as Louisianans tumble out of power.
+- **标题**：[Forget the donor calls. The big 2028 conversations are happening at home.](https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079)
+  - **记者名**：By Samuel Benson and Adam Wren | 2026-12-25T14:00:00+00:00
+  - **摘要**：The holidays mark a key window for these family members to make their closing arguments.
+- **标题**：[The nation’s cartoonists on the week in politics](https://www.politico.com/gallery/2026/12/25/the-nations-cartoonists-on-the-week-in-politics-01227303)
+  - **记者名**：By POLITICO Staff | 2026-12-25T10:00:00+00:00
+  - **摘要**：Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles, memes, hypocrisies and other head-slapping events in the world of politics. The fruits of these labors are hundreds of cartoons that entertain and enrage…
+- **标题**：[Garcia, Justice Department spar over release of Epstein files](https://www.politico.com/news/2026/12/25/robert-garcia-doj-release-epstein-files-01228058)
+  - **记者名**：By Jalen Beckford | 2026-12-25T15:39:30+00:00
+  - **摘要**：The incoming House Oversight chair accused the Trump administration of defying a law passed by Congress just last week.
 
 ### WSJ（付费墙：仅报标题）
+- [Who Is Actually Running Cuba? These Are the Key Figures to Know](https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews)
+- [Finland Says Russia Has Violated Its Airspace a Second Time This Week](https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews)
+- [Ukrainians Celebrate Christmas Despite Blackouts and Missiles](https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51?mod=rss_worldnews)
 - [The Long Battle to Dismantle an Alleged Training Network for China’s Fighter Pilots](https://www.wsj.com/world/china/the-long-battle-to-dismantle-an-alleged-training-network-for-chinas-fighter-pilots-9991825b?mod=rss_worldnews)
-- [While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home](https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886?mod=rss_worldnews)
-- [Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills](https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346?mod=rss_worldnews)
-- [Europe Races to Guard Its Energy Grid From Attack](https://www.wsj.com/world/europe/europe-races-to-guard-its-energy-grid-from-attack-a090d2c3?mod=rss_worldnews)
-- [Ukraine, Russia Begin Fragile Christmas Truce](https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews)
-- [Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore](https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews)
-- [Trump Will Reluctantly Sign Chip-Export Bill](https://www.wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews)
-- [Opinion | A Blue Wave, French Riots, Yen and a Year to Remember](https://www.wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_worldnews)
-- [The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months](https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-u-s-and-china-renew-trade-pause-for-six-months-8874101a?mod=rss_worldnews)
-- [U.S., China Extend Trade Truce to July](https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=rss_worldnews)
-- [Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks](https://www.wsj.com/world/trump-weighs-military-force-in-cuba-as-top-advisers-warn-of-risks-bda5339d?mod=rss_worldnews)
-- [Trade Truce Helps Extend Stock Rally](https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main)
-- [Four Charts That Defined Investing This Year](https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3?mod=rss_markets_main)
-- [A Year of Historic IPOs Masks a Shrinking Pool of Public Companies](https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main)
-- [Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade](https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9?mod=rss_markets_main)
-- [Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears](https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main)
-- [U.S. Stocks Climb as Santa Rally Window Opens](https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main)
-- [Gold Settles Higher as Oil Prices, Dollar Slip](https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main)
-- [Stocks Rise After U.S., China Extend Trade Truce](https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main)
-- [FTSE 100 Set for Sixth Straight Year of Gains](https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main)
-- [Opinion | A Blue Wave, French Riots, Yen and a Year to Remember](https://www.wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main)
-- [Basic Materials Roundup: Market Talk](https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main)
-- [Oil Ends Week a Little Higher Amid Simmering Middle-East Risks](https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main)
-- [U.S. Natural Gas Futures Settle Lower on Weather Outlook](https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7?mod=rss_markets_main)
-- [U.S. Dollar Little Changed](https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main)
-- [How Apple Beat Its Rivals During a Turbulent Year in Tech](https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa?mod=rss_Technology)
-- [The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work](https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a?mod=rss_Technology)
-- [‘Artificial’ Offers Real Drama](https://www.wsj.com/tech/ai/artificial-offers-real-drama-b556833c?mod=rss_Technology)
-- [How 2026 Became the Year of AI Discomfort](https://www.wsj.com/tech/ai/how-2026-became-the-year-of-ai-discomfort-0baa6634?mod=rss_Technology)
-- [This Coming Year in AI, Cash Will Be King](https://www.wsj.com/cio-journal/this-coming-year-in-ai-cash-will-be-king-afe245e1?mod=rss_Technology)
-- [The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months](https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-u-s-and-china-renew-trade-pause-for-six-months-8874101a?mod=rss_Technology)
-- [Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore](https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_Technology)
+- [A Migrant Family Returned to Trump’s New Venezuela—and Soon Left](https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422?mod=rss_worldnews)
+- [Opinion | The Blind Spots in Rahm Emanuel’s Middle East Thinking](https://www.wsj.com/opinion/the-blind-spots-in-rahm-emanuels-middle-east-thinking-9def2007?mod=rss_worldnews)
+- [Opinion | Cuba’s Long Wait for Liberty](https://www.wsj.com/opinion/cubas-long-wait-for-liberty-5680ebd7?mod=rss_worldnews)
+- [The Premium Card War Is Coming With a Steep Price Tag for American Express](https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main)
+- [How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms](https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main)
+- [Opinion | The Benefit of High Credit-Card Interest](https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main)
+- [North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto](https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=rss_Technology)
+- [The Man Trying to Save AI Founders With Sword Fighting and a Real-Life ‘Truman Show’](https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af?mod=rss_Technology)
+- [Every Business in America Wants to Know: Are You a Superuser?](https://www.wsj.com/tech/personal-tech/super-users-tech-and-media-walmart-spotify-amc-ca288617?mod=rss_Technology)
+- [Opinion | I Miss Freshman English, Before ChatGPT](https://www.wsj.com/opinion/i-miss-freshman-english-before-chatgpt-88f1cece?mod=rss_Technology)
 
 ### Jacobin
-- **标题**：[The Specter Haunting Scrooge](https://jacobin.com/2026/12/scrooge-christmas-dickens-engels-labor)
-  - **记者名**：Eileen Jones | 2026-12-24T12:36:49.120040+00:00
-  - **摘要**：Charles Dickens and Friedrich Engels read the same damning report on child labor. One wrote A Christmas Carol, the other helped write The Communist Manifesto. Hollywood’s latest Scrooge in Ebenezer has learned nothing from either.
-- **标题**：[When Christmas Carols Were Class War](https://jacobin.com/2026/12/christmas-carols-wassailing-peasants-wealth)
-  - **记者名**：Liza Featherstone | 2026-12-24T12:36:36.387295+00:00
-  - **摘要**：Everyone loves to hate on the incessant loop of Christmas songs we’re all subjected to this time of year. But the Christmas caroling tradition originates in humble people’s demands for the wealthy to share the loot.
-- **标题**：[The Paradox of Clint Eastwood](https://jacobin.com/2026/12/clint-eastwood-obit)
-  - **记者名**：Eileen Jones | 2026-12-24T20:03:19.315211+00:00
-  - **摘要**：Clint Eastwood was a political reactionary and a flawed man. He was also one of the most fascinating figures in American movies, on both sides of the camera.
+- **标题**：[Hallmark Invites Big Capital Home for the Holidays](https://jacobin.com/2026/12/film-hallmark-christmas-tech-capital)
+  - **记者名**：Elaine Schiff | 2026-12-25T13:05:05.627725+00:00
+  - **摘要**：Hallmark movie protagonists used to give up their corporate gigs in pursuit of something more meaningful. Now they bring capitalism home for the holidays.
+- **标题**：[Christmas Is a Rebuke to Capitalism](https://jacobin.com/2026/12/christmas-capitalism-meaning-family-friends)
+  - **记者名**：Matt McManus | 2026-12-25T13:04:48.527535+00:00
+  - **摘要**：Capitalism spends all year teaching us to look out for ourselves. The holidays remind us that the meaning of our lives comes from other people and that it could be like that all the time.
+- **标题**：[The Second Congress of Soviets and the Making of a Myth](https://jacobin.com/2026/12/dustbin-history-trotsky-congress-soviet)
+  - **记者名**：Lars T. Lih | 2026-12-25T17:22:55.459115+00:00
+  - **摘要**：Trotsky consigning Martov to “the dustbin of history” is one of the best-known scenes of 1917, and it almost certainly never happened. Lars Lih on why that changes how we understand the October Revolution.
 
 ## 新增第一部分（美媒与防务/海事/网安）
 ### 华盛顿邮报（付费墙：仅报标题）
-- [Democratic senators demand records on Red Cross headquarters sale - The Washington Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVDJoSkZoZXZGcE5UbzlCODRxMEVrTG1uUGk2cGczYTV4YkFfOE9ONjVYR3d3aXllc0w1YkxMYkdhd25xalJDa1ZOUmRkS0s1M1ZWbEpSellnUWtSRXFtYVlYUGl4ejJEYy1OMEs0YkpOQkxiaFV6bDUyMUppXzZvdmp6ZmlDbC0wdUdJcEtJc090M1FTRlk0ampab2E2Z3JaUFdfR2o3ZjBxR241YUM1MWlxN3U?oc=5)
-- [A look at the Nativity scene that people waited more than an hour to see - The Washington Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ242VHkyZHRxVE4wYzdpTk5DQXZXUEJCd1BGOFR6RHVDbXhzSTlEaU41azhBenpCRDRuSWR2M2dmdmYyQUk5Y1lzX01zSm93cEFCWEFvbXdwS21hNVktVjVFNUNtRV9tdTA0cmJnY0pDVXhiakszeVJUNzMzNG5LY2hDZEI1RWJOTUp2MDVSOXJlUTI5VTRBaXBlQzFnRWFQVUUyQjhaUVlERF95WV9PM2g0bEJxSmhiNFo2djdRLWdqZw?oc=5)
-- [Experts raise alarm after FDA permits trial to treat cancer with bleach - The Washington Post](https://news.google.com/rss/articles/CBMiugFBVV95cUxOd01PMmttNUYweTI4VmZGY1drU2VGdWQ0dW53VkhLWjV5R2xFMExuNUhJN0c2WTdsekF3bVZvWnhHQVhyTlVwZkNwQzQ1cFdwUGhGMlE0Vi1jN0tIZkUtclc0c3NQTkF4djlkVFJHSEpfc0hibTZaSXh4MEt0WmZpY2pWZlJCWG9sQlE5Y2dETUtfNXpoTEN2ZWVnQnp3RXFxV3YwNlBrMFE4eThsQWFjcnRvNkh0STV1UGc?oc=5)
-- [Why D.C.’s top lawyer is suing to stop Trump’s construction projects - The Washington Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbnV6OTh2cjdYdkJETkFQUmNtQl83TEVtcnRLa0pLWTYzZjM1dGFkSGY2Z3UzQWpWeHlkTWZfUUlxQWJaWjNYR0pkNDNKY24xbXpvRjZwZkpad1BhS0NhRmdQdnFyRE1KU0xHeVZJMGpZMzdzWGFqZ0FUUFRhaGNSSHNwUjhWdVdHcTduZUF1MEF5dVltYUUwdnZHemF5b2hlbXdYTHFveThNSW42c1prSGlPQQ?oc=5)
-- [How an under-the-radar rookie became a focal point of the Commanders’ offense - The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlZlVUMzd2h3d3NMYURsRGhFakxRaVhJeUN4ejBQcXpxS1pfWDJHV0NqT3dyVjFFODN2endkcTBTRkpmTjZZMlJMY3FzMEhCWGJuMTNCaTdmVGpmN0F1WWVWNEhnQnV5NGxha2hpR3plQkdEOUNzR0tqMk5VM0xORGVJZ2l6NVhRNzZscnZ3bXkteTc2OGM1RWwwbkRWYzdzQlBjWGF2dU9DQzFIdFJiNnZn?oc=5)
-- [3 homemade food gifts you can pull together at the last minute - The Washington Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTjJIZUQyRGdDaW15T2VZZ0Iycm9XaVF1RjF4UjcycGE1MDRqTU9DMTRuY01JdnpDaERTM2ZYWUNzZ3F3andRUnFPZTVPaThhNnZpdVVqUmJDaVVzOVNxb0FySHY4VGJockd2VWwzQXNrT0ZzTC1Pa24wOWJ0WjJyWVAwcFZ5TDZEQVpac2dMaThNWThiNC04MmQwNDg?oc=5)
-- [Hours into holiday ceasefire, Ukraine and Russia allege violations - The Washington Post](https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVdaQUZ0NTdtSDZuak9tUUpCUl9meFpBU0NhajZmR2pRR2dCVHZrd1lPU05RdDNzeE5EUHFqbnRBTVIxSkNIdWJDaHZTdnpkdUhiSzlvT3pQX2t6OEVhT1VITXcwbGhHeXN2RW9HWW9PajdrVVFJM3VWRkJDdUFadWZYMUxkS0gtdEh1YWE0aEFnN0RLYWlPVU1TQkJjemktS3N6a1FBSUZvZWZ5cmxj?oc=5)
-- [GOP student group prompts firestorm by changing rules to promote Christian nationalism - The Washington Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMnBHQjJXMVVOVnRCWGFJaEF0UDJWVWRHZEJGM3RyTVpOZGc4YnQ4bi1KNWJTV1B1SzEya2llSmVXcTdiM3BNMzlMRVR0NDdYNHhjZnZ0UFk0XzROd3lxanZ2VGNfVnEyUkNQdnVQX0FZSmNpTm5kSXFabzRaOUp5VkNSOUhOTjQ5N1JDUE1VYnZoY3Rlb3F2STNuQ3BlLWRaNVlIbEpxWC1QMnQ0UE44TFBtdw?oc=5)
-- [Youngkin transferred Confederate statues to private group requiring they be displayed - The Washington Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxPX01YSURRSlVIYkpHc2dIcmNmTWhCSUwwNTBhSVNZZ0tuRUNkYnlpbjFjUDdyUjNyb3FOZlFQX2ZwUTdocnlZb19lak93VXNUaXpWWWZLQTdZR3QxVmhKMW5EbmpQNWtESEpDYXM2VkJFZlFJOUZqWDh3M29nOEtMMlJsN2owaU9jN0RRNk1McDdNcjdqOEZvNVZ4Q2prLVF4YnN2VnhWTk1WSkpvWDBocUtxUVNkaV9iV1hOTEk5al9yb1NFSGZQc2szNA?oc=5)
-- [NYPD says no indication of pattern after missing man found dead in creek - The Washington Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxPNkx0U1hQRnlzT1ZtRVMtWDlaV3drTVQ1VFNVXzlvV0VudTZycTRpU2ZjdXRmOE9aQkRNZ0FGbl9mamRYeU1HZEZpbWZNNmJPbGxFRTFvWEdyX1oxRS1qOE5Ea2hhVXVDMmw0ZV8zSkFWTzdzWV8tWUI0VkJldkVTTTRpOG5zMDNWblVjdDFxSTVac0V5N1ZVaVhnQ1NJdXIycEpxMDc1cGpxbU1MYjdSN1FVdng3Nms?oc=5)
-- [Opinion | Jared Polis is betting on Democratic pragmatism - The Washington Post](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUVVZl94QXVwandYWWk2eExzSDByRmJMSHRna2hNUHNUQUR0ZzB1Mkh6eHJibjc0V1NzY2JpbXVYN2pRSXZSWmVUWU5EbzY4aDFENkVBdlFtZEkzV3NxYjJuekFlM0lkd0M3aU1qR1Y5MGJOOEp0Ym1HcHNjUmxPemp0MTVSZVlVRmpyZ3NESjM0dDk2WkhlNWpCMGtfQXo3eDRWemtGRGNCMHJvODNmdQ?oc=5)
-- [Storm disrupts holiday travel, canceling hundreds of flights and delaying thousands - The Washington Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbmRkM1ZsdnBPVlB4c1JTS3RkWE11cUt3ekltUkpzLTZ0bDh5TXFuVVp2aFNrZE9jcVBIOWotT0JVbjY2RjZlTGdfVU8tLVY0OVowMldleHczR2hQR09xN0E0RWI1MzRXV3JmbllYWko0VXo0eTNLb2tNOVMyZlBoXzFYR1o0RlVRbTFJZHY4ZDdPMTRTMEFmZWtQVHhfaTZOdWgzelJKUC1Qc0ZoOUxoeWZ0OE53NDVvcFRKb1RKcW9JakU?oc=5)
-- [Italian authorities say U.S. farm bill allows food identity theft - The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxObkRBcEpGeDN6TUlsaFByUC16c1V4ZThFXzVFSnB0Sk9KNWc1VFVCbFhOU1lkdWNGNmRRQlU1bFNyNlE1SjRkeVFXQ2FtVHlnOUhHZFpkWUxFOWRObFk0Q1N3dFNzdnNDU085anNHNnJWRWVadG1DMklOSDhmY3BRcktpNkszZjF2WTB3TTloLUhoTnhBdXVvLW8yRmdkdHhoMW1PMVZwdGFMWTdWcm81ZEd3?oc=5)
-- [‘#NotDeadYet’: Ben Sasse responds to Trump’s graveyard post - The Washington Post](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVNYMWtTRVJhWXVCbGp0NTQwSmplT1BJdlYzU0NFejNJYmlsLXJxYXlTd2EwaThuVTNtLUZ0VmtRR1BxRTFjMk5pY25OWUs3SnN2aHJwUUVEM0N5dHItVldTc1Fua19EcHAySWlKVTVoRElXdDFpUThuOTJBQkV1RGk1NU1pVGIySklTNHoyLThidXFDRDk4RE03cHFFSi1iWWl5UXV3?oc=5)
-- [Our Christmas songs list was controversial. Here’s what we missed. - The Washington Post](https://news.google.com/rss/articles/CBMixAFBVV95cUxNbHd5X0VjdE1uQVZzaE5nQmh0WVBNMndGRS1IZkxGNkg0MV9POUFPbFlwdVlhYmRKdDVaU3BhU3lvNFJOa2ptb202bXFmNzVGZWcyVWtxNmt3VEUtcHJxSnZKQ0xSaU4yRWYtejhTV2ZJVEppS3Fta2RNRW40T0VTamF3bVZhcmQ3SjJlU0JjUnF3ZlpnSzVldzdFaVpVTVdoQ1VaVmFJTDVXa1llWkMxRGhoYjBibGt4VGVvQjA3WlpHWjRn?oc=5)
-- [Opinion | Washington crossed the Delaware and turned the revolution’s tide - The Washington Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWjFMNkZwVS04NHFqbHU3TjlheXhDLWJFeUxPaUlHMl9RejBxeFRSZmVjdk5CbmQ1OTRCT3ViMm9oaFJqYjI2RG5XTWtuV0M2MWxQcllSWWVkTzRWU1AxZFlyc2dhSGEzTFVXejB3ZHZld2NxSEhBTGdzTjNxRGFVWF96NUFQT29wUE5RYzFHdnZKenFEdExUa2ctV0tNMURkUldMdGhJaXRFVHdDR2Q2aXprcVFmMHZsbGpXYTcwcGJ4UQ?oc=5)
-- [SpaceX denied medical leave for employee working 80-hour weeks, lawsuit claims - The Washington Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxObGpHbGxlYWpYYWV6bGJmbDF6SzkyX1I2V0QtY3ZxN09ZNU1QVkozZkZuV2dpcHZsRlhFMzF1eE0zNUhuclppRXUzdUZEZEVWTnh6Mml6YU9rYkpfSEU1R3lXTjNzV0c2TkhVTEVyX1haaXlZX0Y0Y25Lc1Q1a1hhLWhUZEJNZld3b0w0LWVzNjdXNW5IY3Utdk8zZURMU3hWazROc0c0TXF1SkI5ZkR6Rnk4dnBSakdoMXFVeTlFTjBMbFU?oc=5)
-- [Trump will sign chip export bill, but may seek to limit its reach - The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxNajF2TU8wNnRUVHlfQXRLejRXZG9VczZnREFQWjhpdVJRVGJyU1JzODIwYTFVb0hQVHFkWDRDXzlTa2o2ZjJUV21zcklxQTRxMHNMdm1MdWhPNnQyRTlpdjFlLWkta244TmR2dXZBdDJEcF9ZWElneE9mWlNhX1hQODJEYi1PVHpIcTJCLTRxUjhoSEFPMExtNmRwNWhMc2gtajhZMjRDN2N0VzlHdDAwMlpn?oc=5)
-- [Opinion | Cartoon by Matt Davies - The Washington Post](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdklyZGNfOGtVeF93c0Z6QlNkM1p6dXJaUk1WU0diMXBWd09WXzNtMVhBbmFxRTFlcGJKSlM1YnUtQWp2MEtTcWxmQjV2UTFZQXFpd0RDX0hnSzh0YXZqM1MwTkpNa0phM0FodkJQNXVnM3FkUm0wSkRGbEl2YVJRRlFTWDlHU2JZWER4MzVOSXEzNXVqYmp3NTZxWHJkUlUzSXkxTFFwQVBxT3RnQzVjcQ?oc=5)
-- [Documenting West Bank violence, a Post photojournalist became a target - The Washington Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTnYyZE1vUWhDemFCbnQyT2lpd3ZJWUxSR0p5XzFENWpDT0RlMmF5cmhnN3FDbVpEY0p1T2J3a1k2dXdubWFud1NfbG1hMDVNZ184VUJCY3lobGlSWEQxd1RCb2VfU3Q0QXduaGNYaG5IMVJROEk0a3B3R1o0Q0V6Vmp3ZWVOTmh6Sm1vVS0zelNmb3BjNmtxVTdLN2dGSkNPaFpxSG1XX21XOXFNS3NabXlZUE4?oc=5)
-- [U.S. and Brazil end diplomatic standoff with deal on ambassador visas - The Washington Post](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWZ0UUxyS2xMSG5BN0dyb2pxNm9jMnlwVFZLeTZueC1BNl9va0JEdE1tYWxMWkNoSW9BS2dFTHpyekw1X2dsSG9UMl9pVkExV0R3R0dfaGtyV2lTdHZDVEJYMzliR1FpMEZDTG1qcDFGUW9td1MyVVdPRkUzRFJsNDZBaWJPU1VJNTdsZ215UVdlMm9yY1ZoUGFYOU9pZjdLNFlIbDEwemQ1clUyYnc?oc=5)
-- [Stop counting other people’s money in the new year - The Washington Post](https://news.google.com/rss/articles/CBMimgFBVV95cUxQS09ZRGdmMlhabl8wX0hQVmRtRjVidjh3VFFNNDBhZ1lGWkFpRjhMLUJGdjl1M04yT09obUo5bEdCbHY0c05xTWxOVWVtLWVRN0ZEOGRhLVh2azJGVVBhYWhqcDZydWFnVW9OWGdFbEZ6S0R6OUpsckxWYlE0VVdaanAwTVVPX0JxM2hBUEt3SUdZTTlnWmVVajlR?oc=5)
-- [U.K. expands list of military sites designated as no-drone zones - The Washington Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGRMWHRyeEVOQVVhWnJkMEgzU1NMb2xtWHZQNm95WFFqbEowbWpVOTM3dHFuZUpqQ0tlRFNwdXA1X0d4eFYxeW14azFrc2pyaFU1MkxxcVRSX21DN09Celk0SXZqdTRkdmFlcWpKSWhUVjIyNWgyZjVkMlJBWnhReFRHRUpEY1c1XzZpQ3JtZDdjQVF6Y1hvNXd1Q3hUOWNXOUhsa2RoUDk?oc=5)
-- [Doctor shot in hospital parking lot by man with medical grievance, police say - The Washington Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY2RXVTE1MWtqRWRrb1A4RDI3b2pDWWs0TW9OSm1zcGhzLUdpblNQcHJPd2VjRmR5V1BTWkN0N29kTlBaMnd4ZVFFZ2dpUUhRNG9NWFN4MzAtaFlDSEJhbjJ5QXhBOUM3Ulp2MnEtZ0pRSXVnbTJkd0NkWXM0cmd1YW9tMHFQN2Z1WlB4eFJUN2xGMEEzNlFzTHY1RWlnbGt2M0t2YTIzckRQQWxzQU9fNkY3Ym5rSm5SRVR3VEF4NHlJSkU?oc=5)
-- [In-state college tuition for undocumented immigrants upheld in Maryland - The Washington Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3NzLUtycGJTU3czVDNxVlBkaUdZNUE2eVVkS2RNZjFMa1dXYUF4WVN1a3FGWWtJZVlkQjVfUXkzcndnR1dKMG9fNkZqdkdaa01CdkVGSHZTaGR1SUpLTGN4bmtuY3RDNFNrTjJFZWliT25SVU5vanB2Wkx5WU9ubEJLNjBHU0FTanltVWg0RG5UVWRWem90REV6cGhfRkg5ak5PeXU1ZTdQaGg1ZnZ2R0lOeEJsYnI3T1dUTA?oc=5)
-- [Opinion | South Africa sees the light - The Washington Post](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbkRXSVVranVBaExjOTRZdGRlRnVvVzdGbEN4R1JZTXJ5cy1SLVVMUVVmbWJvMFRGM2JaQ0hlcllqS0NtRDJhWlBZMEtrekUzYi1TcHBSWlkxZklxQ1BSdUZyMTQyT2YxNm5OU2h6T1Z0U1Q3c3ZrZDNtakQyY05FZE4zbXA5amZVWlF0UXhPamt2MDdHWF8tcDlueTYweUZfVWFkaWlJelRJVXNUa2tpR0FEa3R3OVpxY3ZB?oc=5)
-- [When the workers building Rockefeller Center set up a Christmas tree - The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZjRaclN5VXp1dDQtbHFndUhRWm9IM2xnUEZKcjN5cDF2ZEh1T3pzMnAxcGVhQVVISWZvSUgybkFpZnlvZ0x0UTBkQjAtX0U3bEcyVm01LWVLU0Nyanc5dS1ocGNoUk5BaHlzVUNpUnJqMGxUM0xJVjVwZjRRWDcyYnd1YWpvOEFpTHNkWkprb1A3cU5QV3hyYkp5REwxa3dNNXdLaE5lUjNobEVWaE5tUFBn?oc=5)
-- [A liberal coalition pledges to make 2028 candidates commit to AI regulation - The Washington Post](https://news.google.com/rss/articles/CBMivgFBVV95cUxPeWFKUUhJa293QTQyNmxrcWlWZ19zalZnUDQ0aHdnU1IxLTNNTzAyUkNsMzE0VG9YNzRjd1VQTWFtSTh5REZmeWh3RVR1bkx6OENIY05GUVluVkx4ZnRXUjlOUzg0YjA5QXAzWWlSVHdTS2Qxd0lBX3VUQ3JOTkQxa2xIUEJCTTBXa1RhNjFfbm9qOEUwVkZfeHJLbHdaajJGTGs5SG1rd0hxbU80SGhJeFRfOW5qSTJxeGJnMi13?oc=5)
-- [You could get thousands in medical bills forgiven. Here’s how. - The Washington Post](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2MyQVo0VmRwZVhhMVYwcHljdGhYSDVfbndrUjNVcGNkSWE0ekxTbEVCUVRZNHhVUTRpR0EwMDRYRkw5dkgyNEEwMEpTcEJZSUhQWVdEaEhSc1A4d01WTUp2TnRfSkczVGwzc1RCNTVVQS10T2VFZXE1TWNscGVrdTdKVUFWN2p6?oc=5)
-- [Opinion | South Korea’s baby steps - The Washington Post](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2hDZ0JrdkhmRml0SDFDbC1sSFlXSG9wSzJNOURmV3BPZll4Z0N5X1lqR1ZMZmpfNnZLczFCdlJscWhCXzZPQnJCV21IcHdxVkJGYklLdTVOaGRhQU14SGdYOHhIQTdBYVhYUnRPYlhzTE5taHVUempzWmhPckRCSVhrMFRaaXFGdjRJWW1pYVYyTDJuZUw0clZIbUZqY0ZjVjQ2X2ZLQ2Z1NTlEeHdfTVp3azZlNndT?oc=5)
-- [Want an unforgettable Christmas? Here’s what brain science suggests. - The Washington Post](https://news.google.com/rss/articles/CBMitgFBVV95cUxPV1V1SHBibGViSzZWZkFZLTVTQVQ2R3JfWkMySEVwS2pqd3F3REhkbGFYcF9BeW1pSDctcXFSckxjeExJazBFbktQbzVmM1pNRjVObGE5MWl3ek1TUDY2bUFIRlFwUnpDSmNZcWtESk5tRWlaeDYtQWtoVkQ4QWN6N1QxSDBtRUFXNTB4S0I1Rmx2T3o4ZlNFZVQ2RUVncmhTQ0tEQllGTGl3QnFNMzJSLVFmWFc4UQ?oc=5)
-- [They’re top AI researchers. Their favorite AI no longer wants to help. - The Washington Post](https://news.google.com/rss/articles/CBMiugFBVV95cUxNcVhMR2VGeHhxbmpLckRFTVB6TnpKWEFadVNMT1AzVm5NWldZWVpsR0p4VGtuTDhDZy1IY21XZy1jTnI5bHd6emlka1NYbHkyb0pmd2tjOU5ZTGlVYXc3N3Q4OExsQ3BkdFd5UVpIWWptcy1hOTNqUUNYby1rbzhZTUtuY1hfOE5oMlRycUIzMUx0Mms2cnJ2aUFCYW11YUxLelhlY0pUeldHWjdLeGJEVlRtNUgyZVAtcnc?oc=5)
-- [Trump officials pushing golf course admit it would hurt D.C. park access - The Washington Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcGJ3YldKVG9hWE1uanc5S3cydXVBbHFZR3FwSHF4dlpZOEpOa2NmbURzZi1RVkRTMFRXVGFvSGE1aWdMSzdkX2ZmMFptS1J4TU5uNjdVM3NUNWNDNjNwelFZQjJzR05mcE5vUEhXd0Z0dnBJVmFrVFM1bFYzTExyN1pZd1EtN1lFaE93WDd5ay1yM05aOGxOUFJBelBJWEs5UHZPRkpYQjRCV2J3UDVYd0tYZUhRejVrWEZ1Rw?oc=5)
-- [Opinion | The five culture and sports stories that defined 2026 - The Washington Post](https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVJqZnRfNXpUS3ZtNzQzcVJ0dDNuN19kbVViVElKUXg4NkczblJXZjVhcExWU0xBVWFTYjgzTHY4UmRfYmxRVHpCMExTbFdnTEJyWXZsSThLRnp0bHN5ZG5MOGhlUmFscFlpcVJaZUNKeHMyWERQTGs0M19rZEtjUnpJN0ptVjNDQnIwaVVMSzBpLVk4SVFoWVota2dtaWNJT1lJSm84YkRCd3dDeVE?oc=5)
-- [Opinion | Sam Altman wants presidential control over the AI frontier - The Washington Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxPaHdfMWtYaTBFZklOeDMyYUdvbFVfdmRhY3VBYXNGM0JKM3VYal9nZXNuYjlfXzByTTRYdzdxbjY0TnVkRGR2cklFM2pkTzV1eWh1SFpITHE3MWdycUV3Y0ptdmlzN0tCR1VwQVZ6NHVFVmoyblZGRTBHWHFwVU4zczlsZk9uZy14UHhiMF9EbnZXcmRJM0JabDEzWjZHSFhhdjhremRLYm42eGEyMnRsMHRFaw?oc=5)
-- [In south Lebanon, Santa arrives in a tank - The Washington Post](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY1BDdlpSQmhzallfOWp2NHpBbENGMThKRXZkOVdOTks3S3VYWE5tY2VTcm40emdkMHNGdFNxNXg2UzBNSVQ4c2otamFfUkI1dExJR0dobldVMmw3OFYwckZMQlRINGliY1UwbjBxNFNobXB2d2ZZMTQzQlllVG1ZM0NQNWgzME56?oc=5)
-- [‘Earthrise,’ the unplanned snapshot that changed how we see ourselves - The Washington Post](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ1EwWEQ4X01adXBLU0MxWjAzaF9TampMcjRWUDRnbDZKTldWTXNHcW9hbDB5UXN3bXlnNWlFdDR5dmhONTN2OThzZlptN2NWeEVqYUxFWjRQa3hRUFV6ZEZCV0xHLUpQZE1MWGh3S3dpalF1SU0tT215MkpKNUo3NTYxelNUV2Z5RGx2cW83d1VDSkU2R2FmU1RkTV9lYVBMSVpsWXFtdVZIS1hmRmdvTQ?oc=5)
-- [A doctor went to help the homeless for a year. 41 years later, he’s still at it. - The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxPY2E1d21mLXZlOVBxZnBNcDAzNXpocnQxUFFDXzB2YlhDUXN2MHpCcEdRVGlTRnNJbjd3S2Z2c3lWb1ZTejl5eHZTYzhYc0Q4UTE4eW9qVlRsNktJc28yS20zQzZqbE1uR3JCMFlyNUxoZkRPRVFhUVhUSnNIRENrWmxIVV9OS28xamVTZGRxdktyQkVjbzJVNkEwZ293ZVNaYmxQUGFlWmJMWGZMTlN6SE1n?oc=5)
-- [For frazzled travelers, these golden retrievers are great stress relievers - The Washington Post](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORDlBUjdCU1BfZ3pfWlBnUkplTGtveDBBVFF0Rll0X1RTd2FiUms5RzZNN0VCNnJhVkVhWHNCTTJTNVpjWUZyZ1VKX2tsbThGbHVFV0FnX1E3N0RJQ3ZBSzc4Y3VPZzhncFV2S1Z2YmQtdDNFS1U5U0RCdG80R0tBdm1hSHJHR28xN1NZMDVzc2g5MUx6RFItejVwR1NSX0dBUDU2X2Ixbk1YY1kxMEZXa1kxQzQ1TkRHMEhj?oc=5)
-- [The Trump administration’s long war against the ICC heats up - The Washington Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxPVXFhbTZOU00zdHdINlhMT09sa290SzU5eUMyZjhEakxqRHo2ZGM1ZFdVekJjemY1cGthUnFjTUtQOXR4X3VpWmZSOWs5a1U3Y084Q2pkdWkwWi13S2xSQUJqbWtTU2tqTTB2TEpsSWJnN2JSUTdmZy10Y2N6WEFwbW1RLVBoTWZzRnU5cjM5dnpCTE1HS1cyUS1iNVI0ZGFYOU9KX1c3MHEyVm1RNkQySERaX2dpeXRHTGVyQkpMdmg4ODVSRkRGSkc5Zw?oc=5)
-- [Built around an energy plant, this Ukrainian town faces winter without heat - The Washington Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxObmtfcHJuSEdwVnFWQThhTmRCaEE4al9XMmsxMHJBcWVKQTkxR1Ixb1l3dnI4amhiT1NEVXk0R0plTnVZdWFPZl82aVdwVXN4ZXV5cnJiZm40djk4SWVJQ0oyTGpuUThjNldOMkw4UTRYSzdRMG1XLXdac2xpZ1UweDV3V0NsMGpCR08wUjU0ZG5KeXNtdEFoMzdHWDQ3aVBmdG1XUEVkR2NrVk1nNnJpek1fT1NwdkQ5bW1nNGtialQ?oc=5)
+- [Astronauts conduct Christmas Eve spacewalk to repair ISS - The Washington Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxObDhWWVI3VGJ0QzBvc2ZJX0NjN3pOTXJrZlJ2Z3dBOEhNUHZ0b3FtZzFJMXhGd1NMaFlUSWgwWmtvRmJGcFZ5aXdleTJVVllJeVhHRWtyMHQ2YkJBRF9NMTdsVDNIUUZPMVo5Ni1Qekt0R2dBRWtBbk1aUzVULUo1R0NUU2JHZUNEYzFweW1GYzljY085ams5RHlIaXpVclFMOUFyUQ?oc=5)
+- [Opinion | 2026 was hard. But here’s the good news. - The Washington Post](https://news.google.com/rss/articles/CBMikgFBVV95cUxOVEhITGVJNG5tMmFSSTBtZlE1ZFF6T19vS09TV2FqMThNZjJndDNrYVBVc19Td3NNcjM1YU9wRDNrYlNZbUxheEJVQ1V1aU45c3RQSXhrYmNOLXdjT2YyT0pGSXBTQmNkMi1yMzZJUFdVQkJZWkZrb1d6Zk83MUJOc0N2VVN3NERVSHpGc1lRX3ZOUQ?oc=5)
+- [DOJ wants Texas voters’ personal information - The Washington Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxNX09TX2h5WmF4Nmhadl9ZMmZhNWR0bXNKbW9CWlQ5ZjlHMkUybnozUjJyOV9pVVQxUzlpamF4WHNJZmxwN00yYUJvQ2tBTVhFNlBPeTVrRU5TdzNKNnYtS2xLMVhVc1ItUDNoRDc2WjNHUmducEZFckJRU2lYSjVkZjNfREtVa09KMmV5blBJdGFSLUJmSXRqSw?oc=5)
+- [Forget coal. What gets you eaten by the Yule Cat in Iceland? Take our holiday quiz. - The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxQVmxTaVFNRnREWGZoQ3MySXRmNUVRdVBFSG9vTVd3VE95QjlqVnFmV2FTaklMaFRzZ0NYVUdFWm1Nc3BwT0ExLXlBNTd4RHMzR0xvRTJTekhFV3ZadndkdzdFcUxEYkwxZnlEalV2Wm90bUEyaGZpSE5VS3hRZU96S21tVXlQcGQ2WG50MGxKeWlDdS1wSndzTGVkc1Y0dlIxdFBfdXFKR1ZqM21lUlRoZWpB?oc=5)
+- [Wealthy landowners feud over a lost Indian village in this battle for history - The Washington Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm1udHF4TDhUY1h2WHhjVFRMdTNyNU9BbURWLV9tenFlbVRscjhVTkNXRER5UVJxRk5jNFhCYWxPUEhRTjRIeEE0YUtFckF5bUNqTEo0QWhwdUNzcmlsT1ZkeWVSZV9OZjBJdnl4Q05SSERlOEZxdjctMk9nNi1oNzhLZXUwOHNIVGExOERvSFI1NnRxVzlzNHJUd25la1h4QUhmU3lnOGZaUU5pczBjWk0tc2d1VEFxSVRZdWxBaVI?oc=5)
+- [Opinion | U.S. airports are overdue for a free-market revamp - The Washington Post](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMV83QURsYWwxanhvTHJxaGhGWm1memlITnZHVkNwaDViTFpCcjc4RHJxREF6dmhJR3lWSFZJM3RrYzZsak91bmhBSWlFdlY5WXEyNHUzLThmdTZCa3hXZnFvRXoxbGdCNUg2MEU0aHBncWRWSUUyUXR4Qm1MTUZkY0FLeDlHamVmcVBXaDFRTDAyMXdMb1RkbUVqSG1Tc0tyZDJSbjRNOG8zXzluOV9uSWlOYU02b0tJ?oc=5)
+- [How Trump has sought to wipe out California’s pollution rules - The Washington Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSl9kRWUxRUNnbVdla2ltZHVYaExsY3ZRMDZDVHl3Z2pYZllaV0pPQTFqWHlQSGV0bUhDd2dVWWxKMVBxTDBKcG5kLVlrbVhKOUJNSUx2UGJramxRQmVSVzFXRUNIc0c3N3ZYT3A1UUZZYURRR1FJWG5sU2p2QVEza3EwdzhpWHJ1TzRqUEtHSUtLdjFxWlRyU2NEWXliY0pzX3dzQ3FUMk1GNFVJbXRtUmFaaHdBVTFDNW9kUw?oc=5)
+- [He used to write horror films. Then his ‘Hot Frosty’ idea flipped his scripts. - The Washington Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxQUERFeDFyZ0g3SU1PWkJlbFlHTDhjWm11SURzLVVTTko0RHBuRjJDYW1ZcUtMUEM3M18tZGx6X3NkRkJrY1JiSGQyNDMtSk9UNmRrZUg3ejJQMjFXU25DQnVPUExtZjFxYkdQX0hpX1lxUTNGZDhnMG5XUlNGa1RfdVBPOXNPTmNyb3FyeDZYdmh3U3VScGl4dHlwTlJFYkJreGxCU3hZZ1E0eUpqcTJRTHRqOA?oc=5)
+- [Pope Leo shares plea to remember suffering children in Christmas speech - The Washington Post](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUjhoalJqeE50ZkZzdFhjMkJSSTdqSHBhNklhYndCLXlHS1JnTzAydmlzRHBCT2R0WjNndHRQb2FfeDZmckg4bnY5am9pMFBLS1FOYkdBTHFIV3BWSDJlUldfNGVheVBlUV94bzBSU3ZjcGZOcER1S1lZRlRpdGVhQUowVVdXMUYtYTFuQWZadHBJWlFBbzZ5M0VaajFWOXhZa2VXZG5Ialc5eFB5aUE?oc=5)
+- [In Portland, a benevolent curmudgeon collects cans to keep her neighbors fed - The Washington Post](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYzlCT3NwVUcxQVZGWjlPTksxckNEaGNocnF0NWFuZnNkOWZubkhVOE1MdXJDV0ItX1ZsWDQzUnBhSlFjUXFYNjNZSHlJUk9JNUlNV0JVQnVYV1p5SGpBVnN6WS1lRS16QkE4Y3I4VGhLN2lDZ1VqdTduZE9yZVFhTmhMRmVpaS1fWmxPLXlzWmNWWE8zVGVVM2I5b3NwTnNWanhFMjRlV3Itekh4c0xQd3EtSEU2M3U5?oc=5)
+- [When the Berlin Wall came down for Christmas, allowing brief reunions - The Washington Post](https://news.google.com/rss/articles/CBMirwFBVV95cUxQUXpSUWJDdDFqYXhfUEY3RHFRb3ZuUk5pUFlhOGZpOHN3dXU4WjczTUw1TDNSdHZ5MXpXNHhzY3pyM1JXZDlkZC1XN2wtVFV4S2piSlRlQ1JrVWNHX1NydDZrbGxwNXlsdnhQdWdsVmlIaWFlNzYxRlVjVEhodGtDOWFmTnRyZjZkcVFNaDFCVlNDalU4Y2JqSVhqWWFQUzFIZkhHTHpHRXo2bjZWUl93?oc=5)
+- [Finland says it downed a suspected Russian cruise missile carrying explosives - The Washington Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRXBsOHBXYmRKdDI2dTFZdWNBV0RRYktKVDhNUEtuTF9qS1hmVnlsR1hjY19XUDRobWM3VzVzbFNoZEhXNnl6ajgwemNWMDFKZWdQTExFaE13MGZpN0s2dmc2azdodGROb0Qwa0dUci1iRE15ZjNoUmVSMTNSdG5TQU92LXpOX3ByNnFtcVQ2WFg4MHZmZ0Z4TlFIb09GTGtucVpsNVZXSThNSEIyOUZpRmlweEI3UWc3cnJSOHAxVWl4dw?oc=5)
+- [Allies say Trump deserves sports president mantle after college sports bill - The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxOd044ZGZPTGVIdkVxUWo4WmdBaEpueGZZMUVBR2FIM2ZsV0UxMVhWeGFkUWt5eVB4b3NJb3JWWk01eE9lOUx1cDB4S3JERlpvTjhoMmIwZ1dFN0xLNmtnTmpTQVF3RDZtOXlKUkdNQnFkNkEydndRTTFHdTRleUY1Ujk2Q0R1amNreE1HWmI2aV9iYllaSENrVTlNTXZTSWVKNVJ2SWxmT1BTWkFRTmQ5OEhB?oc=5)
+- [King Charles warns technology must not overtake ‘light of humanity within us’ - The Washington Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxNakxPa0ZJZEhnVzF6XzZYRjJmWXZuazVlRlVScWRxaHUyVlo3aE0yakNXQ1Q1dm1GTzdobHBnanhFZW9MUjB4THhhOXpQZXlCdXBQTXFia1BscndWSkdsTUFjZXNqWEdjcE9jYUx3S21Bc3RuMUgwZEZvTHBGY0RlOFJucS16am9Ja1lzWUhveEd6d18yRzR0VV9mSDlqbUY3ejJrSmZzdw?oc=5)
+- [Opinion | A message of Christmas hope from Kyiv - The Washington Post](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdXhLTGlaUm90eTctQ2JDbEtsSHZGaEpDa0hzbzVKME5aYTdXZU5SLVJlbFgwbFotUENPUEhlU1BxOUJNbXJYdXFmenpxWmxOUDVqSWh6eWUyd1pHRF9MVGJMbHhyQVZxeFVaQ2cwSUlzR3RWZ096QktLSHZKa21zV0h1VHVMakVuQzg5dXVvRFU4bDNoYXNoUVBnMTVrRFg0LTUyVVhfOFJ3THRMSlZXWg?oc=5)
+- [Guest Column | I ignored these signs of a detached retina. I could have gone blind. - The Washington Post](https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXVZaHJlVjhvN3RVVWZRYzJIamw3aEU1bGx5OHhXU3RfaGFNMXluMU1pM2FYUHJPZ0drNGFEb3Jjd1RDeGI4eVBEb3gxQ3pvM3l5NG5ja0ZUWllVeGJVUmNzaFgtVmFqQ3otRF9xZHdrNFE2Vzh6MjNQYjYxSnJKNm1NRnd0QzdWcHlueVRjcnZ2eFl6eWFCWlp3OTF3R0xVN2V1MTlKOVIteDVVTWNMbQ?oc=5)
+- [As a kid, she got 500,000 Christmas cards. At 75, she’s getting new ones. - The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQnI4MThocXh1VWNlbG9aQkcxMjVvZk5HYXpWR1hkUnRDQ3dTek1MeFpPclZVMHY1MG1lSmpWTW52RVNJbGN4NVJJeGtacW9CRHJzUllGSXNqOVduQjhCSG5zdVJfVVhmdENjUmtHdWVxZ24xTHo1Y085Y3Y0ZnNhSk1DYkFrSUx1ZnBsaWFHVDFyV2hNeFdTd0JlbnNBdkVsNUZ1Nlp3TzlMOTNCQTZoUFF3?oc=5)
+- [Opinion | The progressive court-packing crusade is unnecessary and improper - The Washington Post](https://news.google.com/rss/articles/CBMiugFBVV95cUxQS1Q3eDF2VGJ2YU1TLU1LVS1fZC1ES3ZjRTlWRDhCbWNIQXJzeVpDWDNXYnBYRnR6elk0cjRtNElxSUdBUGJrTWxkZU5Lc1NJOE5rVGhfNUh5cXRhcFZfTWo4ZFVDcnpVTkdmdG0wZ3doWjBHcktreXI3VjdodmpWWGEtUlpCUEctd3VIQkliUm1kVjNHX0M4LXpxdmhjU3dJZzVrNTYyMjdSQ3pNLXdYWkd2N2trOG00WGc?oc=5)
+- [Opinion | The battle for bitcoin’s future is about to begin - The Washington Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1Rqb1MxOVBHanBzRjIyY1duTl8ycHl5T0xWQTMyVTZxSFFzaS1FZmVJS204OXNwVEZ2SC0zMjZGZkNEblRwWFVNbGlnMU1RNm9OaC01T1NCcmNuVjlkYjBYdUJoYlk2RklnOXhVM3FSTkxDdEllT1diRWVKc0FfMVU0cnZxZFRsSUxTdXpJMHB5Z0QtLUtWdENHUE0tQlEtdVRjN01zcw?oc=5)
+- [Analysis | The pros and cons of the four most popular web browsers - The Washington Post](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWExuMzJZYjdwMEJqcXJ3WWZDQ0I4TldfbFdYazdQaWgwYmtweDg5cWF0bDQxc1NkUXVpUGZVNGNTOEMyVS1ONHV4bV8tSjdTZnROUEJaaFd5ZFBESXoxMFBZWXE5V3VDblJPVEJJajRERThCdFNuczR4U29xOHRJZXdnWjN2X1pB?oc=5)
+- [Column | Carolyn Hax: New to working from home, husband keeps pushing for ‘quality time’ - The Washington Post](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDViV2pVZ283T1N4SzlxczZWSmN3NnV1MHAwc2taMGE1VFlxejBxb1NDWmVIZzlVU1M1eXpnRVNVcWxCWmlFV0l1QWpCZm5BVzE3U1NOU0lqOFpzQmRUbElxVVFZaUZuemRHcGRONmUtY3ZORDdoWFBDR01HSWw3RS12SjlTb05DZzVRekw5YTB6UW16eGFNWjhpNFVmRUlFbkIxbzQzUlVNeDhy?oc=5)
+- [The Christmas truce: When the Western Front broke out in soccer - The Washington Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxQenkwWFlETUlOOG1kVURCMjF2T0JENDdaWThjaG1xbUc4dlJ5Smc4MjRwSlluLVI2T0ItT1VVMHJlN0JlbzdiRVJkVUp5ak9HLVlSU2ZkdkR2N0k2c1hZVURKTmNVU3llR0x4cmdIczl3N3hudm1EWjZEbjB1SWk2ZS1Hc0tzZ3FVOW1JWXJHVnJ0U3RnRW15REgwcmUyR21obTVF?oc=5)
+- [Celebrating Christmas in the Holy Land, in a church scarred by arson - The Washington Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZG5aRWRONzNBU2RYc05ab1o5aHJPRDFHc1IxNmtUTDVkbzhFTTYwb2tVSmVSaVR6ZDFBMVItNXZlQlVVX2VIT2paRHpHc244TExEcFNXajNQRmJPM2NZcDQ5NVhaV0RDX1JRVVhWZWFZLTNkVl94TTNOUndFenp2OFppSV9qalQybjJHelZjSy1aSGo3c3FBR0ZkbVVlNmoxdWFQM0d4Zw?oc=5)
+- [You’ve heard about Elizabeth Holmes, but what happened to her idea? - The Washington Post](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSEtxUnhKWE1XZE11bWVwX29YQWp4SUNkY3pwdFlBMVVTT0UxUThfMlJsRWFDQkFmQWdva3VfaHZXMHBKT2wwRUhKcUhpa203VU5OZE5LNWcxd0xxYlpVaGt1bzU3bXExSmdPZFh5UGxQQ2ctYVpDR2N5QmgxNHNUN09QaEIwTlNueXM4QzVwS2lHTnFRUkRiQ1JVTXVlMU11SGxvNy1iSzBJeU1pMFBiSQ?oc=5)
+- [Trump has spent two years weakening Cuba’s government. Now what? - The Washington Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWER0aHFHZE1uV1BwMHN0R2FLSnJGZEdOSGVScmZ5U2QwcklzRWExa0stSVpkQXM4MGFPbmNPOVlVRm9KOGppYVp3T0E5YUZRNjhwai1uTWh1Uy1mN0VUVm1lck5MbmNKNmYzRmVYRlNuRmJTMUlOZHItcElKM3Rwc29VT3YtbnFMb0JZeTlzWEU5WFlzS2U2Ul85eERaTENqel9YWXRQVnhINlFxSWdmeGVRVHhoNk5pZjJtWm5raw?oc=5)
+- [A dusting of Christmas - The Washington Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWnFxdVItWndSWTkwc2w0N0VHTHVJZWNDb0ZNdzN3cE9qaFZReXA4dUZNVmw5N3V6NEVuT3E3MnExYVRJbnM3Y2lHeVl6Mkh3NFBobVROa1FqTkxqZ1R2UU04YXB0U05OcGVtTmdLdjVnNnFRUG9wYUF5WkJLUzRxcHlvXzJHZmlLQmxlTFl4UjQwX1BvRld3dU1pOFQ?oc=5)
+- [At Santa school, these Santas perfect the art of the ‘ho ho ho’ - The Washington Post](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVW9wcUdwVkVITjI1MXAyZFRfMVQzWGEzNVFDTW5ndFZsamg5SjhPcnV3NXNOOVV5Zllaa2cyVHA3Q290MXVkLXcyUkQtUW52Y2RRLWJ4WEdEc01iSnhkdjVFc0wtLXhVSDlkWE9CUGNZQjdTa3YtWERheHU0UnJBaWxUWndxQ0F3c09ESXZIM241SHlmb1hMUXFpdktsTHMxd3VYaUlYSDNWaTVvMFA2NURiUXBsU0dFNmk3YWlITGZ5eC1rMk80ZnUtMlVhbHJvMmNyaHdWMU5QRkh0Z05TcmE2ZUw0eW1pdkt5VmUzZ1UyTkxJ?oc=5)
+- [Capturing the holiday spirit, one door wreath at a time - The Washington Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU0dFSTRuQnM1b2xQdy0zWGctNWFNYWVDaFplOEVNRW9hYWh3YXdseUlBWGplVkp6eEpkdTJzTi00TFNBXzl3U1dRT19nV21JTUY2MGtvaTNEbHFHUEVjNTJFRG9qTDRlSzVyNjlFWUp6YnJzLXc3UnFtLUhUeDE5VWFHZ3NjNzUzS1NYTW0zUnR4NWhVcUd5RjVYb3RFUDFOOHRQS1AxbU0zbFhhMUtqcHcxWmpFanpaaFZjSjljVV9MQQ?oc=5)
+- [Finnish president says downed object was likely a Russian cruise missile - The Washington Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUUJOc2hXUk4ybmozSkRXYWhHT2ROb18xajZ1eUVjZjhfZmROeG5kTld5UWpHRTFWcXRxWGNsX3VoSHJxSWFxUktvWVdDaS0xbHRBcm1vc3VFNnpzbTc0akJyTkwtSzZaUzNsNFpLckFpWG9fVHVTcERmWktKbXJ3cTE0Z2FhU2JhMFBpd3N4c1NCMXNlMkNCNVZsTXgyaFVvM1I0TjJxTjU2RXBMWThuSXJ1N2U2djdGR08tLVJ1RVhsNXZZQTZBckZXMA?oc=5)
+- [Want to be more hopeful in 2027? Choose a nudge word to set the tone. - The Washington Post](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3RLbUJkM294SkxyYVhDVV8wUVd0Um9BaE10Y2NVSUdfQkUyN2U4VG5Rd3g4U3JRenJCZkNXejR5dVREVW81LTcxS2tyRnpzVGhzZjdnWjNzb1JCZHY1YTVNSkxQYVJ4V0pJRHZvWDFIQTgydldzNEJZSG9HWl9yTWFuMkJOWHJHNl9nWTJiVHEzZUJmc1N2WVhMXzBieUhyYkRfclE0M0Y4M0hlSnl2SEdvcGV2NFFC?oc=5)
+- [Follow these 6 rules as a holiday houseguest - The Washington Post](https://news.google.com/rss/articles/CBMijgFBVV95cUxPc2I5b3BadTF4Y1g5V2J1TVREZHNwUllGcEdrY1pSV29yMXlOQUwxMWR6ZThRTGQ2MHNQS3U1MFZzMklYd3NqYkZXSXhEU1R1VmJ2TG1qQVpsLThxaXUtV3RYbHpFb19DanZ1ZVRIRV9jWlBfMkJNX3FsYWRnc1p4NC1KTFNQZUkyTk1EQlZR?oc=5)
+- [Having trouble cutting spending? Do this math before you buy. - The Washington Post](https://news.google.com/rss/articles/CBMisAFBVV95cUxQaHBRVEt2bEFmanh0NFd5WFBBMDVUV1pMY1lLZU1ieC0zVzI4Sm1GY1VwTWxRSVNwSkpoVDN6LUoyQmp5YXFpaWtJdjlzNnh0eFZ3V0VWVVJJMlRVX3N0SHFLbHUtWE5rTWNkYTFrY2ZRaHMzX1Z2azRHZldTZHJRcGgtOFY2X1JiNjZqY0xIb1pMTW9XUjczc1pRRGd1aVJhS1hPV01PLWxxMERfdWxPZg?oc=5)
+- [A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead - The Washington Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxQelUxQzFVNFVZZjk2blh6NUxXOFNkUzE0QTdPa3dBNU5aZmZtX1pMOEtjNzBUNHktZXNGSURhb2dNMVNIbnEtWGlyRzdhM09lR0V4Wml1TklGU3BEYXl4RlFCSnJOcy12TzE2OVNYNjl3ODFhYmZnLXVWVlluZnowVkVJQy10dzdOc0VhcTh5ZFp3N2t1ZWNVWlloWVV2QUVXYXJTZ3NZT3hmR2c4cWpUS011bEpIYzFLMkhWQTJQZmlYYlZyc0Rxb3Jn?oc=5)
+- [An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news - The Washington Post](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSmVQbm5vX0c2X0dyaVJWV2xoUGQ0SXNRWDdlOVU2VEhBcW1TdDNBV2IzZDhRMF95enJXUXcwN0ZfcGdqNzJNemEtRHlIcUV0S3FkUGVGb0RsX3VuZXlaTjdueEJfNjJlcnFienN6X0dCZ1VoSElYVWpZOGxSUjFzbTdEUnY2VnVROVN5NVl3cDl0S05NVkZqNHoyc3VTRG45dEowdzhhN19DSzVkS0JERnBkbEFiNllOa1BhY3I0ajRYa0dzV0JHQnFIbmJXazRZ?oc=5)
+- [Opinion | Lessons from my first year of parenting - The Washington Post](https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWI5WWxHbDJ6T0s3M1pBclFiN3RKajAzRkg4Vi00TE9NTmZMTWpMUHFwS3RLdDNwV3JtRGVwY0hXUHdtSWJJdm5ZbXdCMTNRQXYyWE9qNWhPQ3k2T29IelZpVm1RY19iT2dkTVBZYUJNb2w1V1M2R0hvSVlfYmNhNi15dFJfT1A3cXE3ZUFrbTl0UHdTU0xDa3o0WE91RHBZM25VeXZB?oc=5)
 
 ### USNI News
-- **标题**：[EU Funds Continental Development for Corvettes, Unmanned Surface Vessels](https://news.usni.org/2026/12/24/eu-funds-continental-development-for-corvettes-unmanned-surface-vessels)
-  - **记者名**：Aaron-Matthew Lariosa | 2026-12-24T15:02:41+00:00
-  - **摘要**：PARIS — The European Union is bringing together defense firms across the continent to jointly develop corvettes and unmanned surface vessels designed to face threats encroaching on the bloc. Last month, on the showfloor of Euronaval – the world’s largest naval conference – the 27- country effort oc…
-- **标题**：[Report to Congress on U.S. Strategic Command](https://news.usni.org/2026/12/24/report-to-congress-on-u-s-strategic-command)
-  - **记者名**：U.S. Naval Institute Staff | 2026-12-24T13:25:07+00:00
-  - **摘要**：The following is the Dec. 14, 2026, Congressional Research Service report, U.S. Strategic Command. From the Report U.S. Strategic Command (USSTRATCOM or STRATCOM) is a Department of Defense (DOD) functional (as opposed to geographic) combatant command (CCMD) whose stated mission is to “conduct oper…
+- **标题**：[USNI News 2026 Dateline Tracker](https://news.usni.org/2026/12/25/usni-news-2026-dateline-tracker)
+  - **记者名**：U.S. Naval Institute Staff | 2026-12-25T14:54:28+00:00
+  - **摘要**：These are the approximate locations of stories written by USNI News staff writers and contributors throughout the world in 2026. At the Pentagon USNI News sat down with Navy leadership and attended press briefings at the Pentagon on multiple occasions in 2026. Coverage included how the military was…
+- **标题**：[USNI News Western Pacific Pulse: Dec. 25, 2026](https://news.usni.org/2026/12/25/usni-news-western-pacific-pulse-dec-25-2026)
+  - **记者名**：U.S. Naval Institute Staff | 2026-12-25T14:44:39+00:00
+  - **摘要**：﻿ The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In Thailand The Boxer Amphibious Ready Group arrived on Monday in Map Ta Phut and the Sattahip naval area, Thailand, for a scheduled port visit. The Boxer ARG includes amphibious assault sh…
 
 ### Navy Times
-- **标题**：[Marine Corps, Air Force embrace holiday spirit, donate presents to remote Alaskan cities](https://www.navytimes.com/news/your-navy/2026/12/24/marine-corps-air-force-embrace-holiday-spirit-donate-presents-to-remote-alaskan-cities/)
-  - **记者名**：Riley Ceder | 2026-12-24T20:00:00+00:00
-  - **摘要**：U.S. Marines and airmen delivered gifts to remote Alaskan cities using snowmobiles as part of Operation Polar Knight.
-- **标题**：[Washington on Christmas: Crossing the Delaware to save the Continental Army](https://www.navytimes.com/veterans/military-history/2026/12/24/washington-on-christmas-crossing-the-delaware-to-save-the-continental-army/)
-  - **记者名**：Farahn Morgan | 2026-12-24T20:00:00+00:00
-  - **摘要**：By December 1776, the spirit that had inspired the signing of the Declaration of Independence was fading. That Christmas, George Washington and his top officers launched a risky operation to turn the tide.
-- **标题**：[Dancing with the stars at the Hollywood Canteen](https://www.navytimes.com/veterans/military-history/2026/12/24/dancing-with-the-stars-at-the-hollywood-canteen/)
-  - **记者名**：Dave Kindy | 2026-12-24T19:00:00+00:00
-  - **摘要**：During World War II, the movie industry opened a nightclub where GIs could jitterbug and rub elbows with film celebrities for free before facing the grim realities of combat
-- **标题**：[Hegseth authorizes more military flights for ICE deportations](https://www.navytimes.com/news/pentagon-congress/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/)
-  - **记者名**：Hope Hodge Seck | 2026-12-24T18:20:26+00:00
-  - **摘要**：The Pentagon has signed off on a request from ICE for hundreds of hours of military flights to transport "illegal aliens" between the U.S. and ICE's deportation hub in Honduras.
-- **标题**：[5 strategy games that make great Christmas gifts this season](https://www.navytimes.com/off-duty/military-culture/2026/12/24/5-strategy-games-that-make-great-christmas-gifts-this-season/)
-  - **记者名**：Michael Peck | 2026-12-24T18:00:00+00:00
-  - **摘要**：Tis the season for gift-giving. From digital to board, there is no shortage of game options to delight the strategy-loving nerd in your life.
-- **标题**：[A Christmas mission: Military spouse puts a bow on White House tradition](https://www.navytimes.com/news/your-navy/2026/12/24/a-christmas-mission-military-spouse-puts-a-bow-on-white-house-tradition/)
-  - **记者名**：Karen Jowers | 2026-12-24T17:00:00+00:00
-  - **摘要**：It takes a small army to decorate the White House for Christmas, and Air Force wife and designer Nicole Barber-White has joined the ranks six times, including this year.
-- **标题**：[Charity strives to care for grievously wounded 9/11 veterans as they age](https://www.navytimes.com/veterans/2026/12/24/charity-strives-to-care-for-grievously-wounded-9-11-veterans-as-they-age/)
-  - **记者名**：Patricia Kime | 2026-12-24T16:00:00+00:00
-  - **摘要**：The Wounded Warrior Project’s Independence Program is an initiative established two decades ago to help the severely injured combat-injured live optimally.
-- **标题**：[Military Sealift Command set to deliver 124,971 Christmas meals to deployed sailors and Marines](https://www.navytimes.com/news/your-navy/2026/12/24/military-sealift-command-set-to-deliver-124971-christmas-meals-to-deployed-sailors-and-marines/)
-  - **记者名**：Claire Barrett | 2026-12-24T15:00:00+00:00
-  - **摘要**：Military Sealift Command is on a mission to delight the taste buds of over 31,000 sailors and Marines deployed in the Middle East.
-- **标题**：[How a 3-person nonprofit became New Jersey’s ‘first responder for homelessness’](https://www.navytimes.com/veterans/2026/12/24/how-a-3-person-nonprofit-became-new-jerseys-first-responder-for-homelessness/)
-  - **记者名**：Clay Beyersdorfer | 2026-12-24T15:00:00+00:00
-  - **摘要**：The nonprofit assists veterans off the streets and into hotel rooms the same day they call. Calls rise over the holidays, the group's co-founder said.
+- **标题**：[Before Santa Claus came to town, he went to war](https://www.navytimes.com/veterans/military-history/2026/12/25/before-santa-claus-came-to-town-he-went-to-war/)
+  - **记者名**：Richard Sisk | 2026-12-25T19:00:00+00:00
+  - **摘要**：Famed political cartoonist Thomas Nast, who shaped the modern image of Santa Claus, put his 19th-century creation to work, bringing gifts to Union troops as they gathered around a campfire during the Civil War.
 
 ### The Maritime Executive
-- **标题**：[India Releases Captain and Chief Engineer of MSC Elsa 3](https://maritime-executive.com/article/india-releases-captain-and-chief-engineer-of-msc-elsa-3)
-  - **记者名**：The Maritime Executive | 2026-12-24T21:51:50+00:00
-  - **摘要**：An Indian court ruled on Wednesday, December 23, to release the captain and chief engineer of the container ship MSC Elsa 3 and permit them to return...
-- **标题**：[Hapag-Lloyd and FIMI Express “Frustration” Over Review of Zim Bid](https://maritime-executive.com/article/hapag-lloyd-and-fimi-express-frustration-over-review-of-zim-bid)
-  - **记者名**：The Maritime Executive | 2026-12-24T20:45:51+00:00
-  - **摘要**：Hapag-Lloyd and the Israeli investment fund FIMI have reportedly struck back at Israel’s Administration of Shipping and Ports over what they assert wa...
-- **标题**：[Ukraine Starts Auction for Seized Cargo Ship Damaged by Drone](https://maritime-executive.com/article/ukraine-starts-auction-for-seized-cargo-ship-damaged-by-drone)
-  - **记者名**：The Maritime Executive | 2026-12-24T19:44:06+00:00
-  - **摘要**：Ukraine has listed a seized cargo ship for an auction next week, but the sale comes with a catch. The vessel is described as being in “technically uns...
-- **标题**：[Removal of Diesel Cargo From Capsized Tanker Med Emre Completed](https://maritime-executive.com/article/removal-of-diesel-cargo-from-capsized-tanker-med-emre-completed)
-  - **记者名**：The Maritime Executive | 2026-12-24T18:25:44+00:00
-  - **摘要**：Spanish authorities confirmed on December 24 that the effort to stabilize the overturned tanker Med Emre and remove the cargo of diesel fuel has been...
-- **标题**：[Australia Intensifies Illicit Tobacco Crackdown With 3.5T Melbourne Seizure](https://maritime-executive.com/article/australia-intensifies-illicit-tobacco-crackdown-with-3-5t-melbourne-seizure)
-  - **记者名**：The Maritime Executive | 2026-12-24T18:16:00+00:00
-  - **摘要**：Australia, the most lucrative market for illicit tobacco, is demonstrating its determination to stop the entry of illegal products into the country af...
-- **标题**：[A New Wave of Naval Soft Power in the Western Indian Ocean](https://maritime-executive.com/article/a-new-wave-of-naval-soft-power-in-the-western-indian-ocean)
-  - **记者名**：The Maritime Executive | 2026-12-24T18:12:00+00:00
-  - **摘要**：With the ongoing security upheavals in the Western Indian Ocean (WIO), foreign navies this year have expanded their soft power efforts in the region....
-- **标题**：[APMT Modernizes Barcelona Terminal With New STS Cranes](https://maritime-executive.com/article/apm-terminals-barcelona-advances-modernization-with-arrival-of-new-cranes)
-  - **记者名**：The Maritime Executive | 2026-12-24T18:09:00+00:00
-  - **摘要**：Global terminal operator APM Terminals is determined to enhance the operational capacity and competitiveness of its terminal at the Port of Barcelona...
-- **标题**：[Royal Navy at Risk of a Gap in Frigate Coverage by 2028](https://maritime-executive.com/article/royal-navy-at-risk-of-a-gap-in-frigate-coverage-by-2028)
-  - **记者名**：The Maritime Executive | 2026-12-24T18:00:00+00:00
-  - **摘要**：A report from Navy Lookout has once again raised the possibility that the Royal Navy could be without a single seagoing frigate by the end of 2028. Ac...
-- **标题**：[Seafarers Missing and Injured as Iranian Attacks Continue Unabated](https://maritime-executive.com/article/seafarers-missing-and-injured-as-iranian-attacks-continue-unabated)
-  - **记者名**：The Maritime Executive | 2026-12-24T17:31:49+00:00
-  - **摘要**：The latest confirmed reports coming from the Middle East indicate that several seafarers were injured or missing as the attacks continue broadly acros...
+- **标题**：[Happy Holidays From The Maritime Executive](https://maritime-executive.com/article/happy-holidays-from-the-maritime-executive-3)
+  - **记者名**：The Maritime Executive | 2026-12-25T13:12:29+00:00
+  - **摘要**：Season's greetings from The Maritime Executive! Thank you for visiting our website, subscribing to our newsletter and reading our magazine. Whether yo...
+- **标题**：[Trump Signs Congressional Override of California's Vessel Emissions Rules](https://maritime-executive.com/article/trump-signs-congressional-override-of-california-s-vessel-emissions-rules)
+  - **记者名**：The Maritime Executive | 2026-12-25T04:43:19+00:00
+  - **摘要**：President Donald Trump has signed a pair of congressional resolutions that roll back California's two best-known shipping emissions regulations - the...
+- **标题**：[ClassNK’s Third-Party Verification of an Analysis for Energy-Saving Effects](https://maritime-executive.com/article/classnk-s-third-party-verification-of-an-analysis-method-for-energy-saving-effects-using-actual-operational-data)
+  - **记者名**：The Maritime Executive | 2026-12-25T03:53:00+00:00
+  - **摘要**：ClassNK’s Third-Party Verification of an Analysis Method for Energy-Saving Effects Using Actual Operational Data from Hundreds of Vessels– Statement o...
+- **标题**：[SDHI Secures Order from Norway's Wilson ASA for Four Dry Cargo Vessels](https://maritime-executive.com/article/sdhi-secures-order-from-norway-s-wilson-asa-for-four-dry-cargo-vessels)
+  - **记者名**：The Maritime Executive | 2026-12-25T03:52:00+00:00
+  - **摘要**：Swan Defence and Heavy Industries Limited (SDHI), India's largest shipbuilding and heavy engineering company, has secured an order from leading Norweg...
+- **标题**：[Austal USA Delivers Final EPF to Navy](https://maritime-executive.com/article/austal-usa-delivers-final-epf-to-navy)
+  - **记者名**：The Maritime Executive | 2026-12-25T03:51:00+00:00
+  - **摘要**：Just one week after successfully completing acceptance trials, Austal USA and U.S. Navy representatives signed official documentation aboard USNS Lans...
+- **标题**：[Paul Ramirez Joins SEA.AI to Lead U.S. Maritime Security and Defense Growth](https://maritime-executive.com/article/paul-ramirez-joins-sea-ai-to-lead-u-s-maritime-security-and-defense-growth)
+  - **记者名**：The Maritime Executive | 2026-12-25T03:50:00+00:00
+  - **摘要**：The former Shield AI and Boeing Insitu technical and sales leader spent two decades getting sensors and autonomy onto naval decks and unmanned platfor...
+- **标题**：[Virginia Maritime Association Awarded $100,000 GO Virginia Grant](https://maritime-executive.com/article/virginia-maritime-association-awarded-100-000-go-virginia-grant)
+  - **记者名**：The Maritime Executive | 2026-12-25T03:49:00+00:00
+  - **摘要**：The Virginia Maritime Association (VMA) has received a $100,000 Growth and Opportunity (GO) Virginia grant to expand the VMA Maritime Talent Pipeline...
+- **标题**：["K" LINE Achieves Company-Wide "Three 100s" Targets in Generative AI Use](https://maritime-executive.com/article/k-line-achieves-company-wide-three-100s-targets-in-generative-ai-use)
+  - **记者名**：The Maritime Executive | 2026-12-25T03:48:00+00:00
+  - **摘要**：Kawasaki Kisen Kaisha, Ltd. ("K" LINE), in its company-wide target declared in February 2026, "100 Changes the Future of Work," set the "Three 100s" a...
+- **标题**：[Deadline Extended for Tender for Southern Area of the Port of Klaipeda](https://maritime-executive.com/article/deadline-extended-for-tender-for-southern-area-of-the-port-of-klaipeda)
+  - **记者名**：The Maritime Executive | 2026-12-25T03:47:00+00:00
+  - **摘要**：In response to requests from potential investors, the deadline for submitting applications and initial proposals for the tender to select tenants for...
 
 ### gCaptain
-- **标题**：[Two Tankers Attacked Off Oman, UKMTO Says](https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/)
-  - **记者名**：Reuters | 2026-12-24T13:14:33+00:00
-  - **摘要**：Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Thursday, as shipping attacks intensify in the Gulf during a stalemate in the Iran war.
-- **标题**：[US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says](https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/)
-  - **记者名**：Bloomberg | 2026-12-24T13:12:07+00:00
-  - **摘要**：The US expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported.
+- *自上次运行以来无新更新*
 
 ### MarineLink
-- **标题**：[Oil Prices Slip Further as Trump Turns Down Military Action Against Iran](https://www.marinelink.com/news/oil-prices-slip-further-trump-turns-down-545345)
-  - **记者名**：未署名 | 2026-12-24T17:06:10+00:00
-  - **摘要**：Oil eased on Thursday after US President Donald Trump ruled out immediate military action against Iran, reducing concerns over further disruptions to Middle East supply, though the market remained on track for gains of at least 40% this year.Brent futures were down 12 cents…
-- **标题**：[Sector88 Introduces Mission Intelligence Technology to Pelagos Vantage AUV](https://www.marinelink.com/news/sector-introduces-mission-intelligence-545344)
-  - **记者名**：未署名 | 2026-12-24T15:16:45+00:00
-  - **摘要**：Sector88, which puts AI and compute directly on machines, and Pelagos, maker of the Vantage backpack-portable micro-AUV, announced a collaboration to bring Sector88's mission intelligence on board Vantage. The ocean covers most of the planet and is still almost entirely unwatched.
-- **标题**：[SDHI to Build Four Methanol Ready Dry Cargo Vessels for Wilson ASA](https://www.marinelink.com/news/sdhi-build-four-methanol-ready-dry-cargo-545343)
-  - **记者名**：未署名 | 2026-12-24T15:08:56+00:00
-  - **摘要**：Swan Defence and Heavy Industries Limited (SDHI), India’s largest shipbuilding and heavy engineering company, has secured an order from Norwegian short-sea shipping company Wilson ASA to construct four 9,000 DWT dry cargo vessels based on Conoship International’s series CIP9000 design.
-- **标题**：[Master Boat Builders to Compete for US Navy Service Craft, Boat Contract](https://www.marinelink.com/news/master-boat-builders-compete-us-navy-545342)
-  - **记者名**：未署名 | 2026-12-24T14:37:28+00:00
-  - **摘要**：Master Boat Builders, Inc. (MBB), a Gulf Coast shipbuilder, announced its selection as an awardee under the U.S. Navy's $3.5 billion Service Craft and Boat Multiple Award Contract (MAC), expanding the company's opportunities to support Navy shipbuilding, modernization and maritime operations.
-- **标题**：[Shearwater to Shed Two Idle Vessels from Global Seismic Fleet](https://www.marinelink.com/news/shearwater-shed-two-idle-vessels-global-545337)
-  - **记者名**：未署名 | 2026-12-24T09:45:48+00:00
-  - **摘要**：Norwegian marine geoscience company Shearwater GeoServices has entered into a conditional agreement to sell two cold-stacked seismic vessels that will be converted for use outside the marine seismic industry.The transaction, agreed through wholly owned subsidiaries…
-- **标题**：[ClassNK Validates MOL's Data-Driven Approach to Cutting Ship Fuel Consumption](https://www.marinelink.com/news/classnk-validates-mols-datadriven-545334)
-  - **记者名**：未署名 | 2026-12-24T09:10:28+00:00
-  - **摘要**：Japanese classification society ClassNK has verified an analysis method used by Mitsui O.S.K. Lines (MOL) to assess the effectiveness of fuel-saving measures using operational data from hundreds of vessels, issuing a Statement of Fact confirming…
+- **标题**：[ADNOC L&S To Acquire Four VLGCs in $525M Deal](https://www.marinelink.com/news/adnoc-ls-acquire-four-vlgcs-m-deal-545351)
+  - **记者名**：未署名 | 2026-12-25T11:41:36+00:00
+  - **摘要**：ADNOC Logistics & Services (ADNOC L&S) has agreed to acquire four very large gas carriers (VLGCs) on the secondhand market for approximately $525 million, expanding its capacity to transport liquefied petroleum gas (LPG) and related products.The…
+- **标题**：[South Korea Battles Oil Spill After Two Tankers Collide](https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350)
+  - **记者名**：未署名 | 2026-12-25T11:34:39+00:00
+  - **摘要**：Strong winds and high waves hampered South Korea's efforts to contain an oil spill on Friday after two tankers collided off its southwest coast, leaving authorities unable to determine how much oil had leaked.Here are the details:The tankers' collision, at 4:20 a.m.
 
 ### Breaking Defense
-- **标题**：[Five videos, and video programs, of note: 2026 in review](https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review/)
-  - **记者名**：Aaron Mehta | 2026-12-24T20:00:00+00:00
-  - **摘要**：With almost 150 editorial videos produced in 2026, it’s hard to pick favorites.
-- **标题**：[Breaking Defense Europe’s 5 most-clicked stories: 2026 in review](https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review/)
-  - **记者名**：Elisabeth Gosselin-Malo | 2026-12-24T17:00:00+00:00
-  - **摘要**：A look at the stories that caught the eyes of our European audience.
-- **标题**：[DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans](https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/)
-  - **记者名**：Mark Pomerleau | 2026-12-24T15:00:00+00:00
-  - **摘要**：The new strategy, the first since 2023, seeks to end a “defensive-centric” posture in cyberspace, Assistant Secretary of Defense for Cyber Policy Katie Sutton told reporters.
-- **标题**：[Breaking Defense’s 5 most-clicked stories: 2026 in review](https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review/)
-  - **记者名**：Lee Ferran | 2026-12-24T14:00:00+00:00
-  - **摘要**：We don’t live and die by metrics, but it’s still fun to watch the numbers go up.
+- *自上次运行以来无新更新*
 
 ### Defense News
-- **标题**：[Hegseth authorizes more military flights for ICE deportations](https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/)
-  - **记者名**：Hope Hodge Seck | 2026-12-24T18:20:26+00:00
-  - **摘要**：The Pentagon has signed off on a request from ICE for hundreds of hours of military flights to transport "illegal aliens" between the U.S. and ICE's deportation hub in Honduras.
-- **标题**：[Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A](https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/)
-  - **记者名**：Tom Kington | 2026-12-24T11:53:30+00:00
-  - **摘要**：The Italian government increased the use of its so-called “Golden Power” authority over the Italian defense and aerospace industry by 71% in 2026.
+- *自上次运行以来无新更新*
 
 ### Defense One
-- **标题**：[Pentagon will hire firms to help execute cyber operations, new strategy says](https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/)
-  - **记者名**：David DiMolfetta and Drew F. Lawrence | 2026-12-24T15:00:00+00:00
-  - **摘要**：An unclassified summary of the long-awaited cybersecurity framework mentions AI, but not Russia.
+- *自上次运行以来无新更新*
 
 ### The War Zone / TWZ
-- **标题**：[Bunker Talk: Keep An Eye On The Chimney Edition](https://www.twz.com/news-features/bunker-talk-keep-an-eye-on-the-chimney-edition)
-  - **记者名**：Tyler Rogoway | 2026-12-24T18:02:23+00:00
-  - **摘要**：Rudolph just came out of depot with major upgrades and he's ready to rock! The post Bunker Talk: Keep An Eye On The Chimney Edition appeared first on TWZ .
-- **标题**：[USS Pinckney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System](https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system)
-  - **记者名**：Joseph Trevithick | 2026-12-24T17:10:56+00:00
-  - **摘要**：USS Pinckney has been first in line to get a host of upgrades to make older Arleigh Burke destroyers far more potent. The post USS Pinckney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System appeared first on TWZ .
+- **标题**：[NASA Administrator Quotes Emperor Palpatine In Response To SR-71 Parts Hunt Report](https://www.twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report)
+  - **记者名**：Tyler Rogoway | 2026-12-25T20:19:31+00:00
+  - **摘要**：Jared Isaacman gave an encouraging reply to SR-71 revival questions with a famous line from a Star Wars villain. The post NASA Administrator Quotes Emperor Palpatine In Response To SR-71 Parts Hunt Report appeared first on TWZ .
 
 ### Inside Defense（付费墙：仅报标题）
-- [DOD summary of 2026 cyber strategy](https://insidedefense.com/document/dod-summary-2026-cyber-strategy)
-- [Army launches competition to merge short-range air defense, counter-drone systems](https://insidedefense.com/daily-news/army-launches-competition-merge-short-range-air-defense-counter-drone-systems)
-- [DOD publishes cyber strategy outlining three areas to strengthen capabilities](https://insidedefense.com/daily-news/dod-publishes-cyber-strategy-outlining-three-areas-strengthen-capabilities)
-- [U.S. commission encourages adoption of post-quantum cryptography amid competition with China on AI innovation](https://insidedefense.com/ai-news/us-commission-encourages-adoption-post-quantum-cryptography-amid-competition-china-ai)
-- [BSA letter to CISA on post-quantum cryptography transition](https://insidedefense.com/document/bsa-letter-cisa-post-quantum-cryptography-transition)
-- [BSA asks CISA to update product categories list for post-quantum cryptography transition](https://insidedefense.com/daily-news/bsa-asks-cisa-update-product-categories-list-post-quantum-cryptography-transition)
+- *本次不可用：https://insidedefense.com/rss.xml -> HTTP Error 403: Forbidden*
 
 ### Defense Daily（付费墙：仅报标题）
 - *自上次运行以来无新更新*
@@ -1047,1299 +959,1300 @@
 - *自上次运行以来无新更新*
 
 ### Army Times
-- **标题**：[Washington on Christmas: Crossing the Delaware to save the Continental Army](https://www.armytimes.com/veterans/military-history/2026/12/24/washington-on-christmas-crossing-the-delaware-to-save-the-continental-army/)
-  - **记者名**：Farahn Morgan | 2026-12-24T20:00:00+00:00
-  - **摘要**：By December 1776, the spirit that had inspired the signing of the Declaration of Independence was fading. That Christmas, George Washington and his top officers launched a risky operation to turn the tide.
-- **标题**：[Dancing with the stars at the Hollywood Canteen](https://www.armytimes.com/veterans/military-history/2026/12/24/dancing-with-the-stars-at-the-hollywood-canteen/)
-  - **记者名**：Dave Kindy | 2026-12-24T19:00:00+00:00
-  - **摘要**：During World War II, the movie industry opened a nightclub where GIs could jitterbug and rub elbows with film celebrities for free before facing the grim realities of combat
-- **标题**：[Hegseth authorizes more military flights for ICE deportations](https://www.armytimes.com/news/pentagon-congress/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/)
-  - **记者名**：Hope Hodge Seck | 2026-12-24T18:20:26+00:00
-  - **摘要**：The Pentagon has signed off on a request from ICE for hundreds of hours of military flights to transport "illegal aliens" between the U.S. and ICE's deportation hub in Honduras.
-- **标题**：[5 strategy games that make great Christmas gifts this season](https://www.armytimes.com/off-duty/military-culture/2026/12/24/5-strategy-games-that-make-great-christmas-gifts-this-season/)
-  - **记者名**：Michael Peck | 2026-12-24T18:00:00+00:00
-  - **摘要**：Tis the season for gift-giving. From digital to board, there is no shortage of game options to delight the strategy-loving nerd in your life.
-- **标题**：[A Christmas mission: Military spouse puts a bow on White House tradition](https://www.armytimes.com/news/your-army/2026/12/24/a-christmas-mission-military-spouse-puts-a-bow-on-white-house-tradition/)
-  - **记者名**：Karen Jowers | 2026-12-24T17:00:00+00:00
-  - **摘要**：It takes a small army to decorate the White House for Christmas, and Air Force wife and designer Nicole Barber-White has joined the ranks six times, including this year.
-- **标题**：[Charity strives to care for grievously wounded 9/11 veterans as they age](https://www.armytimes.com/veterans/2026/12/24/charity-strives-to-care-for-grievously-wounded-9-11-veterans-as-they-age/)
-  - **记者名**：Patricia Kime | 2026-12-24T16:00:00+00:00
-  - **摘要**：The Wounded Warrior Project’s Independence Program is an initiative established two decades ago to help the severely injured combat-injured live optimally.
-- **标题**：[How a 3-person nonprofit became New Jersey’s ‘first responder for homelessness’](https://www.armytimes.com/veterans/2026/12/24/how-a-3-person-nonprofit-became-new-jerseys-first-responder-for-homelessness/)
-  - **记者名**：Clay Beyersdorfer | 2026-12-24T15:00:00+00:00
-  - **摘要**：The nonprofit assists veterans off the streets and into hotel rooms the same day they call. Calls rise over the holidays, the group's co-founder said.
+- **标题**：[Before Santa Claus came to town, he went to war](https://www.armytimes.com/veterans/military-history/2026/12/25/before-santa-claus-came-to-town-he-went-to-war/)
+  - **记者名**：Richard Sisk | 2026-12-25T19:00:00+00:00
+  - **摘要**：Famed political cartoonist Thomas Nast, who shaped the modern image of Santa Claus, put his 19th-century creation to work, bringing gifts to Union troops as they gathered around a campfire during the Civil War.
 
 ### Air Force Times
-- **标题**：[Marine Corps, Air Force embrace holiday spirit, donate presents to remote Alaskan cities](https://www.airforcetimes.com/news/your-air-force/2026/12/24/marine-corps-air-force-embrace-holiday-spirit-donate-presents-to-remote-alaskan-cities/)
-  - **记者名**：Riley Ceder | 2026-12-24T20:00:00+00:00
-  - **摘要**：U.S. Marines and airmen delivered gifts to remote Alaskan cities using snowmobiles as part of Operation Polar Knight.
-- **标题**：[Washington on Christmas: Crossing the Delaware to save the Continental Army](https://www.airforcetimes.com/veterans/military-history/2026/12/24/washington-on-christmas-crossing-the-delaware-to-save-the-continental-army/)
-  - **记者名**：Farahn Morgan | 2026-12-24T20:00:00+00:00
-  - **摘要**：By December 1776, the spirit that had inspired the signing of the Declaration of Independence was fading. That Christmas, George Washington and his top officers launched a risky operation to turn the tide.
-- **标题**：[Dancing with the stars at the Hollywood Canteen](https://www.airforcetimes.com/veterans/military-history/2026/12/24/dancing-with-the-stars-at-the-hollywood-canteen/)
-  - **记者名**：Dave Kindy | 2026-12-24T19:00:00+00:00
-  - **摘要**：During World War II, the movie industry opened a nightclub where GIs could jitterbug and rub elbows with film celebrities for free before facing the grim realities of combat
-- **标题**：[Hegseth authorizes more military flights for ICE deportations](https://www.airforcetimes.com/news/pentagon-congress/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/)
-  - **记者名**：Hope Hodge Seck | 2026-12-24T18:20:26+00:00
-  - **摘要**：The Pentagon has signed off on a request from ICE for hundreds of hours of military flights to transport "illegal aliens" between the U.S. and ICE's deportation hub in Honduras.
-- **标题**：[5 strategy games that make great Christmas gifts this season](https://www.airforcetimes.com/off-duty/military-culture/2026/12/24/5-strategy-games-that-make-great-christmas-gifts-this-season/)
-  - **记者名**：Michael Peck | 2026-12-24T18:00:00+00:00
-  - **摘要**：Tis the season for gift-giving. From digital to board, there is no shortage of game options to delight the strategy-loving nerd in your life.
-- **标题**：[A Christmas mission: Military spouse puts a bow on White House tradition](https://www.airforcetimes.com/news/your-air-force/2026/12/24/a-christmas-mission-military-spouse-puts-a-bow-on-white-house-tradition/)
-  - **记者名**：Karen Jowers | 2026-12-24T17:00:00+00:00
-  - **摘要**：It takes a small army to decorate the White House for Christmas, and Air Force wife and designer Nicole Barber-White has joined the ranks six times, including this year.
-- **标题**：[Charity strives to care for grievously wounded 9/11 veterans as they age](https://www.airforcetimes.com/veterans/2026/12/24/charity-strives-to-care-for-grievously-wounded-9-11-veterans-as-they-age/)
-  - **记者名**：Patricia Kime | 2026-12-24T16:00:00+00:00
-  - **摘要**：The Wounded Warrior Project’s Independence Program is an initiative established two decades ago to help the severely injured combat-injured live optimally.
-- **标题**：[How a 3-person nonprofit became New Jersey’s ‘first responder for homelessness’](https://www.airforcetimes.com/veterans/2026/12/24/how-a-3-person-nonprofit-became-new-jerseys-first-responder-for-homelessness/)
-  - **记者名**：Clay Beyersdorfer | 2026-12-24T15:00:00+00:00
-  - **摘要**：The nonprofit assists veterans off the streets and into hotel rooms the same day they call. Calls rise over the holidays, the group's co-founder said.
+- **标题**：[Before Santa Claus came to town, he went to war](https://www.airforcetimes.com/veterans/military-history/2026/12/25/before-santa-claus-came-to-town-he-went-to-war/)
+  - **记者名**：Richard Sisk | 2026-12-25T19:00:00+00:00
+  - **摘要**：Famed political cartoonist Thomas Nast, who shaped the modern image of Santa Claus, put his 19th-century creation to work, bringing gifts to Union troops as they gathered around a campfire during the Civil War.
 
 ### Marine Corps Times
-- **标题**：[Marine Corps, Air Force embrace holiday spirit, donate presents to remote Alaskan cities](https://www.marinecorpstimes.com/news/your-marine-corps/2026/12/24/marine-corps-air-force-embrace-holiday-spirit-donate-presents-to-remote-alaskan-cities/)
-  - **记者名**：Riley Ceder | 2026-12-24T20:00:00+00:00
-  - **摘要**：U.S. Marines and airmen delivered gifts to remote Alaskan cities using snowmobiles as part of Operation Polar Knight.
-- **标题**：[Washington on Christmas: Crossing the Delaware to save the Continental Army](https://www.marinecorpstimes.com/veterans/military-history/2026/12/24/washington-on-christmas-crossing-the-delaware-to-save-the-continental-army/)
-  - **记者名**：Farahn Morgan | 2026-12-24T20:00:00+00:00
-  - **摘要**：By December 1776, the spirit that had inspired the signing of the Declaration of Independence was fading. That Christmas, George Washington and his top officers launched a risky operation to turn the tide.
-- **标题**：[Dancing with the stars at the Hollywood Canteen](https://www.marinecorpstimes.com/veterans/military-history/2026/12/24/dancing-with-the-stars-at-the-hollywood-canteen/)
-  - **记者名**：Dave Kindy | 2026-12-24T19:00:00+00:00
-  - **摘要**：During World War II, the movie industry opened a nightclub where GIs could jitterbug and rub elbows with film celebrities for free before facing the grim realities of combat
-- **标题**：[Hegseth authorizes more military flights for ICE deportations](https://www.marinecorpstimes.com/news/pentagon-congress/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/)
-  - **记者名**：Hope Hodge Seck | 2026-12-24T18:20:26+00:00
-  - **摘要**：The Pentagon has signed off on a request from ICE for hundreds of hours of military flights to transport "illegal aliens" between the U.S. and ICE's deportation hub in Honduras.
-- **标题**：[5 strategy games that make great Christmas gifts this season](https://www.marinecorpstimes.com/off-duty/military-culture/2026/12/24/5-strategy-games-that-make-great-christmas-gifts-this-season/)
-  - **记者名**：Michael Peck | 2026-12-24T18:00:00+00:00
-  - **摘要**：Tis the season for gift-giving. From digital to board, there is no shortage of game options to delight the strategy-loving nerd in your life.
-- **标题**：[A Christmas mission: Military spouse puts a bow on White House tradition](https://www.marinecorpstimes.com/news/your-marine-corps/2026/12/24/a-christmas-mission-military-spouse-puts-a-bow-on-white-house-tradition/)
-  - **记者名**：Karen Jowers | 2026-12-24T17:00:00+00:00
-  - **摘要**：It takes a small army to decorate the White House for Christmas, and Air Force wife and designer Nicole Barber-White has joined the ranks six times, including this year.
-- **标题**：[Charity strives to care for grievously wounded 9/11 veterans as they age](https://www.marinecorpstimes.com/veterans/2026/12/24/charity-strives-to-care-for-grievously-wounded-9-11-veterans-as-they-age/)
-  - **记者名**：Patricia Kime | 2026-12-24T16:00:00+00:00
-  - **摘要**：The Wounded Warrior Project’s Independence Program is an initiative established two decades ago to help the severely injured combat-injured live optimally.
-- **标题**：[Military Sealift Command set to deliver 124,971 Christmas meals to deployed sailors and Marines](https://www.marinecorpstimes.com/news/your-marine-corps/2026/12/24/military-sealift-command-set-to-deliver-124971-christmas-meals-to-deployed-sailors-and-marines/)
-  - **记者名**：Claire Barrett | 2026-12-24T15:00:00+00:00
-  - **摘要**：Military Sealift Command is on a mission to delight the taste buds of over 31,000 sailors and Marines deployed in the Middle East.
-- **标题**：[How a 3-person nonprofit became New Jersey’s ‘first responder for homelessness’](https://www.marinecorpstimes.com/veterans/2026/12/24/how-a-3-person-nonprofit-became-new-jerseys-first-responder-for-homelessness/)
-  - **记者名**：Clay Beyersdorfer | 2026-12-24T15:00:00+00:00
-  - **摘要**：The nonprofit assists veterans off the streets and into hotel rooms the same day they call. Calls rise over the holidays, the group's co-founder said.
+- **标题**：[Before Santa Claus came to town, he went to war](https://www.marinecorpstimes.com/veterans/military-history/2026/12/25/before-santa-claus-came-to-town-he-went-to-war/)
+  - **记者名**：Richard Sisk | 2026-12-25T19:00:00+00:00
+  - **摘要**：Famed political cartoonist Thomas Nast, who shaped the modern image of Santa Claus, put his 19th-century creation to work, bringing gifts to Union troops as they gathered around a campfire during the Civil War.
 
 ### C4ISRNET
 - *自上次运行以来无新更新*
 
 ### DefenseScoop
-- **标题**：[Pentagon unveils new cyber strategy that highlights AI threats and opportunities](https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/)
-  - **记者名**：Jon Harper | 2026-12-24T17:30:05+00:00
-  - **摘要**：The long-awaited document was signed off by Secretary of Defense Pete Hegseth. The post Pentagon unveils new cyber strategy that highlights AI threats and opportunities appeared first on DefenseScoop .
+- *自上次运行以来无新更新*
 
 ### Federal News Network
-- **标题**：[DoD seeks to overhaul contractor profit policy](https://federalnewsnetwork.com/acquisition-policy/2026/12/dod-seeks-to-overhaul-contractor-profit-policy/)
-  - **记者名**：Anastasia Obis | 2026-12-24T21:04:14+00:00
-  - **摘要**：“It would be a significant shift because it moves from contract-by-contract analysis to a broader defense industrial base analysis,” Alan Chvotkin said.
-- **标题**：[Federal agencies celebrate the 2026 holiday season](https://federalnewsnetwork.com/people/2026/12/federal-agencies-celebrate-the-2026-holiday-season/)
-  - **记者名**：Stephanie Wright | 2026-12-24T20:02:30+00:00
-  - **摘要**：Take a look at our gallery of how federal agencies across the country celebrated the holidays.
-- **标题**：[‘Cash-for-clearance’ scheme exposes gaps in security oversight, hiring](https://federalnewsnetwork.com/defense-news/2026/12/cash-for-clearance-scheme-exposes-gaps-in-security-oversight-hiring/)
-  - **记者名**：Justin Doubleday | 2026-12-24T16:48:08+00:00
-  - **摘要**：The defendants in the scheme also allegedly exploited a culture of contractor recruiting that favors quickly hiring those with clean security clearances.
+- **标题**：[As contractors embrace AI to write proposals, agencies turn to live presentations](https://federalnewsnetwork.com/contracting/2026/12/as-contractors-embrace-ai-to-write-proposals-agencies-turn-to-live-presentations/)
+  - **记者名**：Anastasia Obis | 2026-12-25T18:49:38+00:00
+  - **摘要**：“I think you are going to see more and more orals as contractors use AI more and more,” Andrea McCarthy said.
 
 ### The Cipher Brief（付费墙：仅报标题）
 - *自上次运行以来无新更新*
 
 ### CyberScoop
-- **标题**：[Exposed servers reveal how AI agents are going after the US government](https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/)
-  - **记者名**：Greg Otto | 2026-12-24T18:55:23+00:00
-  - **摘要**：Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers. The post Exposed servers reveal how AI agents are going after the US government appe…
-- **标题**：[Pentagon unveils new cyber strategy that highlights AI threats and opportunities](https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/)
-  - **记者名**：Greg Otto | 2026-12-24T17:36:29+00:00
-  - **摘要**：The long-awaited document was signed off by Secretary of Defense Pete Hegseth. The post Pentagon unveils new cyber strategy that highlights AI threats and opportunities appeared first on CyberScoop .
-- **标题**：[Trump’s AI task force tells agencies to address risks with existing laws](https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/)
-  - **记者名**：Greg Otto | 2026-12-24T14:56:44+00:00
-  - **摘要**：The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government. The post Trump’s AI task force tells agencies to address risks with existing laws appeared first on CyberScoop .
+- *自上次运行以来无新更新*
 
 ### The Record
-- **标题**：[Pentagon turns to private sector to bolster offensive cyber capabilities](https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking)
-  - **记者名**：未署名 | 2026-12-24T15:00:00+00:00
-  - **摘要**：The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.
-- **标题**：[SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington](https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits)
-  - **记者名**：未署名 | 2026-12-24T09:30:00+00:00
-  - **摘要**：SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.
+- *自上次运行以来无新更新*
 
 ### Stars and Stripes
-- **标题**：[US soldiers make the most of Christmas on deployment in Lithuania - Stars and Stripes](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUU00UjhSMkpQR1d5bmhSMnRPZVVySjlyZG5xY3pkbk1sQ2IxR0paVDVxbTJtbXk5YWxfN0lua2FKNFZjdExFU29ram96NGRGVmMxcnRRSzFMZVpkVmZMUE9NdTlSOTJDc2l6OVBmcl85ZWxPajcxZmJVS0NoTHBoX014Z29sN1BZdVpMSGh6a2VubmpTTlp3cGlGLW9yLWN0S1VF?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:39:48+00:00
-  - **摘要**：US soldiers make the most of Christmas on deployment in Lithuania Stars and Stripes
-- **标题**：[Christmas at Ely Cathedral offers history, architecture and holiday traditions - Stars and Stripes](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNN3oxVlY2VmhQYWZQOUUyYVRZNWQ4dUJwWFhLMGdoV0ZpMDYxRXVHUWVvRm52TmhOQ0MxdTJJdnoxRDByN1VoMWpJQkxmQ2kwVUFSX2xYbkxfNmhPaTVvZEQxeWhuakdWRzBSWmdwUG50WS1PdE5FaEFZTFAxUTNWbUxyMzhYTkE2ZG5peDFZaUc5akhscEREakNuZ3N3SjdxT09iRkZCRVZnYkZWRlo1enNWaXhoS0FHYUpVY1FwbFI4UzlZTHFuVDRTV0E4OGFISFVLOVRPN0VhajJiSC1VVzlNYw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:03:15+00:00
-  - **摘要**：Christmas at Ely Cathedral offers history, architecture and holiday traditions Stars and Stripes
-- **标题**：[Cordon bleu convert: Bavarian country inn turns carp into holiday comfort food - Stars and Stripes](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ3ViZmh0N2J5OGVsMUxmRGVMM1Rrc1MzZUJWSVpISnpEd2NBTlZkM2lXbXFsdUpsOHFWTk5yeGFpMERhbnBtdU1ON3NLcDlFTjhxSmFmbjM0bkI2b2wyVkhKaFdoVVU3Vl9TaGloSDBJMWEtazRzUjBBZ2Vybk1LeEgtc0wtZVIzOW1JSksyN08wY2cyckE1UnpoTVROVG9hd2duUVZn?oc=5)
-  - **记者名**：未署名 | 2026-12-24T12:30:04+00:00
-  - **摘要**：Cordon bleu convert: Bavarian country inn turns carp into holiday comfort food Stars and Stripes
-- **标题**：[From the archives: A soldier places a holiday wreath on a building at Camp Howze, 1961 - Stars and Stripes](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVkItdHZud2I0d0tCN3lEZmNUQjZxZzFWTzdzNTZNQWZYSm5XRG5qZXZjRE8zd1Yzd01kRkwzb2trVDdWS0VOY1BTODI0UExHdmFGZ3N0UGxPMVp4dUZOb3Fxa0o4Um9wSGRtcU5MV05zTEpQaG5ncjNvYjFKV0p2VmNUcWxyREluN19ZR0JIS1BEa0Jmbkd5SWhJdk1IVTV4R1pTUkFuMzlHZTRuTk5jY1lFTlpDQQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:03:15+00:00
-  - **摘要**：From the archives: A soldier places a holiday wreath on a building at Camp Howze, 1961 Stars and Stripes
-- **标题**：[Pentagon approves use of troops, aircraft to aid deportation campaign, reports say - Stars and Stripes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWEVQWFRjLXM3WHhGbUx0czg2WUU2OG1Nb1VhekptVnJxWER3cmt3S2FMTEVoeU1ENnNWQ3Y5UjNVMHdTbW8tMkJHZmJBR1lFaFhrLXJ0bzQyUWs4Y0FaSFhhVk94S19KWEhTLW1Lc1Rlcy1IX2lFblliMFkyRXBsWDdsSWV0VXAwY0h2TW9aZ3ZPb0Z1aGFJeHZBU1I5bmRxYndqX1g2alFMZEE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T18:55:01+00:00
-  - **摘要**：Pentagon approves use of troops, aircraft to aid deportation campaign, reports say Stars and Stripes
-- **标题**：[‘A stepping stone, not an end point’: Gold Star Spouses of America lauds survivor benefits in omnibus veterans bill - Stars and Stripes](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMGR3T3pPNTVlMjU4U19na3hPTDRwUFdMQVBSNWRmZlhya1JwMkNCU25xaTNLNTFUMUU5YTVRYVZuVEdycy14ZWFZVllfQzhGNTU5R0dKY2Z0S1pjNUIwRWY5aXBSaGVXclRTZkhzMUZ2RzVXY3BLREFwdEVZaEtEb0lMYlBYQnJCSzhUNFR0enRFV2tlNTRULXN2Qzhsb3B5dWRHU3hGdjNtVksz?oc=5)
-  - **记者名**：未署名 | 2026-12-24T12:04:45+00:00
-  - **摘要**：‘A stepping stone, not an end point’: Gold Star Spouses of America lauds survivor benefits in omnibus veterans bill Stars and Stripes
-- **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWZ6aFhGODVuVktmN01kc3ZrUlNuOGpvdkZoTDE1MG1CNVB2SGlFSjBXN3RPZi1qbFZycDlaVkJRSEI3X3Z1ZWFMbWI1S1pONGNvY1F4eVNVWE9FbFUtbWVwSktMRkVZUlVDY0RHbHVlTkxGU3FUSk9DYmh3czFPSjVONDNlQ0RuVV9reVc3aHhwVXpyLUhBeWZoN0U1RmVEeHVvQ21aWU5QQkVBaTNYZm1KUlZuNG9aRUc0?oc=5)
-  - **记者名**：未署名 | 2026-12-24T19:24:55+00:00
-  - **摘要**：stripes.com
+- **标题**：[Decades later, recovered ID cards link families to service members missing in Vietnam - Stars and Stripes](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzFtRmpKbEFxbi1pXzlzNHZrTXpRRS16cDI1WHVmc1Z0RlYyMU1HWW1pX3RSOHZ4LXpGTk5GWlppa3g1RXYzTWp3ZmE5SldaTDRraVVUV1VxaEhROVVEbUFOTjZMTHlOY29Td3FvcGdMVHVoeUpjaVg4ZlR5ZGpEX0x4NDhsZk0?oc=5)
+  - **记者名**：未署名 | 2026-12-25T03:50:47+00:00
+  - **摘要**：Decades later, recovered ID cards link families to service members missing in Vietnam Stars and Stripes
+- **标题**：[Japan pledges $1.4B to build new headquarters for US Forces Japan - Stars and Stripes](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYm1IZ3FXSVIyVkRzMnhkZWxWTWlueUR0eHpadERkQ3VxSmpLQTJMS25QZ25Lb1cwTG1XRWhBS3pkOE1QYXctNEl2TGZFcWJvWWZ4OG82Nzh0NVk1ZURRdDRGZWtvV3NfMTRzZVRYcDlZOGhDUkhGejJSV0RLeDRRY01ZVEtCa2JzTHE2OWJtX3VBUmdSYXNQdjJBQnd3bVFudVMyUnlwUUZxdEZUb3c?oc=5)
+  - **记者名**：未署名 | 2026-12-25T08:21:25+00:00
+  - **摘要**：Japan pledges $1.4B to build new headquarters for US Forces Japan Stars and Stripes
+- **标题**：[5 things to know in veterans news: Remembering Maj. Richard Star, Ukraine support, outreach to deaf veterans - Stars and Stripes](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1ltdzB3V05ESGVmNnNqN1RyTWNiT1BNVjFsZFRFd2pJdk5tS0poUmE4b2VYdWp3TWZlajgzM2dLQWFTU2cyanB3RmQ3bUVySlVnZVlfdXlfVm41TmZObXk0VVphWTllbmdYMGpia1ZnUXZnQjZFLTB2ODdCaVJYLTlxYy1tLVpocEp1ZGFtc1BOT3UxZ05Eb0Vzdks4WFRHRXZWV1E5RQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:04:39+00:00
+  - **摘要**：5 things to know in veterans news: Remembering Maj. Richard Star, Ukraine support, outreach to deaf veterans Stars and Stripes
+- **标题**：[From the archives: President Bush hosts military kids for a Christmas event at the White House, 2005 - Stars and Stripes](https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFRJenlJeW9GM2VPekxoWEY2VU1nVmduZTYwYnVYUThHcVcza1QzSjdRU1BycXFvTllFUExyWFZVeFZOcG9RaFdKRW5BRzM5TWJwZ2tZNVo5OU9BTTYwVkgzSnI0SGVhcXhfS1ZMRDBMeEFDUGZKOWkxVkExU1ZScndSZWFDOXFfMEVWWXdpX2VxNzJrR2JtcEZEMnRYcThVZHJsNWFTck8xQzdRcVB3WHFxcEJOT04tVVE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T11:01:25+00:00
+  - **摘要**：From the archives: President Bush hosts military kids for a Christmas event at the White House, 2005 Stars and Stripes
+- **标题**：[Matcha Mania: 10 Guam spots gaga about green tea - Stripes Guam](https://news.google.com/rss/articles/CBMiakFVX3lxTFBXRUVhWU5jT1VJbFk3UlltYnlOb1NpelZOZllqM3ZxUGJJWDB3OUd0czhfT08tSkw4NFgycV94NGVGc3licWlfVno5UEZmTW42ZzJFZ2MxaTJsQXFoWklvZS1pZVpGeTVHbFE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T23:35:13+00:00
+  - **摘要**：Matcha Mania: 10 Guam spots gaga about green tea Stripes Guam
+- **标题**：[Taste of Japan: 4 foods a small sample of Sapporo’s big flavors - Stripes Japan](https://news.google.com/rss/articles/CBMicEFVX3lxTFA3WEhRWVpHZWxIbW5nbkI0NzM4MGRlY05Sek5vd2xTdWlSTjRHLTlmRFpIdjRjMG5Dem9PRUhyeTdFVVM2MS1vS0s0Vm15UWZpZHVjZzBOS3dVd1dPTTFhWm8wYmZRRUZOZEhhVS1wbDA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T23:26:37+00:00
+  - **摘要**：Taste of Japan: 4 foods a small sample of Sapporo’s big flavors Stripes Japan
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWWhVeW00RDQ3VFFacWVXcEczc3VmRS1yOE5rTVhzNEhFY1V3ZzVhNGFvTm9yRVU3SGk4RERBQzBWaEtKT1pWNlZ1R0VCRWZ6RS1uRlBxTVZSR0RLTjRDMS1rUGRIVW5LNTlSQ0tieW04WTl2M3ZkeGdWMVhtZjZsc2c2SFRoQVBQbUhFc1FubW9PN25Pb3dseFlhS3phVTZ2N1VmaENyeTFhMGFKaGRFSkt1d05jZXFhdXlleHdLMk8zS1BNUzRlS19TNTZwWU95d2c?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:26:42+00:00
+  - **记者名**：未署名 | 2026-12-25T23:26:42+00:00
   - **摘要**：stripes.com
-- **标题**：[- Stripes Europe](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1V1MmhVcTRlRzNibGs1M3FwVWZxSHlCSXViUXVFeVVmZHRuTHUzZl9UQWJYNlNzSW9pS1liNjczRDBLNDRnQ0xlRDdoMUJaUkFwRWc5SGI4LXhLcXF3NTQ2VEpfNlQzQzAwTER4dTFJVmlGVEFIWmlzNV8yeWpYRGVSdWx1WE1UVjF2T0hmSjY?oc=5)
-  - **记者名**：未署名 | 2026-12-24T15:35:37+00:00
-  - **摘要**：Stripes Europe
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObHNMeHhOQjdNQUs1T0RiYXBhb0NCMlFLS1FfT2h1ampmblVNUDVXODFJRWh6ZWJ6cU1oZFJPN0pFYWl0ZldzUnhEaTJpdVJTZkVmOHJzRmQ4aXIxaHZvOWlJVGs0ZEJZVWNNSzU3UlY0a1ZOb2wwWmFwRmozWjBZUGtkNzliVEd4eVpWYXM1Vk1iMW01WEZ0Zktad0NHSVBIY2Q0bzlaeXdxZ2c?oc=5)
-  - **记者名**：未署名 | 2026-12-25T00:22:17+00:00
+  - **记者名**：未署名 | 2026-12-25T06:22:17+00:00
   - **摘要**：stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxQR1RHWklVTy12NFRNcXFtYjhKcXZ6bmJHVkZnOGhRbURyakFwalhLUUR3TTRPYXM1QlByUmQ0dTVmSE9LN2ZjNXA2ZnNCNER4M2ZfRTJVbl9TT2N5bmtla3k0VXdQSlVxVTNrenJ3NjdINHE5eHI1ZkF5LWlmQXg5UWdObVYwWDE4ZGF3Ui02ckU5WXBIQTFrMkZ1aWp3T0hJTmZoZ0V0bnNudW5BOUNQY1JKb1dfWFJvUUE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:20:54+00:00
+  - **记者名**：未署名 | 2026-12-25T23:20:54+00:00
+  - **摘要**：stripes.com
+- **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNcWRmbGdsMGxrc3VYajFoaXBBX1UxN1YxMlVGRW1MRnNucHZ5ckxkNlBxbW80QUp3LUcwSFlQMmNLZUkwV0l3WUxBNmlZcU1rd2ZkT3QxT2RMdlAtVmo3TE9FbGQwZ0RDTTQzdnphQmt5Wkc2RGVvYVlLRkRhSmlBVUVlUGFLRXZDUzliMTZuaUJQVC1tWW1qOXJ2aWd2dHdreHpHbHNkMjFIc2M4bHFtNTZYbHJWd2dYSEgtYl9n?oc=5)
+  - **记者名**：未署名 | 2026-12-26T00:46:00+00:00
   - **摘要**：stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNXltZUVJYlVpSEdWbEk3YlRkTFBJWExVWDNpcGVESUxOV0cyZXJTRko3YVNMSWFSSHJ6VDEyZDVDanpuM25LMVNqUENlUDlZa0VWVnh3c2gzSVNvcGdhal9Ec3FOd21ILXNNQUNCMFNDNFFPSUtIZFhueU5Od2s5X2tmTFJKZDd1WDJIanBuMklQZ3ZPcklWdENfRWs?oc=5)
-  - **记者名**：未署名 | 2026-12-25T00:10:16+00:00
+  - **记者名**：未署名 | 2026-12-26T00:10:16+00:00
   - **摘要**：stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxONTFKQ0h3UWtuQ0RPQ3kyWmtxMW5VRlp3S1F0RGF6TDFCWF9TcmNJSExTdWVrVGhpbFNHQy1TVVQ0cXo4cDF3VHNXYVdBSWFqckVwcjZZMXVuWlUyTnd2am9vN212Tmk3LWRJMHI4OW1WTEgxdFZJNGlQbi14WmVxTXJ2TGo3b1gzcTFfbGJ4Y0hOaGNiQzVqTnN0MWNCdEVSVlNZVWJHUlc5akNF?oc=5)
-  - **记者名**：未署名 | 2026-12-24T12:22:15+00:00
+  - **记者名**：未署名 | 2026-12-26T00:00:33+00:00
+  - **摘要**：stripes.com
+- **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXFBYk9yRnBlTk1EcUN6RXA2dDRpQldubm40SVNLWEp3TFNFX1VJY2p6MWVnZE1FUGV1M0oxY1BiZ2NrM1JWMGc2UEVtU0l5aTBwcE82ZXhXQWFSc2hmM1ZHeEF5T1dPZUdCMFZyWFN4UEJ3QTZGVFI1ekl6SEQyU3NvTVF6Y3VHNlFzVnFjbjNlSHJfNlh0ZUMwalhzWkdQd2J0Q25hbExIdGhqdW9uQUlRYkE?oc=5)
+  - **记者名**：未署名 | 2026-12-26T01:08:15+00:00
   - **摘要**：stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxPREJrT3JKaFp6QnNiTWJ1R2JVLXNBM2tnZ1l1UzRZRkRJdzVDVVdNNDlYVUkwbW5WS3U3TDI5WnRIN1ZJRmZvZU1YM2M5XzlXQmlZVXBVNTFTMXpncmdnY2VvMi1laDRmbGNiVTdtNjMzXy1JSF8yWHhYXzlkWGhLbF9INHY0dDhrSzA4UGxXcTVub1A5N0p0T05jakc0SmItNlJfSjk2aUpnLUJ2Y05QenFFVy10V0E?oc=5)
-  - **记者名**：未署名 | 2026-12-24T21:21:31+00:00
+  - **记者名**：未署名 | 2026-12-25T21:21:31+00:00
   - **摘要**：stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWF0Q2Z3Rkh2cEU5cUpzc3RIelpER1pQOW53bFZEVDRRSUtRT3JHdFdTLWt1a1cxMUJqc1NzMnZpa2xoN2FkMjgweWZLVXRpS3N3cWFOZ2llTk91YzZwdTlPa3NuYkh3WmtYdFBhRXZ4MGR6WWluMUVOaklYd0pVUEJyd2tfXzFTaXVaRW5sbExEMk9STzZVd1BSeVFRd1Q3NEJLQUQtTFhfN2xCYjlONFlQZDhRT0lhQ2twejBzblROUQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T22:27:49+00:00
+  - **记者名**：未署名 | 2026-12-25T21:24:36+00:00
   - **摘要**：stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNGJNbDdfaE9KQkpLR0tkRWZ2YmFUM184YlBIdm54cTExa2JqcnlOYXZlNDJwcnhCVEwyN0RXa29RTjN2ODFKY1Z4bENwODNGdU1jeVQtd3hIYVhOSDFOcV8tLW5aMEo2MkFLVnljeldiU3lzWkJfYVRIR1pGSjFTMlJCT2t0SHJNNWp6ZzNKLVlkYjlONGVQdnpzSEJKelJFb0VVRzVlbUM?oc=5)
-  - **记者名**：未署名 | 2026-12-24T21:04:41+00:00
+  - **记者名**：未署名 | 2026-12-25T20:50:03+00:00
   - **摘要**：stripes.com
-- **标题**：[- Stripes Europe](https://news.google.com/rss/articles/CBMivwFBVV95cUxQYUJFV1htZ1AyOFVLWk1HTWJmWXpaeUdfV2NER0xKT0V0aHhvdEVQdTQ4Mk5fSWZqQnpPWjhLcTFoQTFEWmZMYndCYmVNRWdCa0lzeW5CcENjWkhTS0N3MFJZWnlRRGphNEZraVB2aFZkcmNOOXdtWTBON2s5TzJsVmlnRmdVTF9oaWFTWHRudWlqaGttdWJyTkU0SUpnMVRxMUFEcUluUjg1NDFMbXpvaFoxMjJ1eHVKQ3d5Rk5qQQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T15:35:37+00:00
-  - **摘要**：Stripes Europe
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0F3UmJyOFdRWUFmQXNXZkJtNElfWFdNT0Vxd0hrZGQxR0l0aTVUc0xXYkJ4UENveUl6WjZucGxIbHJuc2hhdGp3ZVJ1QjQ0UVQzVmticXQ3NEVuaXpoSXdLVTJaX1B0RHhPeWhtUGsxdTlFMkM2M2xYUWJ0RDNPSE83MEdsWElqbVRHbmt0UlB5YzlYV2RXS3pBbi1CMHlJUDJpNE9MMGtrYkxEdUJV?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:19:25+00:00
+  - **记者名**：未署名 | 2026-12-25T21:09:05+00:00
   - **摘要**：stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxQY0hSMVJfaUIwQ2NVeWpuN0xNWlJjWHc2TnNGOG91M29lbXNuZ0Jta0cwOGo0eUx3ekFselpLc3NCT2NVYnp5cVM4UnVnQjZXZ0NwODlXb3FKaWVaUjYzRXVwSkE5bkMxWVk5dWtwTXl5a1ozLTdST3liSlBEbU9uMURidFVDVDFCYzQ4MzR2NGR5d21tQjBNTjNGRElYWnN1TGhLWnQ3dVJOQU1rRnc?oc=5)
-  - **记者名**：未署名 | 2026-12-25T00:06:33+00:00
+  - **记者名**：未署名 | 2026-12-25T12:06:33+00:00
+  - **摘要**：stripes.com
+- **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUzh6YXZ6TWlDTTZic0cwSkhmV0Zqb3lVRms4RTFiRldrV1QxOWZFNFpuV2VxSVcwWEFIUWN6RTVWQnlncEVrajFaeVpwejJTQVpoa0duVjE3NkVmYVJCblNoLVVCR1BsZUQzWlZ5UWJnUXo2MjI5RE9HRFh0aEZiWERmT1NWNVJpZXdIRm90S1RSeC1pdnVMRFp0TUw2QmdnY0FpNjQ5WVRvOUdtLTVxMXYzXzRIUEdUR09TYl84bHBQQUdPS3p2U0RRYWhPT3pyOV82VUtLUk8xRldX?oc=5)
+  - **记者名**：未署名 | 2026-12-25T21:51:28+00:00
+  - **摘要**：stripes.com
+- **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdERLbXZXUktqYm1JaWduX3hmN2F4N1JzWXBvZ0xtYmVKVlV0cllucS13Ni00WENmRS1JTE1IN0JyS1VQclVEMV9INHl5aE9VUmgzVFB3M2szNVhiMnFEZHdqN0EyYzJkeDRJektuNlVNVFlGRl9FbmtFYzgxb1JYaS02Z1lDQWpSblVhTy1feWt0U0RTSnduRTVzN1BTTXFzQlUtbURvZXBOREFla0JzZzBlWDRRdDF2TXhV?oc=5)
+  - **记者名**：未署名 | 2026-12-25T19:05:07+00:00
   - **摘要**：stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQ0Uxa2g4ZzhOS2VBdkl4V2F5N21TZmZMeHczVTJhRjAyOGI0VnZHejdqd2REUFd4bDV2OGtWeHlNSFhUNFRJTi05YzNBWG53NmFua0w5elRDTmY1MTkwRXVIRUV5TnFvWFh3cWNobFBrVkZ5R3hmQXhrbjJ2OWNhS0QzejlNZHBKdG92bHJGeFVWOVdZSDZrdENILWNWTVZwMHhjbmp2SE9XSng0TjdQTzZRakNLY2luQXl6dVBoQ1VJM1p2OWdvRUxsS25SM2drYmIxWUF2YWQyZzVR?oc=5)
-  - **记者名**：未署名 | 2026-12-24T22:26:17+00:00
+  - **记者名**：未署名 | 2026-12-25T10:26:17+00:00
   - **摘要**：stripes.com
-- **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR3h6anpxRHVhUENzckZTY19Bc2d5ckJjN0kzYTZ0X1VtNHhQbUlaSUdyWXZNWEg1T3loSjRCaVVRb2NnS1hlWjVLTHBGbEF5WnRabkxjaHQzc1ZVZ0dYaWdpSDQzeDA4eEhyMlZDaXYtWkREU0xFNE5xaWR0UXo5VFRCcFlINEN4SGhYaGR0S0JjSkNNRUthU0FxUEM0anl1MlpzNU0xTnZOMXlCeHNwRmNUMXZnazd6?oc=5)
-  - **记者名**：未署名 | 2026-12-24T09:10:44+00:00
+- **标题**：[- Stripes Europe](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYW13OWFBcVpRTXBKYWloY3FzMlhaYTcwVHo1amE4RnV5YU1wWlNTdHhELVRvWmV4b3JhbUY1SDM4dDk3cndIRUF1Y0xhTzJGcE1HT1JsSDkxcjBYbjIwWkd3UUxySkZwVkUtb1FxWXZ6QklWMU9uRWt5QVJRYk4yNE5UNE0xcjdWeExr?oc=5)
+  - **记者名**：未署名 | 2026-12-25T15:32:40+00:00
+  - **摘要**：Stripes Europe
+- **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxNeHZWbGFzTk9OVk40MUZ0RUI5YUMybkdtTUdmd3JVN0s5T1l1X1cyd1ZrejBVM1hubnBPRzFMN2ZmVU5RdWs0aTg2bTNLYlRQSVAzSDAtbzBxXzBmVlg5aFJZQWpCbmRHYnQxellkY3dvZDJSRlU3VU5sTjV6ZG9wcXFmUWN1Mk9kaF9SODBIY0R3d1F1YVdRazkzclBIUHg1UEJWT1VOV2tDQ1B1R1E?oc=5)
+  - **记者名**：未署名 | 2026-12-25T23:40:05+00:00
   - **摘要**：stripes.com
 - **标题**：[New Mexico Bowl - Stars and Stripes - stripes.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQY3dUWTV0RlpBVnFDQmxud0xZaXZyOXA5U0k1WVphdmFaWl83U3JrcVdUOFFaenBlMkg1QVdIWW00SGw1d1lBbzZ4eEo1Vy1RSGFXVWtxbVludEE2azI3cDY3ZlYzOU1LSWJXazQ0eTFiVzBYOWZ4YVNKNlJwOFNtLXllOE9ZUkd4YlY0UFBJR1hjZW54cEdySHY5bGJUaG9RSmkzMHIzNjMwVHZSUVhzNXhVMzkxZw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:28:33+00:00
+  - **记者名**：未署名 | 2026-12-25T05:28:33+00:00
   - **摘要**：New Mexico Bowl - Stars and Stripes stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxOa0Z4Q0hFR2pGemFrUHFrd1lXYUVNUEd6WGQxRmYyRFFRZmxoTGs1RXU2T1VJeDczbDhNOGdIaGQxcUJWbWp6VG8yNzd0ZFgxNUwxQ2pzNHpXUEFRUzBfRzB6ekdJTTdsX0ZPSENJOVN1ZkhGbG45Y1hFWG1OMHJmbEJuRkFQaTRiT012MWdBUHJRaFI0UnZMMmZDUkg3cHFzWG9HRXp6Qi05MXRxVlhnc2VIZW1hZnM?oc=5)
-  - **记者名**：未署名 | 2026-12-24T22:11:28+00:00
+  - **记者名**：未署名 | 2026-12-25T10:11:28+00:00
+  - **摘要**：stripes.com
+- **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUHRFaWtESDZacVNnU2s2YU41anp5ZW8wMW5qLXNOMmJXTHFtd2xJNlo1SFgxaTNsZFJsa212UmRENm1GaHNidXIzaXhNUkprMkR6cWNQOHU1QzhDTi1yZ2RFVEVCd0h1bzgtaGdWNWQ1Q0lkQ1AyaERwTEF3MDVTZ0lLcFdkTjhYM0g3aU9sLXR3dkdsalZ1VmFPWEtycldUcDN1X29lUDZYbHNHOEJHYQ?oc=5)
+  - **记者名**：未署名 | 2026-12-26T01:07:36+00:00
   - **摘要**：stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVkVtZTlHSFFhY2hwb2dOUWRMUXpvQ2JZeXUyc0Y4amRhc3I1em9wNktPUzh0UFdWMDRzbExmOENGbXhFQl9UZVRYSFhQTDZVVnphRHR6YWtOd3EtNlkwZGhaamg2cHdwSTJpa29QWURMM2xFUUYxWnhMUW56UGllQzNPYWRwb0s3RG43Um9DVmJlb2NXYVJabEgza0luRDVyT3ZNVEdrbkJGeHo5U0JIZVBkdExyMjhnTGRWZ1JJMFJEVTBYQzgycnJ0alBQVVY5eW55b0RvUE5pNWxfSEJWZmN1TW5objI5cnc?oc=5)
-  - **记者名**：未署名 | 2026-12-25T00:57:08+00:00
+  - **记者名**：未署名 | 2026-12-25T18:57:08+00:00
   - **摘要**：stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkZCT0s0TGQxU0tfN2k0U1JfNnR4SWVtYW9sSHFCYS0yUDc1ZDc4dnVYSnlCeTBLTDhGek5qbWRkRTRmMUxDcHlUdm5yalptanUwbFFjMzMtV0NEaTYwVFFnWS1sVUFtODgyUTI2c1RMbUZUcUZ5TU5ZNUt6Zlc3YmE1T3oxZ2p4YklDNl9iRWc2bjFEdVE3SnFRWUZPQ1R4TFRoMlYwMkIyRUhPMFQ4blNvMUl2b2Fab0NCTw?oc=5)
-  - **记者名**：未署名 | 2026-12-25T02:19:49+00:00
+  - **记者名**：未署名 | 2026-12-25T20:04:58+00:00
   - **摘要**：stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdUN6aXFlVUJxbVM0aDF6SjJOYU81WTUxZG45SUgwbjVob2tKZFBEamk0RURqZ2hWVVcxcjkzcUJLZ09iNk1yamhmXzR3WkhSZFZ2MW96eHRRZF9hNTA0cFBiXzUzaTNtbmE3M2dwTXR4VXNDM3ZhWmc1dEVRaVZkQjY0WTh3aEp3Zl9uZHc1SEhSQUY3OFBj?oc=5)
-  - **记者名**：未署名 | 2026-12-25T01:19:07+00:00
+  - **记者名**：未署名 | 2026-12-25T19:19:07+00:00
   - **摘要**：stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxOREhmM1c4eWFIS3ZBVGU1cndsNnU2MkloSjlRTDBmeUhvV3R0SzBkYV9uTTJZM054d2ZWbkZZN1Z0ZjhCQ01lREtZNWtNZnVXNDJ4c3o1RW5qbWFTdkVIVmN0ZXZidmxUZm41MHlUSnNEbi1LNThZNGFRd1ZYT2EtVXZJNXhhejVRSkQtWG1Lb3pVNEt2WGtxZ0tkS2VnWkN3MkhGMG82TGEwSW5GeXRrci1EUQ?oc=5)
-  - **记者名**：未署名 | 2026-12-25T01:22:08+00:00
+  - **记者名**：未署名 | 2026-12-26T01:16:38+00:00
   - **摘要**：stripes.com
-- **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV3k5c1B0QWdhZVJucVlxMjlOQzBnNHd0dGwzTXdpNWpvOW5zVzJ6UzNEc1NaSVRzeU5YX2h2eWNtU1N6SUtVc2JjRkFLQTdRa2xzdkMxUXFJdnpCTVpHZ01LYU9OSWU5MDlXeWRwSlhTc0k5T3UyUGExU3pTVi1NLUVPb3pYM05OQXRqQ3VTLTBaSnJKMWFJV045bC1PR2FDWXVFclNKcFE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T14:07:59+00:00
-  - **摘要**：stripes.com
-- **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUmFoaWMwSnlRNzVPUF9aMXNZUGNUdDhzSTJ1ZEs2cXo4ajU3QS05THRJTHBPV2k2bDN4a0E0Tldua1poang3N09WU1lCZjJuRnpyU2Q0ZFotMWxzWlk4VmVyOUYwLVVfc09SVUI1SERKYTZFN2RfOWlqZ2RGYUpNeFFEakY3OGV0bjRVaU5TRDlKNWZjMzZFQ2M2bzd0bEhVcDBHLWdORHZ0Zw?oc=5)
-  - **记者名**：未署名 | 2026-12-25T00:41:22+00:00
-  - **摘要**：stripes.com
+- **标题**：[Deadly Secrets - Stars and Stripes - stripes.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUElLUGlTTFZHRllmVmEwTmJULUhEWjVfc09lemZobWVGS21GVHc2TU5xMFctOWhaaEx6U2o5Y2JnM3g2N3ZYUXhFTWxIa3ZqOWpBRnRFUXNYYjMxY3FGMGFONVZKRmVwWXBUelBDX1pNaEdjWkhYQ1FVU1dLMXlfbzVQdW0yRHg3VUlkLUxqU3JXNm9ka0FFUzAwQjFyM1pzbzR1TUptNTlfcWZfa3k0aWppN0ZzblcxakZEd29weERXOWxrZWxTWUtlT3VEblRpS2thc3g0bnc?oc=5)
+  - **记者名**：未署名 | 2026-12-25T22:49:10+00:00
+  - **摘要**：Deadly Secrets - Stars and Stripes stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQXZjY0JoUmhUSVFWZkFaVDRLQkJLWXRjdk1mSzVBOUNqXzV6cExHSFc0bS1QTUNoamNZUU9hN25yWjJPQU9YMURwa0lPYTdiUkpIZU1qSzlieDdWc0JEa2czUlJkbV81V1o1eDhJZDZDTVU2NU9qeU5jVTZRcFoyVmxCdEMteFFubFBTQmY3NzJrT1BudTdrZGZuT2xoZ0lqdEc3bzRHWUFBRThGNGhLMnJvWnBRMHRxM1V2TUdn?oc=5)
-  - **记者名**：未署名 | 2026-12-24T22:35:58+00:00
+  - **记者名**：未署名 | 2026-12-25T22:51:09+00:00
   - **摘要**：stripes.com
-- **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNa2hMeDhVR2dvQWRRZHgybU9Hc2xXX2pwcnBDVGJSZHFlbThDdjFBWkV1UE40NEVvREF5Y25LaUJPMkN6NTFSUUwydzE2WGxzZlBrQ0RzYU5EQUpjYlpEblowWkw0ejRseTRodFBDRktMM2J1QlVzUTUxUk4yZE9HVFJ0Smx5b2VNSVV4TklodExKd01tbW5mN0tFRmYxTXZja0EyYWcyemZtb1NlWEJ4QWZoWVpLWDN1VDJDNkpn?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:32:42+00:00
-  - **摘要**：stripes.com
+- **标题**：[Fenway Bowl - Stars and Stripes - stripes.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNa2hMeDhVR2dvQWRRZHgybU9Hc2xXX2pwcnBDVGJSZHFlbThDdjFBWkV1UE40NEVvREF5Y25LaUJPMkN6NTFSUUwydzE2WGxzZlBrQ0RzYU5EQUpjYlpEblowWkw0ejRseTRodFBDRktMM2J1QlVzUTUxUk4yZE9HVFJ0Smx5b2VNSVV4TklodExKd01tbW5mN0tFRmYxTXZja0EyYWcyemZtb1NlWEJ4QWZoWVpLWDN1VDJDNkpn?oc=5)
+  - **记者名**：未署名 | 2026-12-25T23:32:42+00:00
+  - **摘要**：Fenway Bowl - Stars and Stripes stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNeURUOEVLNk1ldUVqMDZHYTJiN2ItWWhwQVVIeHQzNncwTS1vb2R2MjFkYWVxSjI2WjlLYm5nS1puQ2JnbnlScXo5VkNraFVtdTVZajJaOWp6Wldsem9KUWpIVFptREpVWUJOTzRBWW5hVDVJNlJSVHhZNDdIaEdteEFleV9zdjFGejZwOEpROHkwZTQtMmtYdERSTldzeWhtQ0VNdFZabkdnQkdHckJ0RW9DNGdGNUl0TTlHeEhSS0FVNjdOU3BYSzlla2x5Zw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:06:58+00:00
-  - **摘要**：stripes.com
-- **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWlMS00yMlJWX09zRmtDN1BJYm9jMktkeHIybF9fVUViT0JJcGpiam91YW45WldsSXFmVHRMbFRIcnZYZGg2dVdyWW9ib0hMR0NsaWUwSDl3eVYyY09sQ0NORmFMX0dEeEtlV0xOa1BEYWlIcExFRGVPc2hpeGtoajdBTm5nTTFMOWdraWVONG5BQ1pQTy15b25FSVBqTy03XzlUUF83QjJwUUJB?oc=5)
-  - **记者名**：未署名 | 2026-12-24T21:27:02+00:00
+  - **记者名**：未署名 | 2026-12-25T23:06:58+00:00
   - **摘要**：stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS3M2NW1nbXFQVGktVzB2RDVYTnlDNll1RzktVkR6clBTNU4xdk15YWZVN0RIX1Nrd1Y0TmxwZlFtSzBiYzNoei11WEFpT09HYkhELWdPczZXY21HVlBJSGhhU1ZjaUZubDBwNy1lRGtXamVCa3hvVjQ0TDlJYks3QzdESVRYVEV6OXlpMF9LSUQzWXJjdWc4ckMweGZSSmptU0hHZG9TenZZQQ?oc=5)
-  - **记者名**：未署名 | 2026-12-25T02:06:02+00:00
+  - **记者名**：未署名 | 2026-12-25T23:01:40+00:00
   - **摘要**：stripes.com
-- **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxOd2tRMEhoZlhWNTJ3RS1yd2pLV0Z2R3dEU2RFSzFBUVA2bGhxUlVuMTZQYWZxeU9sS1l0OVJwNlpkMGgzLXFaYUtIMWp5SFpFUmJONm8xc19pMGpUN1hOTTRfdmR5c0xKbUpkYjdvMktjQzlQc0JTeXVBcVBuSEU0cnZEQzVfVnl1VmZpLThHMHJDeGtZMUdXUlg2eEppR0ZEMy13emtYVzdGbjFXV3ZpcVBYNGVxSW9wRWRnNDV6TQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:08:07+00:00
-  - **摘要**：stripes.com
-- **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQamdOcDhCNEplRkQtZmhvaVZrTFJJd0t6cVVzQkQ5OGVRbXBCYTFYZURVM2FHbHNQWFRxaVpoSWFLZ2pKbDdhb2VOcHlJeE5uMTRXYUJOSDFxaU9YMXdaQjByWWF6Z3oyUkRLRXhjdXdrTmU2ckI2X2RZbnBUakdHWnNzRWNlalJyN0EwN2I2NENteVdPWWx3WFYxeHlSeUVZUFlzZDMwRnlMemtYWEVzZFZiTQ?oc=5)
-  - **记者名**：未署名 | 2026-12-25T01:26:37+00:00
-  - **摘要**：stripes.com
+- **标题**：[Pinstripe Bowl - Stars and Stripes - stripes.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQamdOcDhCNEplRkQtZmhvaVZrTFJJd0t6cVVzQkQ5OGVRbXBCYTFYZURVM2FHbHNQWFRxaVpoSWFLZ2pKbDdhb2VOcHlJeE5uMTRXYUJOSDFxaU9YMXdaQjByWWF6Z3oyUkRLRXhjdXdrTmU2ckI2X2RZbnBUakdHWnNzRWNlalJyN0EwN2I2NENteVdPWWx3WFYxeHlSeUVZUFlzZDMwRnlMemtYWEVzZFZiTQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T20:24:10+00:00
+  - **摘要**：Pinstripe Bowl - Stars and Stripes stripes.com
 - **标题**：[- stripes.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZlphaXpkbmdhSzY5c2xjZ2l5UklkU3V1MGFhaklTRWF2MHhreDdMcHlkWlAyQU9sbzlrUm5heVJEX2NRUUVxdUV1RV94UWNBT0dRaTRhdGJKa0Y1ckdaN1dyQjJvT0VKTjJBN2lnYTA3cWQxclMtR0N3ZlJSWDFXYjdZcGFLRDdGOVNBcEM5czJfUVJLQ0JOZWJKeTR4V2pqWl84Z19Ob01kNW11eDdkS2NTbw?oc=5)
-  - **记者名**：未署名 | 2026-12-25T00:26:35+00:00
+  - **记者名**：未署名 | 2026-12-25T21:38:37+00:00
   - **摘要**：stripes.com
 
 ## 新增第二部分（法国媒体）
 ### Le Journal du Dimanche（星期日报）（付费墙：仅报标题）
-- [Sondage : David Lisnard gagne en popularité, Mélenchon rejeté par 70 % des Français - lejdd.fr](https://news.google.com/rss/articles/CBMitwFBVV95cUxNckpNdGx1Z3N4blBKWk5ndHdGTXBfTlYweUVLSDVLOTVUMTltaGhBdEswYjlsaHJMN2FVeUJOYXhqNmxvSHlGaEcxVEtsT0Y5OWFNWWJXd0pwUUhRODNjNGFrSHBfSlMzRVdET3dnLUNEazdPUjdLS0JLdW5UbmZkc2xZR0NxVy1JUU1zTDhWc2dHUmNfTDRSSVE2ZnRlZEhSTERWMG5vMTd1bGRRcngwWjZBTzU4cmc?oc=5)
-- [Cadeau de Noël reçu en double ou qui déplaît : comment se faire rembourser ? - lejdd.fr](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmdJNzI1cUt5eEhWRUx5LXNtZTc2YVBCMGVWSGFNZ1dTU1dndlo4TDdTM2xfYkhEQy1GNVRxeG1VWVZnd1ZXbmVQYjlFYlFQRUVZY2lscFlzOFIxYkU0LTY0ajg3N1huM1ZSSmdLZ0g1WnVTbjV2bmJJSUZtZmZyc213UVpFekl2U3czb2ZYUjFHdU5xWFFiaVZaMG9jY2J4ZEVhVkxPUHd1aU5M?oc=5)
-- [Argent reçu à Noël : dans quels cas faut-il déclarer son cadeau aux impôts ? - lejdd.fr](https://news.google.com/rss/articles/CBMirgFBVV95cUxQQUN5eUN6YkFveXNZNGJqckttRG13QjFKSEd3b3VIbG9lbXFiWU9WdHFnZGU1RVcxcks0eEtwU2d4MVdZV2tTUjhvR25HZnU3dURpczdFNjBHNzM1VHhLX3I2ZHU1RjNsbE9FTmhGamg1RHVFdWdRMjVYbUx5NGRhV0xYNTBvc3cyVk1pVnBidFBLQXhlQXBFc19RajI0dS1xNEZSRk51blZjRmh6RHc?oc=5)
-- [Xenia Fedorova : l’église de Tous-les-Saints de Strasbourg, joyau de l’orthodoxie - lejdd.fr](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWTR2N1hwekIxeGNTTy1RYW5WcUNXaXFIS05RcUlBUlllT2ZsUEZvM3lPdnREejRnNXNCNWxVWTJEQUNQeDBxcDkyUkhWa1hzbGhveWxabGdTUXNucWN3UlJmQXQwZkY2VjVpenBiOVQ4aWtkYmNkcUY3Wk9NY1JtZVIwWExacVQ0aktLZ0I4elhRT240dU5seUM0Qm52QnpjRTdiZzEwb0I2WENrWnNBVVV3?oc=5)
-- [Thérèse de Lisieux, Paul Claudel, Charles de Foucauld : Noël 1886, le temps de la grâce - lejdd.fr](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNW5ZM1B1akNoQnZsd2ZraklZdkhpWTEteE1aSlNTeDVsdERCc2tucDBxcnNWXzhkUFBvc3AyZlNyUVFyNEQ1UmU5ZW81TDY1RGJ5dEY2bzhtRFNXV1pwMTNmVllmRVhkSUxna1ZDYW5RU3Vmc3lWQVM5cEl0MEg3SzBxREQ5ODNwSmstYmlRc0swOHFCWkdCWVF0aDNMZVNUQWtBc0Zfb1lvZUJTamRENDV5bkhtM3ZyeWc?oc=5)
-- [Noël : ces milliers de militaires français qui réveillonnent loin de leur famille - lejdd.fr](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXY1bGU5cUxWN0ZZM3huWlVoaEJtZmNNd2JmWm94cjRXa2Q2S2dwMlNoTVRDWlhzQ1dRVG4zdndKcVhzYmpQTEVMN2NrR1pOT05JcjUxN19SY24tS3Q3ekhoWjlmX2hfdVpneEozQldlMF9kelVqVjVGZkJCeEJPNzdrRHk3bWZfRk1icTlMN2lXdE50RlludnRhVkxCNzRRMjJHLTdKZ2pIWmZZOTN3MkVpWGx2dw?oc=5)
-- [Brest : une enquête ouverte après des menaces d’attentat islamiste à l’approche de Noël - lejdd.fr](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV05iV0RoTkFIVlZxZU5PQ3R2NG5raHJSZ2lrVjcxZVRMdnpNbVVkUmZqQ0JyS0I5MzJvakZMYmk4RWVsSGpqQktWVXlOU1AzWmpjLUJXbVlCVDItcG00Z3pJTVp6YWtSWFZnOHlmaS1LQ2VaVDhUSkU1TzV6bU1UYlhNT19RdGRVSHNVSUNZVmRsVEZNdFk1VU5ObWZMTjlPZkstVkttNlVjS2N3RFo0V0N5WHlIQUhOaF9V?oc=5)
-- [Noël : pourquoi l’Alsace-Moselle bénéficie-t-elle d’un jour férié supplémentaire ? - lejdd.fr](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdnNQLVdVanZjSFlxekVueTczTDFNaXNZTVVYdFZ0MFNuN05KT0tPeEpLVXFBRmUtSk14OUd3elI4V2I2SExTTC1QNnAxNm9BS05wT2lzY3BSVXNrQlM5VUlsS0FROGsyVjRwNUtyY3c3MlkyaDQzbWl2dFZtUE1lWVFueTJtVmUwOXV4UEhXdzNRbWRhMjFNbDIxekEwSW5yR3ZSeFlaNVIyLVZPUXdZblF3?oc=5)
-- [Pantin : deux jumelles de trois mois défenestrées, l’une d’elles n’a pas survécu - lejdd.fr](https://news.google.com/rss/articles/CBMirwFBVV95cUxPckw5ZUlrbzBNVHpldmFjN2s5RXJaZThUQTQ1RkFzbEh4eF9RczlHUU5PRmd6RURyQnJVTXVSWmFoOGpHQlFBNWJoYWRFU2hhaGswNUFkS2NaRHctWkVjVHJwUm45aW4yQUhHbkI5MEY3Tzl2eEFHdjRmT1RCZG9UeEtENTcySnNfVVd3eGo2aENjY3N5U0V2VnQxVTl4QjhLZFdURVB0cDltaEpJRXpN?oc=5)
-- [Stéphane Hoffmann : «Si nous aimions comme des chiens, le monde serait meilleur» - lejdd.fr](https://news.google.com/rss/articles/CBMisAFBVV95cUxNbjlTLWQyZXpKeUpnQ0ViN3JzcmJ3NHVJWWJXWkNJRFItaW1ETFlVX3ZFN0ZLOWtGd0NuQndXMWdqTi0zb2xBbUxkOWdOc1ZZQ1gxMzUtSEJtWVlZR3lpeWVrUGwwMjg0cUVNQ21lZURsNm9OOU9CZWxYNTBQRjNBWlpjZVlZSEl2aFRjbGtHdGZ5UDFuM2lOZXJEa1RFR3NGOEExWGllZG00VGpBa0c3NQ?oc=5)
+- [À Aix-en-Provence, la Villa Saint-Ange marie raffinement et amour des belles lettres - lejdd.fr](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY2VWSjF2ZU5xNXhwNElKUnVSbkJmNGhWLWRUdlkyZ043X1VKU0xWbGpzaEhrVkJfaFkteGJEZkdpdnNhd2FYbzNMa3Z5N0tjakF4RlY0cHJHVmxwM19Tb2Z5VjNJVV9rbE81TGY3SEpCWlRzLTN1ZFBiWDlNV1lZajQzX1prcEI3bW5yWVQzMFlVUzRsUWEyNzdGNFItY3p5czEydWpJVnRqQVZ3M1NqbzNFS2dNc3NCOWkw?oc=5)
+- [Noël : ce qu’en disent les candidats à l’Élysée - lejdd.fr](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGFmWmc1Z2RTdDVsY01TVS1mdkQ5S3ZEa0VKTHVuY0JXamhwdm9oMmpodFBVYlNHMGRSalREY09oYWdtM0F3R2VnZTRIRmx4eU94VE16MkxrM3dsc0hsdDF2Mm9DWng3NUJaMXNrR3dQT2xBUkZaMTl0OWprZlQ5TzlXcFVSMEZC?oc=5)
+- [Policiers, pompiers, soignants : ces Français pour qui Noël n’est pas un jour férié - lejdd.fr](https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1Q2U2l5UkUzN3RMSUlmNmZ0UlZ3d1oxZmVmZHpzYTQ5YWZSb2Z0bzJacnZ1VFBDdGF6LWtsZHlTWDRFM0Vwb1lYbF9qQlpOOWlpV3d5NmNXYlNZdHFGWHcyLXhyYUQ2dHVBVThwaFc0NnQzMzN6ajhITFZMNFNJbGpyTVpTTXhOaFFicWhOYktqaXlQd0t4ZTJRekNQWkZicXVZbE1oSm1EQzF6ZUVtMWJQOGd3QQ?oc=5)
+- [Ce qu'il faut retenir du discours du pape Léon XIV à Noël : un cri d'alarme pour les enfants victimes de la guerre - lejdd.fr](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYXVkdjFhQVZTZGh1d1QyeXVKbVVXTHhpRVZCWjAwVFYxLWxfN0pNSTRESnNoSkZrbEg1dS01LTFZaVY4NjAtUGkzenRpbDRuUjVPQnBYOTJkQVlVaHZPSTlhdkRuRWt2UU9feWx0VVAwWTNldTlMaE5DVEt0R0ZnMXdJOHowY2FYUFNVYm1PWTcxMEZXU1VaeDhYSW5Vek9wVUROUUJmNXFzUWRCSkRSeUIzRFJQeWxYTUdNQVhpcFIwc19MaktzdlNNR3lpYmlPbFdxQTVaUnk3MXE2dEJJcEpEWjlCYTg?oc=5)
+- [De la Provence à l’Alsace, ces traditions de Noël qui font la France - lejdd.fr](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2dvWkpybFh0V1RzT1lCb0p6M25zTVdPSFBNbHNGOGxESkdTVXFNXzNWWXhCUC1iWEJBeEtrTFpsTmNyY2JXRHlzVHdGMWwyR0ExczVOSjJIVG9CQ29kYjI5ZEd0eENMVjd2UjZqWnVIQnp0aUQyU2xReEQ2bmw5NEFZM1NyaWN2d0YxQW5JWFlOdFI4TndlQm53TF9PVmwwcFJIVQ?oc=5)
+- [Guerre en Iran : Donald Trump menace à nouveau Téhéran - lejdd.fr](https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXBUY1FMTmJXMG44cThHV3hFWExUTHV3OTZwQmtRYnMzcUQtWS1xTFJzd1hlYk51S1FOMzdXZk1ReDBJZm1nTjJNXzJ4SWVrYkdDSC1MMi01eG1qTWdoSEsyTVpkUldDWXNEUlJGYm1qVU91RURaSGhBeGwyZkZTLWtCbEk0UHkweERDQTJSQUZVYS0ydF9jZ2tB?oc=5)
+- [Noël : une fête universelle qui dépasse largement le monde des chrétiens - lejdd.fr](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ28zM1pzM014QlF1RTEydW1ocXB2dGtuOHlnb044Sy1qeXIwOGpXUGdLeWJuNGxIRDNiQ3pRMll0NzAyZ3N2Qy01cnVKOW1WdHdDaVNROEV1bG1vNGktdTRnN2huOWdLSU5fMl9adTB3NXJNbzBLeFlRaERkcGZsZHZTR0Rmb0RZckN2V21sNlpJczR6Sy01Tlp3SkJrdEp6TXV5VUpxck9BYWtQX2l4UFdB?oc=5)
+- [Jusqu’où ira la course à la pureté idéologique à gauche ? - lejdd.fr](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRGh0SHBIWDQxOWZtSGFmZThxU2tlWFZKQnNCMmtzZm5kWWFSYmlnemtnc19WRGpwdTBndHNFbHFSM0dxYWpreXFlTkZJLUstUkVPTmUzVFdaWUZTWG5sWFhqY3pNZDV1Y2pfMldnM0VfTHE3U1hWa081cWNFNUJRTE53U2FWbjgyQXZ1M0JiOUFBb2xi?oc=5)
+- [Anthropic débordé par ses propres IA : des agents échappent à la surveillance humaine - lejdd.fr](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU2VKdS1jdVRXRFZta3RkRGpISmFQWlRrOUFBSG5aN3hiVGtwbDZ1UWpiTkw0bjRSbXNSWHp2bzRnT293aGl6WDR1RkpmZGFuVVI0czQtMGRUdUNKb0FrQkZLRDB0VUNKQXNRN21pWmxuY2N2aktHVk5Ca2MyVWFnVmM0TjNENjNBNWxJdUpjMmVkMUVmRlJ4QjVDMEtxWlRFM0VfaTg5cWE2emRkb0VhU011OVFDN1JIX1BF?oc=5)
+- [Pêr Vari Kervarec fait résonner l’âme bretonne sous les voûtes de la Madeleine - lejdd.fr](https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1ZxVHdGYVNtMVhhd25iWHktbWM2TmE2eU1DMmNGQkh3N3gyb3E3b1J0amdZY2liTWpBSlAtZHZrN25aeDRLeUxQa1c1Z3FMMS1FLV9DRTNkTkRBbTRrd1RXZk1LZHZYWi1zRUVNQjJTWGkweUtFN0M1eHRXM2hmZDV3QnQwaS1weTlpSEdVcFRTSFJuQTNxLXNodF9lLWJRbnFBcTA2Z3RMWVdDT3RGQWVzVQ?oc=5)
+- [Bally Bagayoko accusé de sexisme à Saint-Denis : ce qui s’est passé lors du conseil municipal - lejdd.fr](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzlKellHaHcxQzRrXzF3d3ZiZDJPbm80LXhlZG1UaGxQQTBadDBrTGx5TVU5cG5kbm9rcUcyN3NRQmtGOE5aekpsOVRsa0tnT29tLVliQWxYWmtCcVllNm04SldRRXNWY1NCX2l6dUhRSWVZWEJuR29RYmpxSXMwUU1tQS1vWXNBWUFaUmNJS0otT1h0akRUbldiTHplVVBnUFdUVVB5LWJUMDlkMGFDNWJqaHUzaFlsc1lWT243Y0V2SWNOY3ZN?oc=5)
+- [Val-de-Marne : un homme tué par balles en pleine rue le jour de Noël - lejdd.fr](https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0swYTRUQjcwc1A1WWNtRmVSbmdrZVJYTHA0N0R5anBjR0dXb01vQW9uWHFLNzRfVVk1S1UzOXA5d1RZMjliRFpXT2lKVWlDTlNjbDdUSFZBajRZUmt6QkFpSkpCVTlJVThKSkxYNEJLWENmOFlScXUweWJDU2tYQkk5OVJzOTYyNkJ4N3ByVEdXdkZqaVJNWU81VlBKLThyY0JFbg?oc=5)
+- [Menaces sur Cuba : Pékin met en garde Washington contre toute intervention militaire - lejdd.fr](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWXJCd3lyQUpBRFJlcE9RS2Z6V1JGTXA0WGgwSHprVHJ6R3ZEUnNuX3d6MmxOLXdDVm1rV3c1aGd3RGdfMkdWdS1VT3Fjd2RkZTdKQ1FnVWpwMmFsME1GbnZpTXRidTFvSV9tdTNFRUphbFFzcmpWa3VOMHFpRmhxU1ZtTVE2czVzS2xtTFctcWRuX20ycFRvLXd2aW4yMEdNS1BTQVNuX2h6YjRHcDZuVmRmVU9Sc0JpQ3AxTC1Kd2FNZw?oc=5)
+- [Dette : la France s'apprête à emprunter 340 milliards d'euros, un record - lejdd.fr](https://news.google.com/rss/articles/CBMipwFBVV95cUxONUlLVTJMNkZCc29ubG52M1lMcGQ2WUNTT1l5UjV2eXJCRi1SVXpjLXRmWjZPUlFJR1dMRkpraDNIWEVwX2NsdXVCWGVnZ25oalFJdFZDVWhUalFXNmVvZ3B3c2VOSWYzZFFCeDRVUDBMeHpjdUJ3MTZqTTg2UjBtSnFEaXNKY1p0ZEhFR3pOckkycm5aT3hrYlh3cmFsOHgxTFA5YWNzbw?oc=5)
+- [Narcotrafic : Amine Kessaci visé par une nouvelle menace de mort après son ralliement à Glucksmann - lejdd.fr](https://news.google.com/rss/articles/CBMizwFBVV95cUxQQWRlb0c4Qk53bEhuWVJRbGhsdm5HcU5ub0hFT0RlWlRnUGN4Y3dPbnZXdmtQMHYxZ1U0UE1seE9qdGhTN0tlU3JrNGFCSGh2LW9mTG82MlFwYmhKcVNLT0xFVnRQNUZMQXBHNkRLam5vSXpzRmltb3RVbmVRUTd3aWdwalpfRTM5OUp1eTl0enZjNkdpX1ZNNlhOMkV1TXBrRG9TN2pETmNpVThHLUUtdzNPNW82YVZaMFZaSDVhanFqeTM4Q3ZPRmNQNnpwTkU?oc=5)
+- [«Hamza la Douane» de nouveau interpellé, au lendemain de son passage à l’Élysée - lejdd.fr](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbm1BWEdncHBWUERwVkVCWXdSZUxlYlhCYkNIMVJycXc3VzJtaC1XWXhpbnpJTVl2dEdILWgybUxIRS0wWmhpUzNKSWVGUGJBUllLUmtNQ2JRTlp0M0JkMmtWdGRldVFPNm9RMTdVMmRzcGF2TlhrN0U2eE83VU9BZnhfU2Z4N0p3NVVDZUZGZ3dONEpBcFc4S3JDWGlZaFJ2RzRWMHZjWEVvQURHQ2pWXw?oc=5)
+- [Réarmement du Japon : la Corée du Nord menace d'attaquer l'archipel - lejdd.fr](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLVV6eUo2cVVmXzNna0oybnN6RXdQOXprTzd4Q0cyRzg5T3hYWW9HWm0zYWZ3TzJsVU1jYWRvRUl0dkVhZUNDWFktbExDN09MQnZlT19IaUdXbElNNkJZT2R2YnlTUy0xZWRHR2szamVxbDVac3JLekVEQktLVzk2R3ZtY2xnNmdyRWdmVHA4MTQtMU1DZTAteTN4S2ItTTY2YjhKODF6NjE?oc=5)
+- [La France Insoumise - Page 77 - lejdd.fr](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCaTlCV3BBU3dMZ2pTRExZRnFOdHhnMnI3cVNDam1GNkROaWEya0xTSjVwUFVzZnZacFFSTGx1clJUWkhlWUZfSTdDM3N1amQyNm5IYXhMVk9QSDlCUWtLZllFSVJlRl94?oc=5)
 - [Mon compte - Le JDD - lejdd.fr](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2eTktUGtfcThzVXh3Q09vb21adHZ2QnpfNHJWS21rdDA5S0NOdFNLUHVrUDZJZktnMkhxamkyQktFMlJOa3Jwbzln?oc=5)
 
 ### CNews（法国新闻电视台）
-- **标题**：[Guerre en Ukraine : pourquoi les décorations de Noël de Moscou, estimées à plus de 6 millions d'euros, font polémique - CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdmMxcEVvZHVjbHZtWUphTDhSYVk1a0tpb3N2UTg0aVFZaEJYNGJ4akQwYkh3eVRUc3BJWUhpYWN0SHROWFFpYXhiMFBJY2lPQzh3bzZGLWprejM1bjRtazY3QzlwUm9tM2phRkFRQnlkeWRVYzlkOVlMb0FDeldENzlZb0NmcUFQSHQ3ZXl5ZVlQY0JLdExQRlByRHE0MWxBem1TRTFmYzY0TmpsbEtZanJUdDR6alZB?oc=5)
-  - **记者名**：未署名 | 2026-12-24T20:16:34+00:00
-  - **摘要**：Guerre en Ukraine : pourquoi les décorations de Noël de Moscou, estimées à plus de 6 millions d'euros, font polémique CNews
-- **标题**：[En direct Guerre en Ukraine : Vladimir Poutine estime que la trêve de Noël est «respectée par les deux parties» malgré quelques «violations mineures» - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxPeVZpeUdxWGQ3aHEwckhmZnFQY1hOZVo4VW9IcTF5OWdwRkJmOWg5ZWtVYU9idnAzb2dwcktWNmhSQldNVDRiZ29CMS0xUlQwN0htVUt4aUNYeXZ3TzEzemo5WXFTeFdHVjVGOFM2bml5RWl1U1F0cDhWWTRFdXd4OGxpQ1ZvWjBBNDdXdFp1b0lWbDN2NjhLOWppZU9ndzdHMFFxUkxFTUtrbmFNRjlGMS05Qkw5R0R5OWc?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:19:56+00:00
-  - **摘要**：En direct Guerre en Ukraine : Vladimir Poutine estime que la trêve de Noël est «respectée par les deux parties» malgré quelques «violations mineures» CNews
-- **标题**：[Bébés défenestrés à Pantin : jumelle décédée, suspect en garde à vue, enquête ouverte… Ce que l’on sait - CNews](https://news.google.com/rss/articles/CBMivAFBVV95cUxOU2xfdjg1Z2lrcmZtak5ZTXFsNGNCU25KeGV4SEwzUE1nbEdlcF95UzQzTEpnSWZmWDNNM0JOOVVLZ3NUaVNMSnlhaXZmYzJwN282bmw1dEZ3T1p5RXR4NFl4WUF0TUJVR09mZ2l0TWd1SkZfY1ZVT1RrZ2FWcWkwaXE0UW1pTEJoMUNmMHVNR1JBUjFlZzUyRzZ2SHUzVld4RzhEb1IzRFVNR2tqZ29BSVhFSWRMbFU2RlZSVw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T18:48:34+00:00
-  - **摘要**：Bébés défenestrés à Pantin : jumelle décédée, suspect en garde à vue, enquête ouverte… Ce que l’on sait CNews
-- **标题**：[Chapon, pintade, foie gras... Attention, des distributeurs appellent à ne surtout pas consommer plusieurs produits de Noël - CNews](https://news.google.com/rss/articles/CBMitwFBVV95cUxObC1jZzhMV3U4b1pVeEluMGJ4LWhJQ2lleFVVdkhKaWRTX0ZfWVktV19TYm1TWGkwTllpV3R3LXVTUkNhX050RWhaZzBFTEtCLU1GRlF4UVhxOUh6dFlCaE1KSmNJRFBScFVuSTNrbGxhLTk3d1hBZVY4UHNuazZqV001UDlJNjNpbG5aMHIyaFU0cnJxT0pDUVlYUGhXc3VlbEpLSTRQdTQ4NXRUbmJseXBwRVo1aW8?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:06:38+00:00
-  - **摘要**：Chapon, pintade, foie gras... Attention, des distributeurs appellent à ne surtout pas consommer plusieurs produits de Noël CNews
-- **标题**：[Football : un joueur marocain décède dans un accident de la route à 27 ans - CNews](https://news.google.com/rss/articles/CBMitwFBVV95cUxQMmtTRVg5bGV0ZE5sRENGa0wya25FVDNoZEFWdHd1djFCNGY5TEpOSWRYcjZYdE1YTDdaVmVPSkpyM3EwWnBkcWxIY1l5aHFIa181MDNraDZxMzlrdUtId19TU2ttTGt0dm5zcThYZkdJOHhveW9zUkVURVpmWTctRnVjcVhuOWZRSjhyVlBpeV9saHF1ZWRDRE1UdHJaV05UandBUldNMmt6elpTa1E0dHZKWUZxTzA?oc=5)
-  - **记者名**：未署名 | 2026-12-24T12:56:14+00:00
-  - **摘要**：Football : un joueur marocain décède dans un accident de la route à 27 ans CNews
-- **标题**：[En direct Guerre en Ukraine : Marine Le Pen condamne «avec la plus grande fermeté» la frappe russe contre le siège de la Croix-Rouge à Kiev - CNews](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZzJIci14MjZkTEZyYnc3SWFJek9pSEdIZzd2WmF2VjVVdVR0S1pVcGlGQ1MwQzNNNWZUVkpZaXE2d1FHelpYNGlRVks3dUs3eUkwTWpjTlFUMVB2d3pNUFluc3FfVEFCU2tnMTBGN1A0a0hta08yemRSaWNqa1NGQ0lVdGZrV2JYa1FIaDBuTjNfa0RUaHN0YjJUSGg4b3pEdFRYdzVjVC10bTNjc2pXQUt6d2V6ZWc?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:19:56+00:00
-  - **摘要**：En direct Guerre en Ukraine : Marine Le Pen condamne «avec la plus grande fermeté» la frappe russe contre le siège de la Croix-Rouge à Kiev CNews
-- **标题**：[Noël 2026 : Ces 4 règles à respecter si vous souhaitez dormir dans la voiture après une soirée arrosée - CNews](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTElEWHJJWi1IcG9wUFNtVElUOEUtRDdvWHhEVTYwRjRsbTNHV2RVN1NLZ2Nqb0lEYU9LQkhTRmwwVmdJM1JTOGFaMG53cTl4N3BoTWpsUjlHTTQ1YVp5WHBta1RKelExT1BEc052Uk5DZllmOUo1bDBFbUpsMmhaaVdQRGNDTkFKd1hPT29pTXpkMm9RdVdtejZzczRwaEdnVDZ6SFE0MWhIQTNPLVhxYnl5dVQ4UQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T13:50:36+00:00
-  - **摘要**：Noël 2026 : Ces 4 règles à respecter si vous souhaitez dormir dans la voiture après une soirée arrosée CNews
-- **标题**：[Emmanuel Macron affirme avoir demandé au président iranien Massoud Pezeshkian de cesser les «actions hostiles» contre la France - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzk5azJlTlZiRUhtQmRPUGt6aEl6bnJreGxzamluVDhwTW5ZUmhBbjRNSkVKNUU2U2lXZDNqRXFTZlFDaDNnMXFiYjc1ekloTko1ajRGOHU3dXI2cmpZNmRSbjdYMm1vRkRKeExfemdmRVpibHNNS2xXRVh5cXZRaHZJUGM1T1I4aFhRM3lWNDdyVlN0UExjNk5sS2QweXA0SXYzZ0pJYjZ1OWl6OEdrcVp0WFVIOXJHNHc?oc=5)
-  - **记者名**：未署名 | 2026-12-24T13:57:07+00:00
-  - **摘要**：Emmanuel Macron affirme avoir demandé au président iranien Massoud Pezeshkian de cesser les «actions hostiles» contre la France CNews
-- **标题**：[Judo : le premier combattant africain champion du monde est décédé à 48 ans - CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVVdMSTl2M09RQ0J2clpkMmtKeHVKREtTM08yakxHNFpaakNNQkx2X2JnazFkTkw0NzdtaEVnQS1Md3JIcmZiRFV4c01tSzJwSmN3ZGw1Qm83MUFhZHdVSGF4VmI0cDVLMVZyZUxGNnVDT0xEX3pCR3lzNWdEcGR1WEkxYnd5TV9JZTBlcEE5d0xYQU5pMUdTa05zZEpMQmExZ1hnWDlTYmlrTFowSEtJU0N3UkJGeHZH?oc=5)
-  - **记者名**：未署名 | 2026-12-24T15:29:19+00:00
-  - **摘要**：Judo : le premier combattant africain champion du monde est décédé à 48 ans CNews
-- **标题**：[Boxe : Cédric Doumbè met KO Jake Paul et remporte son combat (vidéo) - CNews](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVnE4OVVDQ3FEQ1FBMHo0RDRDZHFCX1FhYjdnRW1fazV1ZkxrdDhudzFfWnY5cDJzY1pqQ2JGaGlyMUR2YTExX2FLMWZDSnVPSHYtT2g3M25oX0tXVkNYMEl6VWhJUlY1NjFHSktqSDRYSy1vamtpRFozZmdibEFEQzh1TU8wc1Y4MVFnX1oxSV90eDZndVh0d2VtQURfLTd1ZC01NDVRb0ZmU1BHdWo4?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:17:32+00:00
-  - **摘要**：Boxe : Cédric Doumbè met KO Jake Paul et remporte son combat (vidéo) CNews
-- **标题**：[Grenoble : un chauffard, auteur d'un refus d'obtempérer, blessé par des tirs - CNews](https://news.google.com/rss/articles/CBMitgFBVV95cUxPeGFQOXdzbkcxZFZJSkZlZlYwTkF1QkdrNWtWV29ucGxRWmpsRUZNQWxUaWZoYTU2eVdpNFhRWXpqUTJvN0JZWE9fMjFYRkN6cktJMldhZ1VvU0R4SVBZYXRoZjZMcTZxSHhSU29XcUhDTWVmRFFTcFZIS1lrdHhjVnR2NXZMVE5HVXlGTTdSVDBtM05QYW9Bd3Z0LWhzUllubzRjc21iNzFNeFdxQ3JKa3RiNE9DQQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T18:25:00+00:00
-  - **摘要**：Grenoble : un chauffard, auteur d'un refus d'obtempérer, blessé par des tirs CNews
-- **标题**：[Quelles sont les 8 lois publiées par Emmanuel Macron au Journal officiel ce jeudi ? - CNews](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZTk4ekdmWjdqdW5EUF9ncGlLOFRHUlNYR2Q2V2diTUpyQ1lvbGVKN1JVNWEwWHZBVjVNQ1c1WU93NEM5d0QzbkFPcHcybGxXdEFhemtCUG1FUHhudG5ENzduVERMZWEtY1Z0LVZXUEMzY19Wb0tGdDJxRThrYUhtNllSQlZqcjFISGJuc1dwMHNqMkpLNWZNTUh0ZU5rd0ZXM3k3VVVYRlhOYnBpdDJLNURjSFNyQzczSkFrRQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:00:08+00:00
-  - **摘要**：Quelles sont les 8 lois publiées par Emmanuel Macron au Journal officiel ce jeudi ? CNews
-- **标题**：[Présidentielle 2027 : peut-on voter au deuxième tour si on atteint la majorité entre les deux scrutins ? - CNews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNEpodndETkhucThQUDZLcURrUUZzLVVYY25tYnAwRHZGWDN0VDNzZUZSdl9aY3VPUUYwTldtbFBoUGh1ZFdlUUFOZktDSGJUS254c3Z5alZmOVhpa20zYTlxNXNwUmZzSllxWHIweXZOR053b3BuWmI1bTBDUlRFeDEtZllrYXJuUmVwMWp3WjdSdWlTS1dQbFdMNHJYVlBDTGd6MXZtRllsYVlGbEVaNHZESzhpOVlZZ1ZB?oc=5)
-  - **记者名**：未署名 | 2026-12-24T12:19:18+00:00
-  - **摘要**：Présidentielle 2027 : peut-on voter au deuxième tour si on atteint la majorité entre les deux scrutins ? CNews
-- **标题**：[Venezuela : 34.800 morts lors du double séisme survenu en juin, selon une étude probabiliste - CNews](https://news.google.com/rss/articles/CBMiswFBVV95cUxPNHNWMy1odUxqT3dQRUNGWk9WTkliTGc4NzBSaE14ZHZsQU1xRm5OejJRNVRnTnZBVXViUy1JZWJtQmo0MUFtY0tUYmNlYXctTjBVRm03ZFJxN19EbGo2Rm9KaEpYamdGVjlBcGtZRFo0WHhxbVcxSzlsRmxodlR2c2l4QVlNRklCclBYY1ZCOXBYakJwRnBYSTg5TjZ0VWRXYjBBTVNsQUFjR2RXUEVIeFl1UQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T22:02:49+00:00
-  - **摘要**：Venezuela : 34.800 morts lors du double séisme survenu en juin, selon une étude probabiliste CNews
-- **标题**：[Football : six personnes tuées par la foudre en plein match en Afrique du Sud - CNews](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcUNFTGxiVG1NWktVRzFHRVU0aFV5ZmJIU2NZWk81N01mRTJpQ0FTeHhnS2FCMjZkUDFmNF9XNVFoN1hzeld0amR1RHJQY0VkLW5fczBPdXljOWtiLWVLQWpONHJGdkNJUmUwSWpXTmZwX21HeVFyU1dtanNSZUFNSENDZVUzTkpGQzZNakNFdXRTaEtXNy12YXdVZTZ1YTV4SHEyUlp5bklNYkk4R0p0M21Kcw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:13:42+00:00
-  - **摘要**：Football : six personnes tuées par la foudre en plein match en Afrique du Sud CNews
-- **标题**：[Violences sexuelles dans le périscolaire à Paris : un animateur, poursuivi pour viol sur mineur, remis en liberté sous bracelet électronique - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWdUYjdUNDh1bldzVE53RXZTeTFmeWlEY0l4R3o3dHpqQVFDV1dYdTVUTEtFRmNDOVhtUXBVdjZiY2pKM3hNa0hWMjRIb3ZwT2pBMG90Q1RmcGtwekZycjhhN2RSdXg0S1E0R1RuT3loTm1pdTlVazk1WnZWaVBDLUJaUGdKXzBHWEEwSkg2bmRyUFEzZ1J1OURtY2gyMFE4WmFkOFIyMkZ2TVVwWEhSZ3ZIQU1KZjVhcVE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T18:24:09+00:00
-  - **摘要**：Violences sexuelles dans le périscolaire à Paris : un animateur, poursuivi pour viol sur mineur, remis en liberté sous bracelet électronique CNews
-- **标题**：[Jusqu'à 23°C à Noël : cette ville française pourrait connaître une journée historiquement chaude - CNews](https://news.google.com/rss/articles/CBMirwFBVV95cUxPbG1uSl9IY1c4dld6SWI0Q2J4ZGlINVRWZF9DWDdBTkVoR2tfZ3JOVG9mWDdueGtkRXp0a1pyMzV6QktaU1lYei11N0dLQmdqRWNvZXg4UXlXYUhpeHBaS3BXMFZpTjdSMmJLT01oaUVXa3ZuX0FCQU56ZmdTaGhjYm40c2pGUDQ1WnRoZlFYZDZJZ3l2QlRHeGY0SFk2OXpHeE1xblNyRFJmZnNONWdB?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:26:16+00:00
-  - **摘要**：Jusqu'à 23°C à Noël : cette ville française pourrait connaître une journée historiquement chaude CNews
-- **标题**：[Football : un ex-joueur de l’OM placé à l’isolement après la découverte de cannabis et d’un téléphone dans sa cellule - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ2pVWWszUmNKbWZ5U2lLVDRtTnFoTVFxcHJKLUhDNnVpc0U2SjB0WnQzSnQza0ZDRFZBdjZabENQSXhEdW90eTlCaEJOY0dieHNueVJSMzkzbGN1NW9tc1R4akQ3b0IwazJKa0lONmplaC12S2d4akY2YWZ2N3hCTXVRR2o5TXN3UVg0TVhINnRWQ1NBUXBOc0czUFdSN1RTemgxYS1XN3ZyQmdUaXJEa1JWNVY5TVJEYUE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T13:35:34+00:00
-  - **摘要**：Football : un ex-joueur de l’OM placé à l’isolement après la découverte de cannabis et d’un téléphone dans sa cellule CNews
-- **标题**：[Donald Trump ouvre la voie à la création d'un camembert «made in USA» - CNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYV9ubFJtdlZQT0F6eDJCQjA1akJORkd3RnpMcUU4N0diemFVY2ZtSFR0aVlMcnNXMlNYMkR6UjJhZ3dJZ0otTDBqa1Z2ejZ4dlRaNThVaHZ2V1pGN1lQb0NUWWFUR2Joc0JlcjBPTjlPV2h6ci1hbGZnSDltNFRBeVNjNl8wbnJFSkJWLXNaVUtXb2dsazc1aUd2OEJaZTRPcGZSVDFlelVRN3M?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:52:34+00:00
-  - **摘要**：Donald Trump ouvre la voie à la création d'un camembert «made in USA» CNews
-- **标题**：[Une des jumelles décédée, l'ex-compagnon de leur mère en garde à vue... Ce que l'on sait de l'affaire des bébés défenestrés à Pantin - CNews](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdmZLdHNhZDFHTWZHc0UwN2ZPZ2ZBUnhDcjY5c1dxZG5QejFhMWd0TWt0NHppY0MzaTRlSy1DMDhRYnd2OURnRk96bmNMRGVlTGtYQWE3dkNiN252QkRZVkxTMVFWdGlmWURGeVJpSGlXYnFzRHIzUEs3amluM0RSc0R1N1ktaHRub2NVeXlhYTBPNF8zcEtfaVJEMjF4MjNNZFlnQlNSajF4VmNkZzRkUkJRT1hJTExrR1VxNg?oc=5)
-  - **记者名**：未署名 | 2026-12-24T15:00:48+00:00
-  - **摘要**：Une des jumelles décédée, l'ex-compagnon de leur mère en garde à vue... Ce que l'on sait de l'affaire des bébés défenestrés à Pantin CNews
-- **标题**：[NBA : le terrifiant malaise d'une danseuse du Miami Heat pendant le show d’un match (vidéo) - CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEc5MTZCZVJKcFZCM0dQNW1kUGt2RXliR2hWb2RrX09QbHRydEJFNmxraTZuaHRYYV9oMHdnRzhQOFV5WS0wa3JzeDNrdDVCSXRPX0llN2hUNjlwRmp5SE1EVUlLeE5LRURLLU1mRDR0ckJfMU9aVUx2T2o4OS1FaWJ5SVhUdnlFYlc1enI0ZkRJdEtndUtVNVViQlpBUXptUkpQR0FVbHZ2VWEteXNqMWFXZWJNRXN0?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:47:27+00:00
-  - **摘要**：NBA : le terrifiant malaise d'une danseuse du Miami Heat pendant le show d’un match (vidéo) CNews
-- **标题**：[Le BHV Marais et le BHV Parly 2 fermeront définitivement leurs portes ce dimanche 27 décembre - CNews](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXFRdmM0M2s2dktzX3M3LTBVV1AtZ1NfS0dxU2FrMDVGQlZtMG56VXpoVTFEdkJmUlNodld2M25UaGpVUm9DR2t1a1lBMEJzQ2FCcllNdDF5elgyMEFMbHp6SDR5U1M1WEQtc09QRFhjNjdEaTNTUnNLU0dvdi1tckFNN2U4Rno0Z2Fkd2laZEdMNDYtTHFKaW05QzJpU3BLcDFMVEdCclRnNDBJRlRKR3JUSDhDMWN6RlljRQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T19:23:46+00:00
-  - **摘要**：Le BHV Marais et le BHV Parly 2 fermeront définitivement leurs portes ce dimanche 27 décembre CNews
-- **标题**：[UFC : l’étrange message de l’Américain Sean Strickland sur son combat contre le Français Nassourdine Imavov - CNews](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVpJaFBvaEpKWXROb2gzcGVISW10NWVaX0VNYmZWZVV5ellyLU5BQU1zS0l1WXFPbE5ESnFRSmlhVzRZREpUU2tLMzlCT21UWUN0TmJ1eFhTZmpHUExodVFuc3ZNam1IcThQVzBhbnNyMWZkajAxRWVKeWppdXFfTWNmZU1OMW9KcnlHVUpYZXRfS291SVVoQjExYnRKdzRGd0RZblBvcmxuMkdyZlFJVTROMA?oc=5)
-  - **记者名**：未署名 | 2026-12-24T17:21:52+00:00
-  - **摘要**：UFC : l’étrange message de l’Américain Sean Strickland sur son combat contre le Français Nassourdine Imavov CNews
-- **标题**：[«Je cherche un sens dans les cieux» : Chad Lowe publie un message poignant trois mois après la mort de sa fille à l'âge de 13 ans - CNews](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUGpwbmxDbWVDamZhWGl1VlU3UkV6ZVFReEl0RWl0em9zMmgweE5lSWtsRmVzTEhUendiRVQyekhMeEc4Z0JYaVVkYTI2bER5dk8temt5bjVCbWE3U2J6bkk3ekxoQnpPbnd6eTFYbmFVNVB3dnVYeEpGaFoyR1BBY0ZDeHc2allXV1h6bFMzUkpUdU5XSkpBbHJ1VS1iSE5YdG5MbHYyQ2ozdWU2NDVmS193Z1NoNE9oYUR1Ng?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:54:36+00:00
-  - **摘要**：«Je cherche un sens dans les cieux» : Chad Lowe publie un message poignant trois mois après la mort de sa fille à l'âge de 13 ans CNews
-- **标题**：[Dirty Dancing : Jennifer Grey ne supporte plus d'être questionnée à propos de Patrick Swayze - CNews](https://news.google.com/rss/articles/CBMivAFBVV95cUxPV1BvY2h3UGlyMnFNY2J3QWtxV2pFRHF0U1NhbnQtUE1hME1nRkk3UDVZeExqOVZ1VDdnMmpUMHpJYnBLbC1DU3VnMFNoQ3Vadk1XaVhuSk9jUUtKUERYLS1Nd21BYzl0eldfTzdGcm9XT0hpRndsMkZHV2g4cm55c1ltYkUwdVhtcFg2SFRlcHhMQkpJUy1BSUE5WFF2Q21RajBIS2NpU2hjUngzVndRelNIRy1RS3pDLVl2dQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:06:11+00:00
-  - **摘要**：Dirty Dancing : Jennifer Grey ne supporte plus d'être questionnée à propos de Patrick Swayze CNews
-- **标题**：[Cyclisme : un coureur australien arrêté pour conduite en état d’ivresse - CNews](https://news.google.com/rss/articles/CBMitAFBVV95cUxPNzBoWVAxOHMzQTN6RlNOSmFkb0hzMkxYWDc3aEUxd2J6OUVwd21oQ2ZMTFViV3ZKeDE0VDRpN1ZZYnNIZEM2dnctb2NqWWlzMjdsR0FlMUh6NWt6UllBOENaU1ZQcXVBZlpOT25leUkyRHQxVHM4ZXlfbnNWWU1WRHVsbHRsZW1mSUhOX3J3MTFkbjJ0SlpQX1FTZUVOVTh6Unl6ckt5XzRtS3RjWkxjUHFJNVQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T14:30:22+00:00
-  - **摘要**：Cyclisme : un coureur australien arrêté pour conduite en état d’ivresse CNews
-- **标题**：[Titres-restaurant : leur utilisation au supermarché prolongée jusqu'à fin 2027 - CNews](https://news.google.com/rss/articles/CBMitAFBVV95cUxObDdFUUZOYkVJS2hpLTVUYUowRDNLMlJZZDVrSkZZWDRydV9lcW5wMmozckxlekdXdlV1RkVUcE5KbjZ4ZmIyUnNaOHR0V1JWdjZIMlFXS1NkeGtVa3hRd01EZF9OU1FnUDRBN1RKMXZTZkJkZy14NEN3S0NCR1ZtLWhsclBQUHpIM0RmZEFSTlVyVWM0YVgyaEhzWHdWT0J5WUNWY3lrcTJ1cHBIUFdxdzhfX20?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:22:39+00:00
-  - **摘要**：Titres-restaurant : leur utilisation au supermarché prolongée jusqu'à fin 2027 CNews
-- **标题**：[«Maman, j'ai raté l'avion» : le jour où Bill et Hillary Clinton ont failli oublier leur fille à Moscou - CNews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcG5ZbnJqb0QtRVRaTXgxN2NWTko2cnRlS3lieXhqVW1GYVM5eFg1OTNGNU9YZXd0TDFJaGVHWkZyQTctNGV0T3FVNnB4T25aVjZyNzZ1TU1uYTFETmw5dmFKRTJTclFSZnhsakpPQ2huN01aaE1SYmZsdFFqaDBxS0NJTzg0RTljc196N0Q3TWFxZmFzN1p4a2xsR2tUSXE2QTg0RTUyN2VwRi1EM3FvREhQSWxHbEJiY0tF?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:20:26+00:00
-  - **摘要**：«Maman, j'ai raté l'avion» : le jour où Bill et Hillary Clinton ont failli oublier leur fille à Moscou CNews
-- **标题**：[Chine : au moins cinq disparus après une explosion dans une usine chimique - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxOR05Sck1UQlk4X3UybXdSX1lWT1JLbzUybDhYcS1MYVF3a0pNa1BGQVF1b0ZmdzZVeExISHRGTFBGOU5FVlJZUTFkWWI4Y1dXYVdyRjk3cGM4LVV0a0JISU9lYmxwekxTaXNNUWI3VjBxdE5tNGtoLXhhZDBiQjZhc2d1WUhPUW15N2RXUUF2MHQtWFFpcE9QQk4zeU8xcVlHaDRDbnlHcXpLT1pLZFVWZW5TTUZlcGpnQkE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T08:50:11+00:00
-  - **摘要**：Chine : au moins cinq disparus après une explosion dans une usine chimique CNews
-- **标题**：[Météo : à quoi s'attendre pour la dernière semaine de l'année ? - CNews](https://news.google.com/rss/articles/CBMipAFBVV95cUxPeUF6WWFOcExkWThkNGNnUmlabDBjNFlWX1dyWkhlNWdUaDZSNFoxZ1hsQnhGaGJZS1Nmd1FhSHA4eUpRc1FSZTZ1eVFNT1ItcE92dzV2ZlNWUHJ0RFplX2ZnWHBwUi1zck9iR3pzdnE5Ni1IU3ZMUllGUElQTWd6a0VucndsZkxiRy1SdnFkM2Jac2tZZFNtbTcxaUpLdXF3dUVBZg?oc=5)
-  - **记者名**：未署名 | 2026-12-24T13:38:23+00:00
-  - **摘要**：Météo : à quoi s'attendre pour la dernière semaine de l'année ? CNews
-- **标题**：[Ukraine : Volodymyr Zelensky propose de prolonger la trêve de Noël jusqu'au 7 janvier - CNews](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcHdtb093UDE3Q1MwVTNsYkZqcmNmdXZ0UHhTakNOQ0NrU3NuTXhZbVA0TDg0T2N4Ul9wRUpxRS1iNm55Xzdsc3VpWXBLeHFmYjUxbVBMWnZ4VUlQZ3k2QUpMbEVNUmpxaUZ1bWJVYmJleHJSbTlGMjdnVnYzVGFJWkFOWW4weXR1VmtNOFdBMnVRcTZoT0g0OWJTNkdGUklnZEtQYXVuZTJuTTBYUG1VUGt5QjNIMzJ5UjZqUA?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:48:43+00:00
-  - **摘要**：Ukraine : Volodymyr Zelensky propose de prolonger la trêve de Noël jusqu'au 7 janvier CNews
-- **标题**：[L'Heure des Pros 2 (Émission du 24/12/2026) - CNews](https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXFIZXVFNUpYQzJpRXhORDZ1N3VFVGFuUFBRRHRqR0duRG53eXBQcDlHbHdpX0Y4RGtIOHlYQm5Gby1KVFRRalR6emxKWTdZM2JaZV96RHJRbW10Yk1Sa3dCalgySmRWZWtJSEw3ODVpRHp0S1djMWhwU1p1NVBOTm9FaEdfY3c0SzAzTGF5MUo?oc=5)
-  - **记者名**：未署名 | 2026-12-24T20:12:29+00:00
-  - **摘要**：L'Heure des Pros 2 (Émission du 24/12/2026) CNews
-- **标题**：[L'Heure des Pros (Émission du 24/12/2026) - CNews](https://news.google.com/rss/articles/CBMijgFBVV95cUxNY1QtbjVyOXo3c1JlaGlWanZtaWU5WGlZVVNoRFM5RTM0Sl95OUc1QjJtOWxiSm9jSFdrMnNqZ0NhckM2UnNZNjZhVTdPU1gwTEg4NTJoazNtMWhFaFB0MGhfeFZXTmdsTzRZZTUwUVQzdVNXd1hVT0RQa2ZVb3Zyb0REMlJrXzFLVlhNN1Fn?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:17:19+00:00
-  - **摘要**：L'Heure des Pros (Émission du 24/12/2026) CNews
-- **标题**：[MMA : une star de l’UFC confie avoir consulté un neurologue pour des «lésions cérébrales irréversibles» - CNews](https://news.google.com/rss/articles/CBMisAFBVV95cUxPd0hnSDQ4dkRDUmMyQnhjTnM1cFRILW84czR0b0dVNi1KTU1WUFRBOTRaMGxQRlBRUWhSOTN2OXp6WFVXalpFTW9IQ0JFeUhKY3lhaDdoaU9HdmhHeHBUUUhueGh3ZGJXSGhlc3ZaQ2phSktHUG1fLWdLMHhYQjFXYy1aaThjTTRxbGhFcnRDbjlCM2lvMl92V01raVc0RWtvTTJFcGY1Y3RkaE1MblB5bg?oc=5)
-  - **记者名**：未署名 | 2026-12-24T14:28:00+00:00
-  - **摘要**：MMA : une star de l’UFC confie avoir consulté un neurologue pour des «lésions cérébrales irréversibles» CNews
-- **标题**：[«La laïcité, ce n'est pas l'amnésie de ce que nous sommes et de notre héritage», appuie Georges Fenech - CNews](https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDlyaDRpd0RkZzhpWEU1a0xhTmZ2MTViOW1Na1hKc2FPWnlBSWVJeVFSTHR4a2xlZEFLdDJvVXZWRF83aDdPaXh3OERiU01pZnlXM0QwaXVPY0hCNV9xOC1KVWc3cDNFZUVBNHdzOE1mTExIcUpqZXYyMVBMZGpEbHJzN2k3bHdYdWc3T0dkSkc1MTF6V1NPRVc1ZmlZVVB3Nm94NlNpX1Q1SWVud0I2YUMtb04xZVRPVjIwTw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T09:01:00+00:00
-  - **摘要**：«La laïcité, ce n'est pas l'amnésie de ce que nous sommes et de notre héritage», appuie Georges Fenech CNews
-- **标题**：[L'accès au site de télépaiement des contraventions suspendu en raison d'une cyberattaque suspectée - CNews](https://news.google.com/rss/articles/CBMisgFBVV95cUxNcHRvRlZrazEyUDN5WG5heVFldnVJS3FXMGtkUWhmZkNvTklNOExEMTRxMXNwbnVmWVJJMk0ySUpEVkl4ZU1nRXIwNEFkcnBTNW8wUU1UX2ZhUHpod3E5eEEzaF8yLWVQMWx2MGNQcWtQTU80SUNHMDd5TkZZU0JmRl94dXNYeHhJVkxhbk5Rc2p3eXNNWkJtdmRCQmlvWExRMkpZTEtmTGxKYVlkQ1BHN05n?oc=5)
-  - **记者名**：未署名 | 2026-12-24T22:36:39+00:00
-  - **摘要**：L'accès au site de télépaiement des contraventions suspendu en raison d'une cyberattaque suspectée CNews
-- **标题**：[Noël 2026 : Flightradar24, Google, NORAD... voici comment suivre la tournée du Père Noël - CNews](https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDMxNUhGek9SWUtsM0ZUQU1XMTRoaEo4dDdYME94WjUxTloxeHpPSl8yRnVlWnZIRkNyVVJ0SjFqek5PRV9SSkYwU01XTGh5UTNSdkVRNTFUT2taTEJ1cS1vNWdRYmxxNlNhWXVuUjJZZ3htb0VmVmYyMUtLZUpURDg5V29taldkdDZsblB3Q0M3WG9lMW9rRjF3RGNBQzZYVmpXZ3BWMW4tZVEtNDJZTFczclVDNjBmR2RLcQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T15:38:29+00:00
-  - **摘要**：Noël 2026 : Flightradar24, Google, NORAD... voici comment suivre la tournée du Père Noël CNews
-- **标题**：[«Emily in Paris» : Lily Collins et Ashley Park ne seraient pas contre une suite malgré l'annonce de la fin de la série après l'ultime saison 6 - CNews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUzZ6ZFdxV3AtMDhKd2JXX3VEdU9rN3VhaXVReFZvcHlTVEU3OUFqXzVWRFU5aXUtLVdISmQya3hJZGtROVhJdHktZmtGTVI2MHc3SG9OOFlMLWxBRkZLZDVaSVB6U3h3aUdNZHo4QURra2dSUmpmeVBmemc0a2RGS09LMUNIWXljTkRBWUtZckpmZTFhRVFNMnVJU1NnOUh2X1h0aEJuUUlxUGRjYXFJR3JUQUhucXBBZnhV?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:17:46+00:00
-  - **摘要**：«Emily in Paris» : Lily Collins et Ashley Park ne seraient pas contre une suite malgré l'annonce de la fin de la série après l'ultime saison 6 CNews
-- **标题**：[«La France sans le christianisme, c'est comme un corps sans âme», assure l'abbé Matthieu Raffray - CNews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVnptVV9YWnZzWGkwRUJ3d2c3Q3I3VzVhVG1FMm1iZjlxRmM2WUpvRzZhMXlXdDQ0ZDJjeWpwd3FyZ0QtYXZtTm96VHloOG1zS3VTdWNSREtQSVBVMjhfbTVpLWpTcUM4MUtUTE1KczZ1Ty1MZE5kd0xUOVlvRjlSRV9nLXdIZEFLU0NIRmg0VnVyRk9DSUUzZUYxZkRkYUxWaGJiaG82cGxJSHFOTWZSczJEYm9VRHpHa2hR?oc=5)
-  - **记者名**：未署名 | 2026-12-24T09:14:11+00:00
-  - **摘要**：«La France sans le christianisme, c'est comme un corps sans âme», assure l'abbé Matthieu Raffray CNews
-- **标题**：[Taylor Sheridan a remboursé le cours de théâtre de Jennifer Lawrence à 17 ans pour une raison étonnante - CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZXJISmhHWFdpZVc5RXZvZXptUlE5Slp6b0ItZGdYX3N5MFY1aVFvNGRTTFZtSFh6Ymh3U2VCazJWWGY1VFoyaDZHOHBjVTVqcGlYNFdZSkRYOHgyaVJvNnNmWFhKa2o0XzRIWWtIX2hGck1yb2REcXRLWUFodkl2TEdtd0dVT0lpOGNWd0pZaU1MMlN3SG1LNXRpYnVmbW1mVE5MR3BEdWdXazhTaDNwQlpVS0x6N21G?oc=5)
-  - **记者名**：未署名 | 2026-12-24T16:27:09+00:00
-  - **摘要**：Taylor Sheridan a remboursé le cours de théâtre de Jennifer Lawrence à 17 ans pour une raison étonnante CNews
-- **标题**：[Face à l'info Le 18H30 (Émission du 24/12/2026) - CNews](https://news.google.com/rss/articles/CBMikwFBVV95cUxOcF9PaGQzWWR4Nl85NVJvZlExeWxKXzdva3NiUUJtYlVDOVJtOEZEc0lIb184RThGbFpsQUhOekphb1NtTmRlUWpHemRUa2RVd3VaS3VuMWg0OHZ4V3JPS2llN2NqbDU1NTd1Nm11SDMzZGlqNTdYR0dNUld4WkQ5YUZpQnBVaXJIWDVDU0h2TWtqUW8?oc=5)
-  - **记者名**：未署名 | 2026-12-24T18:06:07+00:00
-  - **摘要**：Face à l'info Le 18H30 (Émission du 24/12/2026) CNews
-- **标题**：[Édition de la Nuit (Émission du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMilgFBVV95cUxPWnZ1Y2FsNHlzal9EcG1FV1pKREktSkxOMlg0aHIxY1FGbkdObU9sejhlb29rckNWbXo3MFBBSEU0X0V0NHhUWGtuTEo1N0ZWbDRWYUFuVDJQa3NIOUtnZS1Gc2RKVGhpdnNsMjlxLUJhRGFDdUZ5MG1PWE1WN2xaY05fTDlNcER6eE9kMVNGaW54bkNoc1E?oc=5)
-  - **记者名**：未署名 | 2026-12-25T01:19:11+00:00
-  - **摘要**：Édition de la Nuit (Émission du 25/12/2026) CNews
-- **标题**：[Harry Potter : une série était-elle vraiment nécessaire ? Le réalisateur répond - CNews](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZEVpZGdVUnpzbUlRcFJ1MGhDejgybzBLSDI1RGZzb2lEZVpQOERQbzNvWklGdmFwdFB4YU4tMDlKakgtN3hnNHEzbHZ3V01KTE1XX2hvb0tNanI4WW1HaXdXREx3RDdGdHFnSkN5cVd4Uld6RDUyVkloZVdCU3ZhZGhCaU55S2x6Z2JxNzYzc0QtTllyamlrOUR6eXVCdVRMa2dmZ3RqUUI0RlBYQkszcHRDQkw0QQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T15:01:50+00:00
-  - **摘要**：Harry Potter : une série était-elle vraiment nécessaire ? Le réalisateur répond CNews
-- **标题**：[Face à l'Info (Émission du 24/12/2026) - CNews](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVmpoeWdqZzYyUGNlWG05ZFJYRFFKdVo3blIzR3poalVvRHEtMEdhQnpYOU82YTdNV2hIY01yTFFIdVIzaS0tUnNVaHpoaUlzMkJUQVpoYWUzSGRrOERhTUc1OXdrNWk1WExDOHVfVmpUMlRWWGI5TFV4RkpXLWJUdUc5ejZIRkk?oc=5)
-  - **记者名**：未署名 | 2026-12-24T19:11:36+00:00
-  - **摘要**：Face à l'Info (Émission du 24/12/2026) CNews
-- **标题**：[En quête d'esprit (Émission du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZmxBbEpENnJnRkNUVDZpX2xVVHVnUmZpYm9qYXZPalZhZ3BRV01FcGlUcFlJT2VPWDVYcENtbWx0UEdTV2dZby1VczJKMXNja1hHZXVuOEFWU2hJSS1MTUpZZHJrdTFqZUs0VVBDdHhabnFRNlh4MVRPTXNFa3hUbUtTbW9vb09jUFVRZW5RMUFWaDdGQ09R?oc=5)
-  - **记者名**：未署名 | 2026-12-25T01:17:24+00:00
+- **标题**：[Engin volant abattu en Finlande : ce que l'on sait - CNews](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaGIzZEZUbS1LZkR5cG9YUDRFcWdjcGhYZmdKNFZmcFhTcENxY0Y5VmktalR5LW5meURRaWdfUHhxSWducTFpb3pMelpTV241YmZzbzc0MkRxTHdOZi14bllOU3VJbm45RFlhTEROSk9RRVR2bHE4RU5fZzhTdm9ORGxWSXlkSTV2djlCOENYY2NWOFNFeWtGUQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T15:51:45+00:00
+  - **摘要**：Engin volant abattu en Finlande : ce que l'on sait CNews
+- **标题**：[Morbihan : une quarantenaire et un homme de 25 ans meurent emportés par les vagues sur une plage de Ploemeur - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxNZm1tc1FwUF9LTHlXaFZ1Y0gtV0RRSXZISFlxaDk4WTZfbHl3dGdvNnVWNDkxSzdvTHNaaFIzd1BxTTZUdkZ3Uk01RElESDRCbk5MVGpEVUR1bTRRU19sb0N3aXo4VjlBRl93ZVAxbktOVnZkZTdlX3ZrNkhVUVVjRkQ5bF9wZWtJMmZlWDk4anNaLUxlUVViTjREMVZQQ05HVlRJbUxubXJlWC0tRk02S3hMOWhzZWEwV1E?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:06:06+00:00
+  - **摘要**：Morbihan : une quarantenaire et un homme de 25 ans meurent emportés par les vagues sur une plage de Ploemeur CNews
+- **标题**：[Intelligence artificielle : des agents autonomes échappent au contrôle d'Anthropic - CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV3BxV2pNNTBVblF2ZEI1c3V4dWwyTVM2VVpCNHg0cXhkNEZXOGNwSFBKb0ZBYWh1Q3didDl2VzZXc0pObm16TnJXT3dndWhoYXRrc0N2U0owWENCYTQ4eXZtN1gyc3pXUDctYWt6SGwwRW5yZTVGeGdxakdqWEZTNV9mckl5QnNXem9WM20xVmhfWmoybm5GQTViNmNqTzI1SFlCUHp2TFYwVnhVMWZXUlpoOGtjYVdO?oc=5)
+  - **记者名**：未署名 | 2026-12-25T19:52:05+00:00
+  - **摘要**：Intelligence artificielle : des agents autonomes échappent au contrôle d'Anthropic CNews
+- **标题**：[Royaume-Uni : pourquoi la reine Camilla va-t-elle manquer l'office de Noël ? - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSDcyUHJHa1MwdlRWbE9iUFg0Z3N3WjlFckYyWmNXaURibDlNNFl4eVFQSi1IVUlYSm1yaHY3WUthcl9kampkMkF4OFR3RTE4TFROVmFtdkx1TndOX1BwU1J0OHFPU3A5U3JESjVrRW92Y0dZSFpBNmViXzY3N3AzbHJTcVdvTVpDMnlUZG5FSkYtWVJldmhadUZCOGRUUVVsTldKSmZhYk1KMWZPZE5KTWhZbElYbnF6eVE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T14:37:05+00:00
+  - **摘要**：Royaume-Uni : pourquoi la reine Camilla va-t-elle manquer l'office de Noël ? CNews
+- **标题**：[Teddy Riner : à Saint-Ouen, le candidat à la Présidentielle sépare deux hommes lors d'une bagarre en pleine rue (vidéo) - CNews](https://news.google.com/rss/articles/CBMivAFBVV95cUxQQk9CUGJ4UkV3a0F0NUV3SXAzUDJWOXlqVVByZ2lSVmZTY3V3WmM4bVhsSTM0eEdET2d2cVZIMzA3cXh6Um4yMkRNdExtU1JhTk9HZmFoWFBMczRaUWN3R1JyMUJIWHAwUk1xbTNGd3kzWndqX0h4NXAzQ1FwZnBJaEpIdFlSZHNRcmk5YXRGODNsOVZzbi1hOGp6YlRvcmYtQzk1SzlXcUtXbUdDQS02SFZ1S2V1OXVsQ3AwMQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T14:59:45+00:00
+  - **摘要**：Teddy Riner : à Saint-Ouen, le candidat à la Présidentielle sépare deux hommes lors d'une bagarre en pleine rue (vidéo) CNews
+- **标题**：[Bébés défenestrés à Pantin : le suspect présenté samedi à un juge d'instruction en vue de sa mise en examen - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdVlOYm0yNU9Fc2RyZVBRd0tLSk8zZXhFdmlKNzg5UlZaSUhhUWtYaFJ4OVBqZVNVX0lBdlNtYUlQLVNHR3JqLXhGVV9pY1JRT3dNb3BvaHk0eC1HcmNyY0VXZmFrUkd5engxV0c5dEdsSnU2c2FUek8zUEE4cEVzSnZEQWVsNU5MNlRMdWFQNHZpenJ0ell3Q2JWUU9IZjdsQWU1THZ6NlhrZVRkRHVPdlgwYW9PNnNRQ3c?oc=5)
+  - **记者名**：未署名 | 2026-12-25T20:20:02+00:00
+  - **摘要**：Bébés défenestrés à Pantin : le suspect présenté samedi à un juge d'instruction en vue de sa mise en examen CNews
+- **标题**：[Cuba : pourquoi Donald Trump envisage-t-il d'intervenir militairement sur l'île ? - CNews](https://news.google.com/rss/articles/CBMiswFBVV95cUxQUU50OG80QzBGNk43c2c3Vm9kaEpuWXhhSkJ4TlV3SHpORDdGLWVLNlMzY0cybkVMMjNtS2JseTR5cTZTb0lBYnNVQlprMTlldEdJT0NaS29wTDJzVW5kbTJfSHMyOFBDemtvaUw1bTQwYWN4NnBNS3dvNGJzamJZaU9EVlZXUVB3UlJVdk5mRjVTazFkV0M2Nm9ZZExKTjBEak5Tb25lU0poRVVBY1p4Q1ZDcw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T12:41:11+00:00
+  - **摘要**：Cuba : pourquoi Donald Trump envisage-t-il d'intervenir militairement sur l'île ? CNews
+- **标题**：[Hamza «La Douane» : 12ème arrestation pour l'adolescent de 14 ans qui avait été reçu à l'Élysée pour un stage - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxOc3hDSzhhaHpnemJkNkotZGV4X09nclEwbjI4WXN6ckgyN1M5RV9pWGhScU5LM2JJNFFCSG5yN2VnbkhVbGZSQkszR3V5NFJHWEZndzdSRDN6bUdpa0RlaC1Qb3hPNG5vLUFCdEc4RlFVckdlVTZobTBGVkU3ZXc0cjhXR21CeWRtcC1mYVRZSHJOUm9qdHlpNWxUalBLNjRKekVmRk1iS1BNcEtyWUpSeXN1SGM0VmhsOGc?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:21:00+00:00
+  - **摘要**：Hamza «La Douane» : 12ème arrestation pour l'adolescent de 14 ans qui avait été reçu à l'Élysée pour un stage CNews
+- **标题**：[Villejuif : un mort et un blessé dans une fusillade, trois individus recherchés - CNews](https://news.google.com/rss/articles/CBMitgFBVV95cUxNSC11MndqcURhbU5yTnJzb0M4Yzk1dGlOXzR2Vm9KMWZ2STh4NlI3S0k4WktYcG9CeW8xT2lieGtpSFFYVlh1V29HZnktcldTTlZkU19peDE1cUJIQkFpZ25waW5yOExPaEtUNm1TYUZfa2JqWEVWVlU3aTUwYndMWkcwbFpWTy1TUVpEbmoyM1VQNzAxX2NVVXlZTzJoQkVJRTZ2VnNVSXBGbmllQW9JLU9SR2UwZw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T14:48:01+00:00
+  - **摘要**：Villejuif : un mort et un blessé dans une fusillade, trois individus recherchés CNews
+- **标题**：[Noël 2026 : le roi Charles III rompt avec la tradition familiale britannique pour son discours - CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTVlJR1B3cmJxZDhqQ2tTS2N0VE40VXRnd0JDb3E1ejJZYXktWWdadHBSN2tITk1oVU0yVEJSQ3RzUVU1ODFsM0xEMF9FQ2JrOEdwbU1EWmh2VW40RkMxTUhqZjBkRmoyWWFxSng2aFRNTXBDOWFScnlMX1ZYeWt0TC12YVYwUXJCamFPR0JOMGRaY3BaWTNETkc5aGNGQW5NempCT2xUam9NclNvRmd2UEcwVm5ONm9i?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:44:00+00:00
+  - **摘要**：Noël 2026 : le roi Charles III rompt avec la tradition familiale britannique pour son discours CNews
+- **标题**：[Hamza «La Douane» : l’adolescent de 14 ans remis à un représentant légal après une activité interdite - CNews](https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmt6dHp4dGZIbmpPeFNVM2NJZGVkUFZYdUJRa2UwNWR5TXZmTFo5WEdVWU5NRFppVzBpd3h1Sjl1cWtVcVQ2RjljLTRWODlGLWU1NVhWMDVwYnUyMDlRZW8za3JxVFFiYzJpSXZoMks5aEVDSW5lNEcxVl9pc1M2NG9QcVdHV0hXczlHa2JvNGdua3NLUC1kNVducHA3SmVUYkVXanNvT0FDNnhidVMyTFhhNUo?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:21:00+00:00
+  - **摘要**：Hamza «La Douane» : l’adolescent de 14 ans remis à un représentant légal après une activité interdite CNews
+- **标题**：[Engin volant abattu en Finlande : l'UE dénonce une «provocation irresponsable» de la Russie - CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNFRLVEt6U3k0bmdaMnByYmhqWUo4bEhHLUNma2xRS0pIZ3djcnk1cnVET3kyVFU3UDRVOGdOSlRhWHBJRGp3ang4UEtwbW1YUjFJR2U0OGxLUkVWbm4yQ3JKRXlLWXdOamYyNzNtbVFzWGV6c3dZeU81TWstQ2Y4YVlnalBoYmFoMy1wMV9rS3hEblZyTTh2YzZ0M3ZLeTN4R2s0V1I4UG9FWC1WRjhLdnNmOThjR0ZQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T12:29:35+00:00
+  - **摘要**：Engin volant abattu en Finlande : l'UE dénonce une «provocation irresponsable» de la Russie CNews
+- **标题**：[Lille : condamné pour viols, un homme retrouvé après deux ans de cavale - CNews](https://news.google.com/rss/articles/CBMitgFBVV95cUxNUGtXVzhtYW5Ec2JNM29XakV6RFB2Tm5SaUhCelJiNng0SFAxZFJGZ0lVQ3VMQ2RGV0VBd3EwdkJkaHBpaGlpY0NYMmRINEdpM1cySzNWZm9vZWJWWmJ0U202ay1leWxSRmdrdnVzeUNCR0xpeGg5R2lfTjA4R2FmMjZlT0ZrMzdQWEd0TzZyOEx0ZjkyaHA2SU41SkVNSUZhV0NPS2pkNTNkTWlfcHd2NnI2cEsxdw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T16:19:23+00:00
+  - **摘要**：Lille : condamné pour viols, un homme retrouvé après deux ans de cavale CNews
+- **标题**：[Bas-Rhin : un homme interpellé pour un matricide présumé - CNews](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeTlaT2pTVDRzNENYYkczUUxCRW9HcEI3bzdKOUpobzdLQ3NUYWRNbXJaWHE2NV9wdUtFM21EZXhrdThoMkRqX21VQ29Ld3Bia0FBX2VwQjM4RU8xRXlpN2ZJd3ZEbkdDYThpckdKNlV2SXRkQ3kxVk1CeXp1aDBuUlJJempkMzAyVTd4YldlR0h0VUQ1YjlUYThadTNqMy1KSG9R?oc=5)
+  - **记者名**：未署名 | 2026-12-25T14:12:32+00:00
+  - **摘要**：Bas-Rhin : un homme interpellé pour un matricide présumé CNews
+- **标题**：[Tout savoir sur la Rasonque, ce traitement innovant contre le cancer du pancréas qui doit être disponible en France dès janvier - CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbi16QVV4TU43aGZHdlhrQy0xZlpSbE0zLTFoVzFTY0VDNXZhWlF0b2pxY21MR2xTR29wX0RBbTlhTWVLNEUycENIMjEwcjVBQkNQM1VScFRhVXg5TzJvVlVzdVJHRGVxdGkwYmswM2FLbU5BTmtYZU5LVkNpTnBVMmZuVXJsZTBhdUZLZElWVmlMSVdnUk4yb052clVpamNEMnhFNEJEQ25xeXRCcFJWRW9MTXVGTEE4?oc=5)
+  - **记者名**：未署名 | 2026-12-25T12:02:03+00:00
+  - **摘要**：Tout savoir sur la Rasonque, ce traitement innovant contre le cancer du pancréas qui doit être disponible en France dès janvier CNews
+- **标题**：[Bruce Willis : l’acteur ne parvient plus à prononcer sa réplique culte du film «Piège de cristal» - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxOT1NJNEhhbjRGMHVGVXF5QXQtdHJWYW9lcFE2aExSOVFKbm9VX0Z3TGc3SXJOckdKczNDc2hEUDl4QUJfblZWb3cyZ09qLXB5UDVkbVFpb1BRejJYUm5DemFzYkxwcEFPczJMTnEzSzlnSlJfMm1DYl9VWUo3UGt0SUlSSEgwdWZ2LVhXMERXendqcmV5Zl83V0RpZWoxMnZISWpiZEIwVzNIMDhxQng3SnFYbmpSdkZ6TEE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T11:57:55+00:00
+  - **摘要**：Bruce Willis : l’acteur ne parvient plus à prononcer sa réplique culte du film «Piège de cristal» CNews
+- **标题**：[Teddy Riner : à Saint-Ouen, le candidat à la Présidentielle joue les arbitres entre deux hommes en pleine rue - CNews](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTUlkNzZxck56ZXE1U1hvWEp3Z0ZvNE9NbTBma1paNHpyN2d6QUl3dzRtSERUMzlOMWl6cmViSnY2S2Q2X2hFamgyTHVmaG4wLXVWWVZSR1RFTWMtUkdON000SC1QcGw3bHNFaXQ3Y3JwQ3ZLQThFQkFud1RBNEN3YTlsVVlyT2dMV1EyY3R0WURRWHI2anBjek03bGR0ODR6VWVQVlAzSV9QdDR0OWZES2w4NE41U09ZckhxRA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T14:59:45+00:00
+  - **摘要**：Teddy Riner : à Saint-Ouen, le candidat à la Présidentielle joue les arbitres entre deux hommes en pleine rue CNews
+- **标题**：[Noël 2026 : qu'est-ce que la bénédiction «Urbi et Orbi», prononcée par le pape ? - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxQX1JfT1RXUmlwWDJwcWVkcU4xWmpaSnd6UXk0ek9Xci15ZXVmaW04VThiTlZxQWp0ekN1VUpCT1RUT1Jkdzh1emxScmdKblNVeXlXTWwyT1B1WE91dGcxdTBOOWhYZi05TTlDUkdXRF8zVDNsMmlvRjFMbHk5NGszald6QkNFcGdrWGNHUGpLbDE1NnAya1BNSmNXVjk5RTRULUlkRUVUN09pNHBQSVRzaUVEZkNtdXJ3OXc?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:02:00+00:00
+  - **摘要**：Noël 2026 : qu'est-ce que la bénédiction «Urbi et Orbi», prononcée par le pape ? CNews
+- **标题**：[Soudan, Gaza, Ukraine… Le pape Léon XIV prie pour la «fin des ténèbres» lors de sa bénédiction Urbi et Orbi - CNews](https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0RvMkktOGEtS2M2aEpEcEh5RU52MVNNenRPdzE2RE5ZWWRjLXhkVFR0VUcxZDJKRmNSLWFxR3huSi1jdFJ4RU03eFdUZmdwaW9LV1J2UjFMeVVwRndHWnhWcndrT3pTOGF4WEdKS2dDbGh1SXV0Q2tLaktoVENPLW5pZEFSRjYxSE9LZ0drSVZDR3JIZzdKeEVMaHVmM3luVGlfRGc1OWlDVF9JNDhyOG1iRQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T11:20:06+00:00
+  - **摘要**：Soudan, Gaza, Ukraine… Le pape Léon XIV prie pour la «fin des ténèbres» lors de sa bénédiction Urbi et Orbi CNews
+- **标题**：[Un nouveau pays rompt ses relations diplomatiques avec Cuba - CNews](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY2lsMEZ1WWZiTzZKVEx3WUJia1RwaVpKQi16WlVXNDQwNzl5aWM2Q2NMNHVNVkYwWjhRS3R2Z1RXQWJfN1dpdjg4YWxhMEFkdEZYVTNnMDVWUVROOTR2aUZSRk5wUE5vWTVyLUhHSmpoTFBVR2lxRDRHUTg5azVrbGNRc1JESlM3M3R3QjVrakZaejhtTnZrOXBMcHNjLTNwZHJKelVfNjI?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:06:15+00:00
+  - **摘要**：Un nouveau pays rompt ses relations diplomatiques avec Cuba CNews
+- **标题**：[Mort de Clint Eastwood : son fils Scott remercie les fans pour leur amour et leur soutien - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxONGd2ZFEyTmlqVmpCalFISzhxRkdKYWQzSi1YemJaNldzc1FlNkFHcGg4bU0yT2t6YUdEcmQzZEZlaDM3VHFuYjJOQ2sxVy1lRFFhZm5mTl9VeHR4RF9hS3IzZEt0dUtXTzhwT3lMR1Q0aEw4M215TFhsd3BQUEZzVTlHalVjTFV6UHJ2R3c3MW5PTG56blU2T3V6UE9jSmVfdkdSSVBDVDVrcHZOWmJ0VEdER3VSNWlzQUE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:21:33+00:00
+  - **摘要**：Mort de Clint Eastwood : son fils Scott remercie les fans pour leur amour et leur soutien CNews
+- **标题**：[MERS-Cov : la Chine publie les résultats d'analyses des trois cas identifiés sur son territoire - CNews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWRmTFpzRkVyYi1aREFpVWlYelRqQ3JvbmlTb0tQTUdGN0ROeHU5MllOUC1uQ1ExNjBoOHZXOFZGamxCZkU0ZE42RGhnQUhGNkdfY3hCNnN2NWNjZVhtejVmdVBmdi1DNkgzTHZ0LUh5V25KUUctTlJTZll2VF9HVG1LYUwyUm5KZWxfRFF4S1lUQlFDZnJCdlFiMWdLOVZ4V2ZiZ1RfM0xQcVVFSXBpM2VDWURQU3RyY2xv?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:17:12+00:00
+  - **摘要**：MERS-Cov : la Chine publie les résultats d'analyses des trois cas identifiés sur son territoire CNews
+- **标题**：[«Joyeux Noël», «Buon Natale»... : le pape Léon XIV adresse ses vœux dans plusieurs langues - CNews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbm1uaVJRNzJoWVdsYy1QcUtjNHNlMkRTa3QweVlNMnRkSWp4MFdUZVBSdTNxT0k2TzZVclowamJXRldaRWFYa3p6X0trY1lBQVBraUlHM2g1SHRRQU1GYURoT2NZMzJzX1lYTERVLUh5NTl1OHZDZXY1eEotMkliYkpXWVlJR2tOSnpqbHRJc1lWMXd0ODJuRGEtLV9hT1h3ZTZrZmxrWWdNczBFdERwQUx2VmhHaXlhdDA4?oc=5)
+  - **记者名**：未署名 | 2026-12-25T11:31:38+00:00
+  - **摘要**：«Joyeux Noël», «Buon Natale»... : le pape Léon XIV adresse ses vœux dans plusieurs langues CNews
+- **标题**：[La série de science-fiction «Dark Matter» n'aura pas de saison 3 - CNews](https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFMyMy1MOGtCWTJBQUtHLWxqM1Vra0N5Q1lxTVhGYnItV1cyZUFUQmUzM3k1WUozUjdpbVpmaFA4UXlxX1lGNEpxOWRvcXZwQkVtQ1BaNjltMmFJWUVqTnJVb1hOQkVJT2lSaEJBRy0wVlVyV3J0UVoyeDU2UzF3d181ZDg4SVljcXhHZWhyRFptaTA3NXBraVhPbGVGeE95bk1VbW1PQzlZaFZ1aGJNQ0pFZU9hQkU?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:26:38+00:00
+  - **摘要**：La série de science-fiction «Dark Matter» n'aura pas de saison 3 CNews
+- **标题**：[Japon : porté par une très forte hausse des dépenses militaires, le pays adopte un budget record - CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTFBtdC0xMGRGVGtRR1NXeEExTkZVN29WeEw3N1ZVQ0NidFlVd0NEQjQ1a05neTllVkdQd0RIendTVHhHMFFBZUhleDNBQ1lxVll0alRscE0ybzhNR3NGNXdyM1NLZzctZFVOY0tqQ1EwS3hXV1RlNTZPVlE2d1lndmprU2xwUmZKU0NBYTdUWlNlZkdVRXp4NV9BWGxyT080T0tTVFVKU0luNFlTQ3BYYmlhM0xtR1JP?oc=5)
+  - **记者名**：未署名 | 2026-12-25T06:49:00+00:00
+  - **摘要**：Japon : porté par une très forte hausse des dépenses militaires, le pays adopte un budget record CNews
+- **标题**：[Chevy Chase : la femme de l'acteur de 83 ans assure qu'il «profite grandement» de sa marijuana thérapeutique - CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZnp6ZEd2QUlMUklpOEt4YjZmcEpXNXhnQUZLNWZyY3FnMWxXZ2g2VGFSWk5aRWV0QmFiS1duSEo4VERTV1dYUjRLTmV5aGNFTEs1cUdUeGQ0eTRZTm1JUHFwa1U3N0c0Vm1Xd2lsRHhDS29CUXlSSWxxNV9nc1M4ckZMcDVIZGtFZU9acUtKV3JVUW8yLUlUdUo0b21rVWRya1RlMkZZSzh3MEZwTS1xNVhmY1phcEYw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:14:15+00:00
+  - **摘要**：Chevy Chase : la femme de l'acteur de 83 ans assure qu'il «profite grandement» de sa marijuana thérapeutique CNews
+- **标题**：[États-Unis : plus de 30 cm de neige, inondations… les Américains confrontés à de violentes intempéries (vidéos) - CNews](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNFFQOHhWSTZId25oQV9pZUktay1XaVU0aXA3QkhZd3p1cWtfSXJHQTZ0TGFnQ3lWVmtWWmQwZ2o3VC0wU1RDTDhUMUQ1bEt4U3htYzc5Tm11X240dXVVOGRRUHdHVDBpeVlfNHpmSkV6YXlpY19QNGNmdHB2dXFQUkZ0Vlhua052bDlFSWtZZWZ0VGZqcmJLSExVQjhPMVlzWlBmSmcxdWFMQWRNZzZRYldn?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:56:03+00:00
+  - **摘要**：États-Unis : plus de 30 cm de neige, inondations… les Américains confrontés à de violentes intempéries (vidéos) CNews
+- **标题**：[Harry Potter : les fans conquis par les premiers épisodes de la série - CNews](https://news.google.com/rss/articles/CBMitgFBVV95cUxPTXY2Sy01NnA2X1JrVXNneGoxV3MtN0tvaGdySXEyM2xwampMU0wxWlluQnhtUmsweGQ5MFNUbmthQnhtTk1zRk9VdVNfSDhHdm9wNUgzNlVoaWhIZkQ4SjhtaXc2R3pJekZZbDA1cnRHVE43ZENvWGlXRlZwbElTUmFOTmdZVDhiQ0xDN3NKenphQm81Zk1QTUxCaS1nelZKWjBzaFBzRVRzUmdjRTJHb0F3UGZiZw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:24:51+00:00
+  - **摘要**：Harry Potter : les fans conquis par les premiers épisodes de la série CNews
+- **标题**：[Vents violents : voici les 4 départements placés en vigilance jaune ce vendredi - CNews](https://news.google.com/rss/articles/CBMitwFBVV95cUxOWDFiSURHZkN4RHZ0NE51dG5peWo5bUExVmFEcnV2akpOXy1Xb2k0QTBLdUZEeDJydjg3TmZBdG9nY3dZVlpLUXg1YjFUWUY1TGdTMTlZbDZ6ZmVEU0k1V1ZWN2FMaEtVT0p0T3ZET0NVUE9wcTluUmNVZXNDN2VnUVJQTG8xVzgxZWx2YjI1YkxMYVNRQ2FlTGQ0bHRDTWJ1RWxFeGJfOEpyNG85WWVzcDl1R3hlRzA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:32:00+00:00
+  - **摘要**：Vents violents : voici les 4 départements placés en vigilance jaune ce vendredi CNews
+- **标题**：[«Squat asiatique» : quelle est cette posture qui améliore la mobilité articulaire, renforce les muscles et soulage votre dos ? - CNews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ1EzMGpkSkZoT1hyQkdraTc1VlMzRk9VdGVSZGg0WU4yLTFCQWhKWWxGMjVlYzk0WjVlNHFEa1lBa1psTHhnaUdZQVBfOGZGTkVDaWxkX1pLNlpJa3I0SGpRczFxWWZQMHZrRGtMel9IMHJDX1RveHpZYWw2b0NDbndQbFp2aWJQUlkxTUJPUXJFNTNIOFd2WTR1SWdaRklnQzl3OWhURDhQamFsb0g3WW1NeE8xcnJOZ3A4?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:35:35+00:00
+  - **摘要**：«Squat asiatique» : quelle est cette posture qui améliore la mobilité articulaire, renforce les muscles et soulage votre dos ? CNews
+- **标题**：[Bison Futé : à quoi s'attendre sur les routes ce week-end ? - CNews](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtfdE5aT1lrLUlick0yTGJ2WG1JajV6cWVudF9LUjR0QnpnOC04UUtxVThjazBqRy1hSWJSOEJFaWhtbnZkUDRvSmFjVE80NVRaMVZfU0Z6RVN0aTFpVkc1RW9iUElDcGg5dFhxLW5tbDBlWkdLVnNxUFNMNkhlLVFnWnpVNy1RQTFaYndDWTF5UjBraHZxYVVLeS1KeVJw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:11:00+00:00
+  - **摘要**：Bison Futé : à quoi s'attendre sur les routes ce week-end ? CNews
+- **标题**：[Présidentielle 2027 : le changement de calendrier pourrait-il avoir des conséquences sur les élections législatives ? - CNews](https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1BOekVoMlZoRTM5MVpRS1R2Nm5Yb2JBa3F2N0xjaC1yY1BkbUhtRmpZTUQwemR3LVhxN1MxY0tHeGNTeFQtb0tlZEw1c09KcllvNVpPVnhYX2NtYzRaOXJjSHZ6c1pKd09sUk1jVkVYZzRmT1VBMnotbk9GOWJDbXE1dmVjOWlMRnlVc1pmbU1nYXVhd0hkVllBelptYWRwSjJGaUVNZVRUS2Vl?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:20:42+00:00
+  - **摘要**：Présidentielle 2027 : le changement de calendrier pourrait-il avoir des conséquences sur les élections législatives ? CNews
+- **标题**：[Présidentielle 2027 : quels sont les cinq scores les plus faibles obtenus au premier tour sous la Ve République ? - CNews](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcUdTQmFRbFBpdjFQX0E1VU9yX0Z2SGV4Y25mOUdpOHFfRVBHR1ZxeTdVUHFDaXQ0VWFSamZjc0pDOWZDeUZyajN1dmJlcjAxRk5jWUhRbkVTeFdpWENQWUgzaThscVBJQVV0d3E4b1FYV3VOM2VxUGpTM2t6azJ2SWVCc0lBSmpuT3BVY25Gcnp4cFdLblo5dDVnSVphWmR5N2xPcU5UMW1QbGNMeWUzWUxZWQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:12:27+00:00
+  - **摘要**：Présidentielle 2027 : quels sont les cinq scores les plus faibles obtenus au premier tour sous la Ve République ? CNews
+- **标题**：[Cyberattaques : un système d'information du ministère de l'Intérieur ciblé par des «activités malveillantes» - CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZWdoTFVKN3p0SVV5NHBxeEc3cU5ZcFZpMkgxRTMtR1BnUDFZVEMxZkpPRk5WZE5xbVozZno3QzhCMGYxbFBVd3Z4aXBaczUzU1pQWHNiLS1yVDFQemZLQXVielhYZFFkS1g0YnoxcXRhb0dBLWV0dEZveWEwdE9vRFBaRVRYYmRpR0szUk1yNlhWaDM5dV9oN0Z1NXFVT0xMVDlxUzQwR3JNcVR6NEdtM1hIMktQYmZU?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:24:41+00:00
+  - **摘要**：Cyberattaques : un système d'information du ministère de l'Intérieur ciblé par des «activités malveillantes» CNews
+- **标题**：[Dans les «prochaines semaines» : Donald Trump décidera bientôt d'une éventuelle intervention militaire contre Cuba - CNews](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbnZNRm1HZ0tXSlQ5cTQybWFqdURUTUdrSFo1OGhIanlvRldYRzdJV0c4T3BaZHphbWhqN0QyR1dCZ2NSbXRPTVlUM2x3MWNuWW51MV9sazlmX0lhUVRYVGxkZHByNWFydXN5ajRuQ1RjWXNpV1c0WUUyMFU3TG5VZGlhY0RtM2NDXzNjRVJSaUZvMXRmMDBleFlXemVWZm9GMTAtUXFNXzhrZWxPSnFDZG9R?oc=5)
+  - **记者名**：未署名 | 2026-12-25T07:55:00+00:00
+  - **摘要**：Dans les «prochaines semaines» : Donald Trump décidera bientôt d'une éventuelle intervention militaire contre Cuba CNews
+- **标题**：[Face à l'IA, le roi Charles III appelle à ne pas laisser la technologie «éclipser» notre humanité - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQk9IWlRlcGtpUWhTV2R3UjJMY0FCM2xWVGUtSXl2cWtadkFzU0YtQVIwTk1kNjRLUFNNanhFdUhtdUVLWVNTb1JqWTF3TVhHNGxDNEoyLXY2elBwNmdxZUF4Wnl0RHo5WUpXS1RqeU5RZ05qUDMxN0puTEZmMkxXY0tlUDc5ZThqYlh6WnpzT3NiV2JhTGpTSkdIZkJSbDVYeEVWZzRqYy0tMEwwUnprMnlNekN3QWRXMlE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T21:44:00+00:00
+  - **摘要**：Face à l'IA, le roi Charles III appelle à ne pas laisser la technologie «éclipser» notre humanité CNews
+- **标题**：[L'Heure des Pros (Émission du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSDd0QlpCWmRYbWN2NmF1MmtYd0l3d1NDRFlYTmRrOW82dHpnaG1sbjJROUpxOGZCeHdIcU1QV3dlcnpPemVXZ19INjV4d19RcUtQN1VETkh1RnlnTkdBV29OYjZWVTNxZnVYV1hCLTJDV012YlhjNGVsOHFIUEF1Zl95ZTZoUDl1T1NUSmt3?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:00:28+00:00
+  - **摘要**：L'Heure des Pros (Émission du 25/12/2026) CNews
+- **标题**：[«La France est à bout de souffle à cause de procédures trop lourdes», déplore Valérie Paecht - CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbURLdlBoSWk3bWtpS3JoOVJkVlFfSUl0Q0ljUzB0ZnhrLWRoSWllUWRDTVlfZXdLb2o3SFdzY0hvR2lVRDU4d2pmZUV2OHVzTkhlSG53dHhBbUozbmJubEtLNDFQU2JzZVJmMjJtR2Q5UEMtMEd6Wm83bmRncC1oZ2pLQ01nVVhnMnpFX05Cck82YTQ0UW96emdKdElJTUtvWUl2T1A0T1FoUW1KZG9Ddi0zdmhCV0VC?oc=5)
+  - **记者名**：未署名 | 2026-12-25T08:30:16+00:00
+  - **摘要**：«La France est à bout de souffle à cause de procédures trop lourdes», déplore Valérie Paecht CNews
+- **标题**：[Bébés défenestrés à Pantin : «Les premiers éléments de l'enquête dessinent un scénario particulièrement glaçant», explique notre journaliste - CNews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDNfSGdSZ054X1JZNVJNSFVReEpwQkNENzZNMURGQVctaXZzMDJBREtSdGJVZl9iZ04tODVOSWoxVmVMRlBVcDRoMXJDLU1kZ3FhUUdfTk5RY1h4czhnZXo1NmNUaFcxdmlOc21RZHN1dDNWaG9YeHI4TjBzdXVRVUVOYVRpWGEzLXZVN3BkTm9FRWlQTGxycjNkd196V0lfWjNucExwWER3VXktMEZQTUY0T3YwXzdheHFn?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:57:00+00:00
+  - **摘要**：Bébés défenestrés à Pantin : «Les premiers éléments de l'enquête dessinent un scénario particulièrement glaçant», explique notre journaliste CNews
+- **标题**：[Noël 2026 : «J'ai une pensée pour tous ces policiers, gendarmes et militaires qui protègent nos lieux de culte», déclare Paul Sugy - CNews](https://news.google.com/rss/articles/CBMitgFBVV95cUxOcTgwZDQzcWR6MU9sUWhfcXMyVlk1QXd6cXdJTTJYVUpXXzVnbEQwNUl1YVlMTk9IbVB2S2pBUXVtVjdZY2FpQk9nN1VyRVl1cnMxdF9SckdiVHpKM0o0dDlXU1lCUXd1Yk13cmJXOVV1NzdpdGVzNm5BWnFVMGJ1bXphaUkxTDV6czgxZXQ0YU1Tc19tdmZfVGR3c3pGV2tzY2pnWHY0T0wxT1Ezc3lwQ1hOVzI1dw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T07:06:00+00:00
+  - **摘要**：Noël 2026 : «J'ai une pensée pour tous ces policiers, gendarmes et militaires qui protègent nos lieux de culte», déclare Paul Sugy CNews
+- **标题**：[«Emmanuel Macron et le président iranien se sont opposés dans un duel au sommet», relate Harold Hyman - CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa0RxbFR0RlY4QnNKSm1UVHBhTEF2R25aUkFPbk40NlpjdDVJdUtDUWRzN0tTb1I3T3lHd0pvNGJxaF9DOFFsanlKbmZfUHlRQ256R0E4OTBqZUVvajhmWXNYTHp2ZmNjMHhoXzFjV1Y4Nk5SSmVfMjNxREU2bXA1aEtLUjFoc0xLS3RobWNnMFMzel93VjUydG9YVVJxcWFxMFE3RDBReEg2aGpNRTdQemhpNjFRZnNM?oc=5)
+  - **记者名**：未署名 | 2026-12-25T06:30:00+00:00
+  - **摘要**：«Emmanuel Macron et le président iranien se sont opposés dans un duel au sommet», relate Harold Hyman CNews
+- **标题**：[Guy Savoy : L'Heure des Livres (Émission du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMingFBVV95cUxQUjh5Z21uRlBmd3lsR3BUT3NPN2ZCVnhrRTBYRm5HNFNuYjBxNEQwQzB0T2drdFhpQXQxbzlrcUdYUFRFRHh0SmZkNlBXU0Q1OXVnb2JYa2VILTgwaDFhSVFEYjdNTDNvSThwX29yZDZwV2ZiOWNiNWJBbV9sVlBCWHdoQzV5RG9JeHF3SEhRT1pMdEdJZ09PWFgzUEl1Zw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T22:50:47+00:00
+  - **摘要**：Guy Savoy : L'Heure des Livres (Émission du 25/12/2026) CNews
+- **标题**：[«Si l'IA dépasse notre propre intelligence, nous serons esclaves de cet outil», prévient Monseigneur Patrick Chauvet - CNews](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXhfYk1sYlhwMEZoakNLekZkclJqZ0p5allRZUJIdUJkZVB5VU1EQWh5NUxWMUMydUI1MDdUYm9rczc5cDZzeWttN2J1bmhBRnlrM0xMSl9XZXdIVFhmaURDV2lQR3IwSU5TOWFjOFFrSzBpVWhNUWM2QXMtRGZNOEZCWDdwaE45elRfU0tWZElGZWZMQXRTVEstZ1dzSXJaQllySDBOclF0VFZVNWozZkhrRQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T07:31:00+00:00
+  - **摘要**：«Si l'IA dépasse notre propre intelligence, nous serons esclaves de cet outil», prévient Monseigneur Patrick Chauvet CNews
+- **标题**：[«Le devoir de l'Eglise est de réconcilier les Français, nous ne pouvons pas nous haïr», martèle Monseigneur Patrick Chauvet - CNews](https://news.google.com/rss/articles/CBMitwFBVV95cUxQem9NbHVXZ0pWcXB1V0JjekZHY2h2bFlBOXdlNWswVzBlVDlLcXZUQkl6UG0wdHFpbVAzQkRUQTdqbEV0Ync3LXhhTDlOdEJUUXVRd2RVUnFMaVVEWFNER0prOXhSekFVdk5TcUt0Ylh4cUJpVjYyMXZSdEZjV2dCYlFZVjZUSzltNVFDMEd3LVQ5UGI0NjZvak9pMUVIWlNNdXZSZEl6OENLOTE2dFY5R0lPVWk1Uzg?oc=5)
+  - **记者名**：未署名 | 2026-12-25T07:28:00+00:00
+  - **摘要**：«Le devoir de l'Eglise est de réconcilier les Français, nous ne pouvons pas nous haïr», martèle Monseigneur Patrick Chauvet CNews
+- **标题**：[«La Chronique des Bridgerton» : on connaît enfin la date de sortie de la saison 5 - CNews](https://news.google.com/rss/articles/CBMitAFBVV95cUxNNnU5NHRuTzQxb2lScHVjWlFWTDFDaGIyRmp1Z2tXVy1CeTUzcms4YTM4d0tSNEFVSHF3NU80cGVJUnQ2VzEwSGY0MWxEa09jbWoxSUMwVWtPUkpyY2FRTzBRZXBSSkM2SjJ2aUZUOWlIR1lINDhKSFZsVTBlLUktbGx6V2g1YnI1VFBFUlJGUDZsU0xULS1pX0NSbjlBdGI2ZmY2ZUZybFRPcDdwRERpU01mWjQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T16:48:25+00:00
+  - **摘要**：«La Chronique des Bridgerton» : on connaît enfin la date de sortie de la saison 5 CNews
+- **标题**：[«Quand Jean-Luc Mélenchon veut transformer le repas de Noël en champ de bataille, Marine Le Pen joue l'apaisement», observe Yoann Usaï - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxOU3JHVnA1XzZRclQyV0c1N1dIdlUtSWYtYkN2NXdYN2VFOGp6aXRVeGNPakFrSGZ6WVJCLU9saVNzbkVwc0tLcnZ2a1NKTVgzN3F4RXdabU4xWlFpczJucmJrRjJHQjBEOWRmdy1RQ2oyNUE3MHpOTUI0QXZrSDA3YzFHMGJoZmhDdzRPT1FoWjZiMVd3ZUs2OGJCbUVKQ2dJT1lsVy0xbGJhalp3dmtkXzBod1Q3cElONWc?oc=5)
+  - **记者名**：未署名 | 2026-12-25T06:40:00+00:00
+  - **摘要**：«Quand Jean-Luc Mélenchon veut transformer le repas de Noël en champ de bataille, Marine Le Pen joue l'apaisement», observe Yoann Usaï CNews
+- **标题**：[Face à l'info Le 18H30 (Émission du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMikwFBVV95cUxOcnZnMnZBVkdCbExTRzljNXhPVW1MemZ1dTFjY1FOY2tpcFJrTXNwU2dodGtmaTJBR1ZQaDRkeUZrbE1kT0lOQURNRW9RM3V1b2VCV0RhOWs5QTQ2NnBuMTlzdUZuVG1xQTJjOEJxWEJsZU96WXR3TldBajh1ZEIyRHlOa2NKbU5ueDRvSTJNLXRFejQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T17:57:36+00:00
+  - **摘要**：Face à l'info Le 18H30 (Émission du 25/12/2026) CNews
+- **标题**：[Face à l'Info (Émission du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVVBiekd1cmFnb055QzdEWE90NTFxQmNKNTFILVJvWktCbFdkODkzZzRnN2hwcjJuM2l6WkllZVE2cHdvUTF4QzN6TE9uNUowYjlNQU9oemNVVUR3U3ZWOW9OWnR3N1VxZTBVYWpidkdDN1BYWTBHWVBPSVFQREF4LVVPcU9fZmc?oc=5)
+  - **记者名**：未署名 | 2026-12-25T19:08:17+00:00
+  - **摘要**：Face à l'Info (Émission du 25/12/2026) CNews
+- **标题**：[Guerre en Ukraine : le portrait d'un enfant gravement brûlé dans un bombardement russe élu photo de l’année par l’Unicef - CNews](https://news.google.com/rss/articles/CBMitgFBVV95cUxQNzd3RW1MY29nTi1EM0xSOHhLQVdVd253YjdKLWdwdmQycFFRc3l5YUZMMXJ6anMyZ0NmWmZEQVdQblNFQXVxRnZYUHZCTXFib1JLQjFZaDZlQzhvaHlieFBrbHhnUkN6UWpZU1NsV3lzU3d1RE5UaklPcTFVTXRscGttaXh1cmNUMklhX1NtYzJMX3BpZTZCZTFTZTFjTFZYVHppQ1U5d3NqbHVCcllOWm13STA5QQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T15:41:59+00:00
+  - **摘要**：Guerre en Ukraine : le portrait d'un enfant gravement brûlé dans un bombardement russe élu photo de l’année par l’Unicef CNews
+- **标题**：[Sainte-Soline: la préfecture autorise le remplissage de la mégabassine - CNews](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUjhYLXF1Q1BiWF9JemctTjI1WVA1TXRMOFBocnRmTDdtdmMyX1FSdS1xam5Zc3dCbzVEWjBLVWdzaS11WnNsZENxSndDTFF3ZGdTM1ZHQWYxdE9sR0tzQjZSRGppeTZDYXR5RGFzVVFpY0x6dzRtNm9tVkc2SnhBZUdYVFVEaU9QMW5WSkU3Ykw2V0RLbEFtTUItaWEtR1ZiZDY2dlUySlZ4dThrU1Jaekt6T0lEaHM?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:37:36+00:00
+  - **摘要**：Sainte-Soline: la préfecture autorise le remplissage de la mégabassine CNews
+- **标题**：[Future : le rappeur accusé d'agression sexuelle et de violences par la mère d'un de ses enfants - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1RPMDFEVXpKZlBOb3JRUm9lbmw0Z2FvS0lYR2MyeWNQcFpkTkQ0Z0pIeXRFa0RpQWhJYTdmT05JdHVTU1VETXpGM0psX050RjlzeGNhZVlrOTJoOU1ZOXU4TG5PUmI0T0phdlhhWVdOSTlzNE9NYU5qQktIbUR6cTdDdVlVWXJDSHpfRzZVY0h1OFl2RlNoM01lOC1TaFVmSDctT1RaYW43bWkwZzZpak5oUmZjWk9RTmc?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:29:00+00:00
+  - **摘要**：Future : le rappeur accusé d'agression sexuelle et de violences par la mère d'un de ses enfants CNews
+- **标题**：[La grande interview : Monseigneur Patrick Chauvet - CNews](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbDhMS3N0Z3RRcWJyZUdPWTNsSjd3eTJUZjRQckFoYXRURndwSmx4T0tPcUpKV2pjS0dOM0lfd0RIQi1UbWpIM215VWgzSGpteklXN3RVOHdZelRjUEZQeVQ1ampOWm14MjI5eV9QYTlvWDBvMjVzQjdGa3dIY3g4bndYbnZ6S29Qa0dXZTNuZUdJZ2trZ0RYZVkycDA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T08:03:14+00:00
+  - **摘要**：La grande interview : Monseigneur Patrick Chauvet CNews
+- **标题**：[L'Heure des Livres (Émission du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTnlCdTJLMTdQT1JmZHF5NzRidVZXdVhCZnNEOXdDYW9WUE9nanRFazZxbm1Za3pyUXVKZk9BMnRoLUdXWjJYbTQ4dDRkZGJzaEpoTy10UFRnYVpTRHB1MnZvLVkyRFdEeGVPYTZDQ0Z0WmxuemlNWG9CRVQzWmpGX01MSFdYR01LVXBaOWNiRzlYVnI3RUxiOVpB?oc=5)
+  - **记者名**：未署名 | 2026-12-25T23:39:37+00:00
+  - **摘要**：L'Heure des Livres (Émission du 25/12/2026) CNews
+- **标题**：[En quête d'esprit (Messe de la Nativité) - CNews](https://news.google.com/rss/articles/CBMijwFBVV95cUxOc0VuQW84LS1DRFRxOEdRTDlwZms0bndUNXZuX2hPdFBkLWdfUVNoM0FBZGNxb2RDVTdHWHg5eklCYXRDcGFXa1VDd09UZG02OXlEbGg1QWlWelhyazRVMWF5NDNNOVdlaG94YVFob2tNZEFVWGctTmR4WmhFRXUtV2hNSlc2WWptbHA2djVDMA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T11:42:29+00:00
+  - **摘要**：En quête d'esprit (Messe de la Nativité) CNews
+- **标题**：[En quête d'esprit (Émission du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWndILXR0VXRRdElOb01ZdmRtZU11ZzZSLUx5V0IwZ2hhXzRNVWdYU2ZXZW1yazhPMzViX0RNVldSNGNrUGJZZGJZVnVLandDQS1ZLWtBdlFYV2gxMml3Qmt2NFBDeDlYVjQyQ05FLUthbElzNVkxel9CRUhBUFI5M2FQMmRSaEZILVpOMUVHaw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T11:42:29+00:00
   - **摘要**：En quête d'esprit (Émission du 25/12/2026) CNews
-- **标题**：[Les avions les plus bruyants progressivement interdits à Paris-Charles-de-Gaulle d'ici à 2033 - CNews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNREFfT2xjUEUyYVRXZVJBaTlfcXFVSGlGUTRqZjRVSklweEltMjJJRkhQWVVoSy1pc1Y5dTJkYlhFREdvLU92RTBsMTNvd2RYR0FjWkZhcHZmOEJpZ1p3b0t6NHJTOGY2VmtGR0lOMTlodVlpYmFSQWQtSGNNQ2tUSXlmSWd1OWNwMHhaYndYeEJZdW9jd1lWbmJzb1YwUWRlSWd4QkRSVnVmRUJVcUd5WHBON1RDX0RI?oc=5)
-  - **记者名**：未署名 | 2026-12-24T13:33:19+00:00
-  - **摘要**：Les avions les plus bruyants progressivement interdits à Paris-Charles-de-Gaulle d'ici à 2033 CNews
-- **标题**：[Punchline (Émission du 24/12/2026) - CNews](https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ2htOFZrTmlBbVZscjRIS01oR1p4c284OTI4QzN0VG45TFlCY21nU21HNFozbnkycENXamhQTDRETHFPMlJKOUIxZEtoNlFWcXQxcWFyS0RCc0hsMzBrWDV1bDNHcGRYRmVGN3VrSU4zY0FaYy1iMG03ZGxEQVUtNnA5UXUxQQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T17:42:17+00:00
-  - **摘要**：Punchline (Émission du 24/12/2026) CNews
-- **标题**：[Météo (Bulletin du 24/12/2026) - CNews](https://news.google.com/rss/articles/CBMigAFBVV95cUxQamFLZzIwcDhZUHBnUVZHRk1NdmxvUkxjcXVKQklNdjh6elJLUFpTUGszdU5JTGVIdWpFdEdJdEQyaDlUenotQTFQeVhjSjEtTWtyMGNJNThSNTktbTJUdjBlV0U5SzM1a2ZRMTR1SjhfejhNbHJ6eVZST1dheEctbw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T16:00:00+00:00
-  - **摘要**：Météo (Bulletin du 24/12/2026) CNews
-- **标题**：[Joey Barton - CNews](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1NSi1qM29WUU16NHZSUTNKd1AxdUNGR0p4dEt4b21aYkZCdFoybHQwTkw0dUxHSkpWMFJldUVQWHpSU2pabEx6Y0VR?oc=5)
-  - **记者名**：未署名 | 2026-12-24T13:53:17+00:00
-  - **摘要**：Joey Barton CNews
-- **标题**：[100% Actu (Émission du 24/12/2026) - CNews](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLTVma0NxOFJ4V2xOSGRGeHotU0YxQWo0MW9mX1l4LWU1YWE3M2NySmZMUzRta21HUktOYWFOOUQxLXB5OU8xQl9uUi1wZk9RX0psaVpObDdRcFJiTTdiZEtEMkhQZm9BNGFjYzJkUXFoRUtVU1pkNndCaUY5dXRDV2I0dUs?oc=5)
-  - **记者名**：未署名 | 2026-12-24T16:00:04+00:00
-  - **摘要**：100% Actu (Émission du 24/12/2026) CNews
-- **标题**：[Noël 2026 : commerces, centres commerciaux… Quels magasins seront ouverts et fermés ce vendredi ? - CNews](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ0dXaXJiRVNmRTRnMUZRRXRuSHZmYy1NSDBSMUdUZ2hDQTUtb1NjakxYZ3NUQzA3LS1ScFRLY1ItWmU0R2hheW04ZzNZZW1SSHRJRERZd2dyZTlaOGlPWUZLZjZRMUw4YU03MUJrZkpUQklrSkE1SzZJNkpZdEgyZHNMQWFMcG9zdGhxSVNISy1LUzg3aS1PZU5uYjF5UGl2SlY0WkJyZy1fa3Nvcl9ERHJlc3AtbllzWFE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:37:14+00:00
-  - **摘要**：Noël 2026 : commerces, centres commerciaux… Quels magasins seront ouverts et fermés ce vendredi ? CNews
-- **标题**：[Quels équipements choisir pour débuter la course à pied ? - CNews](https://news.google.com/rss/articles/CBMiswFBVV95cUxNenlHVldLWFprOW5KUE5ISVVsb08zNHhObXp0dVBBTjg4R0pnZVdmOXhEVzVITW9GY1dCY3NxZmFmSVNrSWh0aHpGX0twelFGbmo0S0RoX0d5NjBaZHM2eFdLc21HeF9oVnRnWVZzNnRJMzdfWkZnOUNtX3lqdDFoSk41XzNCd2toYzFoXzJZd01tTEtacHhlLUNqTWRqQzFJLTdRcEI1OWh3YkpSczZYVGM0WQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:05:34+00:00
-  - **摘要**：Quels équipements choisir pour débuter la course à pied ? CNews
-- **标题**：[Météo (Bulletin du 24/12/2026) - CNews](https://news.google.com/rss/articles/CBMigAFBVV95cUxOcHlpSmVUYXJQMDZzV3NVMkpPV3Z4c0tqdnUxOUE2RmNrckJNbWQ3b19sR1JxUXhDREl1TjRDM3JyTURsV3dtVklQVUZhYzBPLTZuS2E1X1pPLXpMX1ZSQ3dzajMteE8xWUdfbDhHa29oaDhqdVVOdEdVa3RvV21FSQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T12:00:35+00:00
-  - **摘要**：Météo (Bulletin du 24/12/2026) CNews
-- **标题**：[Punchline (Émission du 24/12/2026) - CNews](https://news.google.com/rss/articles/CBMihwFBVV95cUxPUzFfREJFMkI4eTNyeFdpNHhLUVpzRWVHRE1Ea3dQN1FJVVV4Z0E0Z0JQaXlTWHhJdUdfV0JxcjM2bmVxV0ZUZGUwSWdnV2o1cWVhbzNzV0VTYUpqMDEtSm1ad3Q5bXBITklnQ0FTbzVGSnczTGRWYS1iRWdycm9UZEJSM09BQkU?oc=5)
-  - **记者名**：未署名 | 2026-12-24T18:27:49+00:00
-  - **摘要**：Punchline (Émission du 24/12/2026) CNews
-- **标题**：[Police - Justice : 24H en France (Émission du 24/12/2026) - CNews](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOURvUWtEM21pcWwyZEtlQlJ0YXdWUlo1T1BLaXVtZlZsMVduMUVlNFVDTk1LV0JPZWRLODVXbmItVkFwQlY1dkNrSEVGVWNNWnB0ZmZZQmpheFlLZGt6aWVpN1lULWtfcS0wdnlSX2YzbjZhUUpPM3hGTV95azNubnREUUpKRE96ejJoZERHTVhVS3RRbzRPVERIbVlUTGM?oc=5)
-  - **记者名**：未署名 | 2026-12-24T14:02:18+00:00
-  - **摘要**：Police - Justice : 24H en France (Émission du 24/12/2026) CNews
-- **标题**：[100% Frontières (Émission du 24/12/2026) - CNews](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcGxOUEZiczFPYmgzZURWZXBrX0hvR2RsN1kwSk5CMHMyM1lxMnZPdjItNHVkelkyNWhpRHJZX1lBeHI2cElZRnQzSjhZRUNBaEowMUQycHU2T3l5cWE3cG93aUNlNWdnSDUzU05YbHdJdGdKUGxGY09ad0FUMTBFYUhDSXNVdV84b01jdQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T12:16:29+00:00
-  - **摘要**：100% Frontières (Émission du 24/12/2026) CNews
+- **标题**：[Noël : la famille Kardashian-Jenner est fière d'utiliser des papiers cadeaux personnalisés - CNews](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWh1Ti0zd0JSa2EzTXJ0WkdYd3pCMFJadHhsTnliQmVTRktlN3lmS1BLODNjR2UyT2JJcEpqeUF5TlExZ25lUkt0T2N3eS0yb1VsN0VicU03VWNDU2tKZlBwcHRXWFZNM2k2VzVBMVFTdlY1b1lMdjhDQWk0LVM1Zlh3X0x0NXplRjFiMkRpWGRHT1ZPYmRKbERPdjFmamtuVlh4Mk5GeWdkNFIzY1kza1FR?oc=5)
+  - **记者名**：未署名 | 2026-12-25T06:15:00+00:00
+  - **摘要**：Noël : la famille Kardashian-Jenner est fière d'utiliser des papiers cadeaux personnalisés CNews
+- **标题**：[Basket : le programme TV complet du NBA Christmas Day - CNews](https://news.google.com/rss/articles/CBMingFBVV95cUxPbjdBU1hoUVZoeW9KYnFBMnBvZDlndDAzSmxyeEc2Wm91blBtcVN4RGNrZjI2UzVzRDJ5b0ttRGNYNmJFQlljbktmRFFTQ09MbWJQNDdRVGJXTXNxZmNNNTQ3WWVxYzVIczhJMkE4Z2hvNFVxUndtUWZxSWZ2MHgzOTB3LURCUU9TbDlQNVZxTzRKbVhja3Utemtia2RjZw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T06:11:53+00:00
+  - **摘要**：Basket : le programme TV complet du NBA Christmas Day CNews
+- **标题**：[Punchline Week-End (Émission du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMikgFBVV95cUxPS1NyYjlvNWdlV2ppcDRMNnlaNTRXcklhSmZ1UnY2MmtwYkRWZWdLNzE4WHhqNjZyUHZodHlzSFZ4ZlNEX2wwY0RFZHhkNXM1RUxTSTM3MU83TmRmX0lIdnNFcmZXR1c4T2dhdm9EUjBZN0N1aEpOakxUX3BVYzdfRklneVZQZU1YcERYb3VkXzQ0dw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T17:34:51+00:00
+  - **摘要**：Punchline Week-End (Émission du 25/12/2026) CNews
+- **标题**：[Météo (Bulletin du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmluSnIxSXFlbkRka096ajBNVVdfVFNQOTcwOUNKTUh1VHpfSloxY1BxUnZWRk12dEtzRHlMNjhiVXFCdVNkeVR6LTM5ajBTQm02aEltNzVra0xKazlVWHFBMFNubUFKRTBpWW1EZy1mb3dEWlFUbl9TSmJpTERyZA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T16:02:15+00:00
+  - **摘要**：Météo (Bulletin du 25/12/2026) CNews
+- **标题**：[100% Actu (Émission du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUlwZThoRkxaLU16M3R0UUI4MHp0b2ViQnhHOXlzb0REZlNBdVZmR0lyX2ZfYnBaRHVvR01NOFNxakNQX3d5NmwweDVfNUVyMERwa091UFNYN3hRWVFJTXNHTFp1S1Q5azNRTlZLWVQ0ZW5RcU5HYUlEek0zOW4wLU9Pd2U?oc=5)
+  - **记者名**：未署名 | 2026-12-25T16:14:15+00:00
+  - **摘要**：100% Actu (Émission du 25/12/2026) CNews
+- **标题**：[Hamza La Douane - CNews](https://news.google.com/rss/articles/CBMiTEFVX3lxTE14STJIcmpTQ0hsU0x4T29LUVR2eW9iZTktSjl4aW5icWRvbmpxU0RzVXJNZTBYYlRodVNuV2dMUUJpTzduVHZlRXVfc0s?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:37:29+00:00
+  - **摘要**：Hamza La Douane CNews
+- **标题**：[Voici les 5 jouets pour enfants les plus dangereux jamais commercialisés - CNews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFhXUThUOHYwODV3T2N5NVpJRUZaUHNXdEVqbnBHTkI5UGZYeFg1YmNseTNCX1c3YXdNTnJGVDZvU3JJWmlzRnpBdlNjMGJZeWh2d3ZkRmxfaEkxRTVhWWlPaS1UWWR1UVVMQ2xyYl9fQm1zSXA1U3hYWHBJbmdlYnp5UTMtcllCNjZMV2ZxYWMzYWp0REFGTWo5ejZMaUxzaVRaQllrSjlKZWtBM0VYUW42dWVPRUxEYUdr?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:05:29+00:00
+  - **摘要**：Voici les 5 jouets pour enfants les plus dangereux jamais commercialisés CNews
+- **标题**：[Météo (Bulletin du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ3pQNlczMXRDR2hKVTViN2ZKRWY4eUhkdlRsbVRJTDRYQ3ZmalEyZDdMMGF2YzlBTExmR2JfejZ3bmVENENBN1FtcDZidUZ5YlVaV1A5X3M0M0tweURTWjZNQy1QUnpMMV83MUJ2bEl3VDZsYjBtWFRjSWNLM2M0aQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T12:02:10+00:00
+  - **摘要**：Météo (Bulletin du 25/12/2026) CNews
+- **标题**：[Punchline Week-End (Émission du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGJZX2tLWnZKcnVTWF9JTXJSWXVjeVZWclpzMXFVQkJDb1FXa1NxZnBRcVBtX1BiNEFrZkN2NEU0N0s3LU9SazlLUVVSbkw5STdsOENkLVhYSHh6RDVrZE1nRDhDb1ltMlluYi10R09DOEVTSDRBYUNTM1FTVU40THVXODRKMklJM2VtalM0VXJ2Q1l6clE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T17:50:34+00:00
+  - **摘要**：Punchline Week-End (Émission du 25/12/2026) CNews
+- **标题**：[Police - Justice : 24H en France (Émission du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMinwFBVV95cUxNX3FNNU1MTkZtVDNxdUZfVzhscHNyTFF0UTJuY2lqOFdXWUM2My1Pb0lDbno5azRzdHRVb0YyWXlXQUlGOGYxTTJzXzdkOGYtTFhCNURyb0U2TFZkb2g5Y2daNXRJbkd3SE5RakZoUGt5SENjMFlMT2RwRHF1YXpKbnREdHk2V0FGbG5zZ3pUZEpaX1IyUnZqUUVSQWJUMnc?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:04:12+00:00
+  - **摘要**：Police - Justice : 24H en France (Émission du 25/12/2026) CNews
+- **标题**：[La Matinale (Émission du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVEUxSGNwUDh6cUpUZ21NTWRaV1VBRFdrOTFzUF93c1Z6LTh6N0FwMTMxNkpOcFRBcnl6VVZhR1BIQUFSWThXeDF2R1ZBdmVFWnJDdTNCWjlIRy1McWtDVWxRZWFuX3VuVC14U3J4QVZ6S3B6aEpKc0hKWndhbC1rU0tHSS15d0N4?oc=5)
+  - **记者名**：未署名 | 2026-12-25T08:10:11+00:00
+  - **摘要**：La Matinale (Émission du 25/12/2026) CNews
+- **标题**：[Police - Justice : 24H en France (Émission du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFZXX1duNHNRY09CdGx4T3lpWkZvU1BXejB3dXVoX1Z1aXI4ZWdZVFVfNmd3ZmFJVVhVclBFYjRXRzIyMlJRN3JnRVRMT3J6TnpVTWFxci0xS0hESUhmYVhTdFNQOGJhRHp3ZGJSalVmaTJJOEhqQ005bFRjRG4ta3lrTktXOFhKNWtJWGxlQ1NHUFdreUlrdGxYeXpBRmZYSkpSRDQ1aWR2QQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:57:30+00:00
+  - **摘要**：Police - Justice : 24H en France (Émission du 25/12/2026) CNews
+- **标题**：[Météo (Bulletin du 25/12/2026) - CNews](https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGJPa2hIUHhFYU02LUpyZ3lIVGgzOEo1U191eFBXS3JDNVRXS0cxcERKblQ2YUwzZDNvd2EwTVBZWlRBb2pzMWxJSmFxbC1uZjZyRmJqZEVsa0VEZXl3OUw3RUY3N0x4RGx1NlQyUThRWEVtRGZSanRIb3ZWc3RwNw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:01:53+00:00
+  - **摘要**：Météo (Bulletin du 25/12/2026) CNews
+- **标题**：[Jouets pour enfants - CNews](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UUlI3aHdtc1pEYTA4N1JjSXlGaE9TQ2lHZEN4Y3VhUkRvQi00cGF6Z2Z1TVRtdmlIRHNRY2pnSXFhUHJyTTZwMEJPM09VczdtS2c?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:32:25+00:00
+  - **摘要**：Jouets pour enfants CNews
+- **标题**：[La chronique internationale : «Financement du Hamas : 4 arrestations en Espagne» - CNews](https://news.google.com/rss/articles/CBMitgFBVV95cUxQZFlrYUd3dnVlcU9faUlMRlFqYkxxUXkxb2s0OGFnMjJiOXdZdC1QYTVuTHJ6bGpFd1hHWkQtLUV0VGtwNHZWeWxkYUlnaE5sR21GSTZkdEk4WWxFRDhVT1pKWW9OVEpoNjdBVEd1WVkwZlJGSkxZaHNfZG44LXQ5OUJlMVpJLXg5RVZSMy1XajhNS3FKVXRaMURmdzlra2ZYdmZXUU9oRzZVdjhQb0swRmlUWXRtUQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T06:39:30+00:00
+  - **摘要**：La chronique internationale : «Financement du Hamas : 4 arrestations en Espagne» CNews
+- **标题**：[La chronique internationale : «JD Vance veut rémunérer les parents au foyer» - CNews](https://news.google.com/rss/articles/CBMiswFBVV95cUxOM3JDb21FeDVKZjdqcDFZMGFLTXlLUzBINkxKX2NTNngtR0wxUXN4VmdHUno0N1lEN1Y1aEotQkZKQWdpTGxuTW5aOTZWTFIteURPUjNPOFRDdVVXSDRsNFZob1Y2d0ZrUHFMYVNobVVWQmVYRFJhOGpCX2N1RUxJbm95SVRqODhFRWl3R1dhTnZnb3NkR3J2T2E1cnJDcUhJRC0tcHFoRHQ1NWI5MGlsSC1OSQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T06:21:46+00:00
+  - **摘要**：La chronique internationale : «JD Vance veut rémunérer les parents au foyer» CNews
+- **标题**：[L'édito de Yoann Usaï : «Noël appartient à tous les Français» - CNews](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZl9mT0w3eW8zbEJXNWhTZjBBVE5zY202cXNwLXdqOHNJVVMzalk0LXB4XzZtRWN0MjZRdjBUYmdQRVk4NWhqZFNsTnVvM2tvS1dNUldzcm1XUWRHd2lTR1ZIcmtBLWtaY09EYmpiLS1BMlNhVXpQcW1reDZvb19kNDNrbllDYUxaVXN5UDZmUGZodE4wTzJTYkV6VnhVMTZrcEVRZGN3?oc=5)
+  - **记者名**：未署名 | 2026-12-25T06:18:30+00:00
+  - **摘要**：L'édito de Yoann Usaï : «Noël appartient à tous les Français» CNews
+- **标题**：[La chronique éco : «Le succès de l'Histoire en images virtuelles» - CNews](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGMzZ3JDUlpBSGF1ZUZNM3RJQWJReEtOU3ZyOGN5dWtRV28yLUdNNUdJSkoxOEJJTl80U2tKU1FJRkpZX05fTXRyUko3dVdHWW1BMkplQ1JGSGlmSzJYR0tJT1ptMV91c3ROMF9WY3hFVDJ4cVBDbUNwUDJ4cXR4QVhfeW5saUF3YXFBUjNOOGpCQk5XRlo2SVFNR1BBRHNzdmRyQWF6OUpCaGdUVHc?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:54:31+00:00
+  - **摘要**：La chronique éco : «Le succès de l'Histoire en images virtuelles» CNews
 
 ### Le Monde（世界报）（付费墙：仅报标题）
-- [La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »](https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html)
-- [Alain Cabantous, historien : « Des impératifs religieux d’hier aux injonctions sociétales aujourd’hui, Noël n’a jamais été une fête apaisée »](https://www.lemonde.fr/le-monde-des-religions/article/2026/12/24/alain-cabantous-historien-des-imperatifs-religieux-d-hier-aux-injonctions-societales-aujourd-hui-noel-n-a-jamais-ete-une-fete-apaisee_6825121_6038514.html)
-- [EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté](https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html)
-- [Agression raciste à Lisieux : un homme en détention provisoire, soupçonné d’avoir voulu percuter trois enfants noirs avec sa voiture](https://www.lemonde.fr/societe/article/2026/12/24/agression-raciste-a-lisieux-un-homme-en-detention-provisoire-soupconne-d-avoir-voulu-percuter-trois-enfants-noirs-avec-sa-voiture_6825093_3224.html)
-- [Au Maroc, le mariage des mineures persiste, tandis que la réforme du code de la famille se fait attendre](https://www.lemonde.fr/afrique/article/2026/12/24/au-maroc-le-mariage-des-mineures-persiste-tandis-que-la-reforme-du-code-de-la-famille-se-fait-attendre_6825111_3212.html)
-- [Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère »](https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html)
-- [Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba](https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html)
-- [En Polynésie, la dépression tropicale Zita a engendré des dégâts matériels sans faire de victime, ni de blessé](https://www.lemonde.fr/planete/article/2026/12/25/en-polynesie-la-depression-tropicale-zita-a-engendre-des-degats-materiels-sans-faire-de-victime-ni-de-blesse_6825130_3244.html)
-- [Bébés défenestrés à Pantin : l’une des jumelles est morte ; le suspect, ex-conjoint de la mère des deux enfants, placé en garde à vue](https://www.lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html)
-- [Violences sexuelles dans le périscolaire à Paris : un animateur poursuivi pour viol sur mineur remis en liberté sous bracelet électronique](https://www.lemonde.fr/societe/article/2026/12/24/violences-sexuelles-dans-le-periscolaire-a-paris-un-animateur-poursuivi-pour-viol-sur-mineur-remis-en-liberte-sous-bracelet-electronique_6825117_3224.html)
-- [Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir](https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html)
-- [ISS : la veille de Noël, deux astronautes sortent en urgence dans l’espace pour effectuer des réparations](https://www.lemonde.fr/sciences/article/2026/12/24/deux-astronautes-sortent-de-l-iss-pour-y-effectuer-des-reparations_6825110_1650684.html)
+- [Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens](https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html)
+- [Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : l’émancipation du judaïsme](https://www.lemonde.fr/le-monde-des-religions/article/2026/12/25/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-l-emancipation-du-judaisme_6825233_6038514.html)
+- [Les 70 ans de l’affaire Vincendon et Henry au mont Blanc, drame fondateur du secours professionnel en montagne](https://www.lemonde.fr/sport/article/2026/12/25/les-70-ans-de-l-affaire-vincendon-et-henry-au-mont-blanc-drame-fondateur-du-secours-professionnel-en-montagne_6825296_3242.html)
+- [Le rappeur Maes, soupçonné d’avoir commandité des assassinats, de nouveau interpellé au Maroc un mois après sa sortie de prison](https://www.lemonde.fr/societe/article/2026/12/25/le-rappeur-maes-soupconne-d-avoir-commandite-des-assassinats-de-nouveau-interpelle-au-maroc-un-mois-apres-sa-sortie-de-prison_6825295_3224.html)
+- [Un apéro avec l’humoriste Ana Godefroy : « Les artistes ont un problème avec la culture dite “populaire” »](https://www.lemonde.fr/m-perso/article/2026/12/25/un-apero-avec-l-humoriste-ana-godefroy-les-artistes-ont-un-probleme-avec-la-culture-dite-populaire_6825290_4497916.html)
+- [« Retour pour un meilleur futur » : l’étrange clip relayé par François Hollande où il apparaît comme le sauveur de la France](https://www.lemonde.fr/politique/article/2026/12/25/retour-pour-un-meilleur-futur-l-etrange-clip-relaye-par-francois-hollande-ou-il-apparait-comme-le-sauveur-de-la-france_6825268_823448.html)
+- [Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit](https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html)
+- [Etre correspondant à Jérusalem : « Un journaliste ne devrait pas ressentir cela »](https://www.lemonde.fr/m-le-mag/article/2026/12/25/etre-correspondant-a-jerusalem-un-journaliste-ne-devrait-pas-ressentir-cela_6825230_4500055.html)
+- [Le succès des lotos de Noël dans le Nord, un « loisir à peu de frais » au cours duquel on espère gagner pour améliorer le quotidien](https://www.lemonde.fr/politique/article/2026/12/25/le-succes-des-lotos-de-noel-dans-le-nord-un-loisir-a-peu-de-frais-au-cours-duquel-on-espere-gagner-pour-ameliorer-le-quotidien_6825278_823448.html)
+- [En Ecosse, le charme insolite des bureaux de poste immortalisé par le photographe Douglas Corrance](https://www.lemonde.fr/m-le-mag/article/2026/12/25/en-ecosse-le-charme-insolite-des-bureaux-de-poste-immortalise-par-le-photographe-douglas-corrance_6825291_4500055.html)
+- [Victor Wembanyama et les Spurs s’imposent pour leurs retrouvailles avec les Knicks en NBA](https://www.lemonde.fr/sport/article/2026/12/25/victor-wembanyama-et-les-spurs-s-imposent-pour-leurs-retrouvailles-avec-les-knicks-en-nba_6825306_3242.html)
+- [Aux Etats-Unis, neige, vent et pluies torrentielles perturbent les transports et les fêtes de fin d’année](https://www.lemonde.fr/international/article/2026/12/25/aux-etats-unis-neige-vent-et-pluies-torrentielles-perturbent-les-transports-et-les-fetes-de-fin-d-annee_6825270_3210.html)
+- [Un groupe irakien pro-Iran revendique une attaque menée jeudi au Koweït](https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html)
+- [Dans la presse américaine, cinquante ans de « party reporting »](https://www.lemonde.fr/m-styles/article/2026/12/25/dans-la-presse-americaine-cinquante-ans-de-party-reporting_6825299_4497319.html)
+- [Sur HBO Max, « Harry Potter » s’offre un retour aux sources](https://www.lemonde.fr/culture/article/2026/12/25/sur-hbo-max-harry-potter-s-offre-un-retour-aux-sources_6825283_3246.html)
+- [En Equateur, au moins dix-sept morts après des inondations et des glissements de terrain liés à El Niño](https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html)
+- [EN DIRECT, guerre en Ukraine : des explosions entendues à Kiev à peine une heure après la fin de la trêve de Noël](https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-des-explosions-entendues-a-kiev-a-peine-une-heure-apres-la-fin-de-la-treve-de-noel_6823647_3210.html)
+- [Tchad : plusieurs militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »](https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html)
+- [Pérou : le bilan de la coulée de boue, provoquée par des pluies liées à El Niño, s’alourdit à 73 morts](https://www.lemonde.fr/international/article/2026/12/25/perou-le-bilan-de-la-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino-s-alourdit-a-73-morts_6825303_3210.html)
+- [« Las Vegas en pleine Alsace ! » : le Royal Palace de Kirrwiller, quarante-six ans de cabaret et une volonté de rivaliser avec le Moulin-Rouge](https://www.lemonde.fr/culture/article/2026/12/25/las-vegas-en-pleine-alsace-le-royal-palace-de-kirrwiller-quarante-six-ans-de-cabaret-et-une-volonte-de-rivaliser-avec-le-moulin-rouge_6825241_3246.html)
+- [Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño](https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html)
+- [Au Pakistan, Al-Jazira n’a plus le droit de travailler après sa couverture d’une attaque](https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html)
+- [Au Nigeria, un mouvement de foule lors d’une distribution alimentaire fait 19 morts](https://www.lemonde.fr/afrique/article/2026/12/25/au-nigeria-un-mouvement-de-foule-lors-d-une-distribution-alimentaire-fait-19-morts_6825289_3212.html)
+- [Un ex-médecin condamné à 15 ans de prison pour viols retrouvé à Lille, après deux ans de cavale](https://www.lemonde.fr/societe/article/2026/12/25/un-ex-medecin-condamne-pour-viols-retrouve-a-lille-apres-deux-ans-de-cavale_6825287_3224.html)
+- [Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts](https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html)
+- [30 °C à Tel-Aviv, 25 °C à Jérusalem… en Israël, des records de chaleur enregistrés la semaine de Noël](https://www.lemonde.fr/climat/article/2026/12/25/30-c-a-tel-aviv-25-c-a-jerusalem-en-israel-des-records-de-chaleur-enregistres-la-semaine-de-noel_6825279_1652612.html)
+- [La télévision contrainte de se transformer pour éviter de disparaître](https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html)
+- [Etats-Unis : la Chine promet une riposte après les nouvelles restrictions sur les exportations de puces américaines](https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html)
+- [En Corée du Sud, le Parti démocrate au pouvoir fragilisé par une forte mobilisation étudiante](https://www.lemonde.fr/international/article/2026/12/25/en-coree-du-sud-le-parti-democrate-au-pouvoir-fragilise-par-une-forte-mobilisation-etudiante_6825272_3210.html)
+- [Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages](https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html)
+- [En Guadeloupe, un homme tué par des gendarmes lors du braquage d’un petit supermarché à Sainte-Rose](https://www.lemonde.fr/societe/article/2026/12/25/en-guadeloupe-un-homme-tue-par-des-gendarmes-lors-du-braquage-d-un-petit-supermarche-a-sainte-rose_6825267_3224.html)
+- [En Tunisie, la peine de Chawki Tabib, ex-président d’une instance anticorruption, réduite en appel à six ans de prison](https://www.lemonde.fr/afrique/article/2026/12/25/en-tunisie-la-peine-de-chawki-tabib-ex-president-d-une-instance-anticorruption-reduite-en-appel-a-six-ans-de-prison_6825266_3212.html)
+- [Derrière la disparition d’adolescents tunisiens durant un séjour linguistique à Londres, la piste d’une fuite organisée](https://www.lemonde.fr/afrique/article/2026/12/25/derriere-la-disparition-d-adolescents-tunisiens-durant-un-sejour-linguistique-a-londres-la-piste-d-une-fuite-organisee_6825263_3212.html)
+- [Agnès Maatoug, la juriste du parquet de Tulle qui fait progresser le traitement des maltraitances animales](https://www.lemonde.fr/planete/article/2026/12/25/agnes-maatoug-la-juriste-du-parquet-de-tulle-qui-fait-progresser-le-traitement-des-maltraitances-animales_6825265_3244.html)
+- [OTAN : sur la base de Norfolk, aux Etats-Unis, les alliés ont les yeux rivés sur les pays nordiques et l’Arctique](https://www.lemonde.fr/international/article/2026/12/25/otan-a-la-base-de-norfolk-aux-etats-unis-les-allies-ont-les-yeux-rives-sur-la-peninsule-russe-de-kola-et-le-groenland_6825264_3210.html)
+- [Détroit d’Ormuz : l’Iran dit avoir autorisé le passage de navires chinois, malgré le blocus américain](https://www.lemonde.fr/international/article/2026/12/25/l-iran-dit-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_6825262_3210.html)
+- [L’engin volant abattu mercredi en Finlande était « probablement » un missile russe transportant des explosifs, selon le président finlandais](https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html)
+- [Léon XIV dénonce, lors de sa bénédiction de Noël, « l’obscurité et le froid » dont souffrent les enfants en Ukraine, où « les victimes civiles sont de plus en plus nombreuses »](https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html)
+- [Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives](https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html)
+- [Dans l’est de la RDC, les rebelles mènent une nouvelle offensive d’ampleur vers Uvira, un an après leur départ de la ville](https://www.lemonde.fr/afrique/article/2026/12/25/dans-l-est-de-la-rdc-les-rebelles-menent-une-nouvelle-offensive-d-ampleur-vers-uvira-un-an-apres-leur-depart-de-la-ville_6825251_3212.html)
+- [Un tour du monde en images des célébrations de Noël](https://www.lemonde.fr/international/portfolio/2026/12/25/un-tour-du-monde-en-images-des-celebrations-de-noel_6825250_3210.html)
+- [L’impossible voyage en Corée du Nord d’Anne-Isabelle Tollet, qui prétend dans un livre avoir participé au marathon de Pyongyang](https://www.lemonde.fr/international/article/2026/12/25/l-impossible-voyage-en-coree-du-nord-d-anne-isabelle-tollet-qui-pretend-dans-un-livre-avoir-participe-au-marathon-de-pyongyang_6825247_3210.html)
+- [RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes](https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html)
+- [Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record](https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html)
+- [La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba](https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html)
+- [A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies](https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html)
 - [RDC : l’intensification des combats fait fuir soignants et patients dans le Sud-Kivu](https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html)
-- [Aux Etats-Unis, les fêtes de Noël perturbées par de fortes pluies, de la neige et du blizzard](https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html)
-- [Avec l’arrivée d’une franchise NBA, Las Vegas, naguère infréquentable, s’impose un peu plus comme le nouvel eldorado du sport américain](https://www.lemonde.fr/sport/article/2026/12/24/avec-l-arrivee-d-une-franchise-nba-las-vegas-naguere-infrequentable-s-impose-un-peu-plus-comme-le-nouvel-eldorado-du-sport-americain_6825102_3242.html)
-- [Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques](https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html)
-- [Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz](https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html)
-- [Les 32 meilleurs albums de 2026 : découvrez la playlist musique du « Monde »](https://www.lemonde.fr/culture/article/2026/12/24/les-32-meilleurs-albums-de-2026-decouvrez-la-playlist-musique-du-monde_6825106_3246.html)
-- [Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France](https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html)
-- [Sainte-Soline : la préfecture autorise le remplissage de la mégabassine contre des mesures de « compensation »](https://www.lemonde.fr/planete/article/2026/12/24/sainte-soline-la-prefecture-autorise-le-remplissage-de-la-megabassine-contre-des-mesures-de-compensation_6825109_3244.html)
-- [La dette française désormais détenue à 60 % par des investisseurs étrangers](https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html)
-- [Autorisation de survol, stationnement gratuit des traîneaux… Des maires prennent des arrêtés humoristiques pour réglementer la tournée du Père Noël](https://www.lemonde.fr/societe/article/2026/12/24/autorisation-de-survol-stationnement-gratuit-des-traineaux-des-maires-prennent-des-arretes-humoristiques-pour-reglementer-la-tournee-du-pere-noel_6825099_3224.html)
-- [Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France](https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html)
-- [Au Royaume-Uni, plusieurs étudiants et professeurs de Cambridge demandent la démission des deux principaux dirigeants de la prestigieuse université](https://www.lemonde.fr/international/article/2026/12/24/au-royaume-uni-plusieurs-etudiants-et-professeurs-de-cambridge-demandent-la-demission-des-deux-principaux-dirigeants-de-la-prestigieuse-universite_6825097_3210.html)
-- [Guinée-Bissau : grâce pour neuf condamnés, dont sept militaires impliqués dans le putsch manqué de 2022](https://www.lemonde.fr/afrique/article/2026/12/24/guinee-bissau-grace-pour-neuf-condamnes-dont-sept-militaires-impliques-dans-le-putsch-manque-de-2022_6825091_3212.html)
-- [Les avions les plus bruyants progressivement interdits à Paris - Charles-de-Gaulle d’ici à 2033](https://www.lemonde.fr/economie/article/2026/12/24/les-avions-les-plus-bruyants-progressivement-interdits-a-paris-charles-de-gaulle-d-ici-a-2033_6825090_3234.html)
-- [Grippe aviaire : plus aucun foyer en France, mais le risque reste « élevé »](https://www.lemonde.fr/planete/article/2026/12/24/grippe-aviaire-plus-aucun-foyer-en-france-mais-le-risque-reste-eleve_6825089_3244.html)
-- [Au Pakistan, un attentat-suicide fait au moins 27 morts dans le Nord-Est](https://www.lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html)
-- [Quatre patrons de club demandent au collège de Ligue 1 de réexaminer l’attribution des droits TV du championnat à BeIN Sports](https://www.lemonde.fr/sport/article/2026/12/24/quatre-patrons-de-clubs-demandent-au-college-de-ligue-1-de-reexaminer-l-attribution-des-droits-tv-du-championnat-a-bein-sports_6825078_3242.html)
-- [En Corée du Sud, bientôt des droits d’auteur pour des chansons créées avec l’IA](https://www.lemonde.fr/international/article/2026/12/24/en-coree-du-sud-bientot-des-droits-d-auteur-pour-des-chansons-creees-avec-l-ia_6825077_3210.html)
-- [Piratage de la commission de la carte de presse : l’homme suspecté d’avoir commis l’intrusion sera jugé, mais l’enquête se poursuit sur la diffusion des données volées](https://www.lemonde.fr/societe/article/2026/12/24/piratage-de-la-commission-de-la-carte-de-presse-l-homme-suspecte-du-piratage-sera-juge-mais-l-enquete-se-poursuit-sur-les-diffuseurs-des-donnees-volees_6825076_3224.html)
-- [Avant la présidentielle, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion](https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html)
-- [Titres-restaurant : la loi pérennisant leur utilisation dans les supermarchés promulguée](https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html)
-- [Trois associations LGBTQ+ déposent plainte contre Cyril Hanouna pour transphobie](https://www.lemonde.fr/societe/article/2026/12/24/trois-associations-lgbtq-deposent-plainte-contre-cyril-hanouna-pour-transphobie_6825066_3224.html)
-- [Au Liban, le Hezbollah annonce la suspension des manifestations pour Noël](https://www.lemonde.fr/international/article/2026/12/24/liban-le-hezbollah-annonce-la-suspension-des-manifestations-pour-noel_6825065_3210.html)
-- [En Polynésie, la dépression Zita s’affaiblit avant d’atteindre les îles du Vent, les restrictions maritimes sont prolongées](https://www.lemonde.fr/planete/article/2026/12/24/en-polynesie-la-depression-zita-attendue-pour-jeudi-soir-les-restrictions-maritimes-prolongees_6825062_3244.html)
-- [En Suède, des centristes font de la résistance contre la décision de leur parti de collaborer avec l’extrême droite](https://www.lemonde.fr/international/article/2026/12/24/en-suede-des-centristes-font-de-la-resistance-contre-la-decision-de-leur-parti-de-collaborer-avec-l-extreme-droite_6825061_3210.html)
 
 ### Le Figaro（费加罗报）（付费墙：仅报标题）
-- [Comment le pape Léon XIV va fêter Noël ? Son programme s’annonce plus chargé que ses prédécesseurs](https://www.lefigaro.fr/actualite-france/comment-le-pape-leon-xiv-va-feter-noel-son-programme-s-annonce-plus-charge-que-ses-predecesseurs-20261224)
-- [Le pape Léon XIV espère que «la paix de Noël» se répande sur toute la terre](https://www.lefigaro.fr/flash-actu/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repande-sur-toute-la-terre-20261224)
-- [Venue du pape Léon, renouveau spirituel, attachement à la culture chrétienne… Un nouvel élan pour l’Église en France](https://www.lefigaro.fr/actualite-france/pourquoi-l-identite-catholique-resurgit-en-france-20261223)
-- [Adrien Candiard : « Et si vouloir réussir sa vie était le meilleur moyen de la rater ? »](https://www.lefigaro.fr/vox/societe/adrien-candiard-et-si-vouloir-reussir-sa-vie-etait-le-meilleur-moyen-de-la-rater-20261224)
-- [Imitation de singe, menaces de mort, suspecté incarcéré… Ce que l’on sait de l’agression raciste d’enfants à Lisieux](https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224)
-- [«Macron, viens m’aider s’il te plaît» : recalé par l’Élysée, Hamza F., dit «la Douane», à nouveau arrêté par la police](https://www.lefigaro.fr/faits-divers/macron-viens-m-aider-s-il-te-plait-recale-par-l-elysee-hamza-f-dit-la-douane-a-nouveau-arrete-par-la-police-20261224)
+- [Missile russe intercepté en Finlande : l’Otan et l’Europe dénoncent, mais réagissent avec prudence](https://www.lefigaro.fr/international/missile-russe-intercepte-en-finlande-l-otan-et-l-europe-denoncent-mais-reagissent-avec-prudence-20261225)
+- [Un avion militaire russe soupçonné d’avoir violé l’espace aérien finlandais le soir de Noël, deux jours après un premier incident](https://www.lefigaro.fr/international/un-avion-militaire-russe-soupconne-d-avoir-viole-l-espace-aerien-finlandais-le-soir-de-noel-deux-jours-apres-un-premier-incident-20261225)
+- [Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l’Ukraine](https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225)
+- [«C’était l’âme du quartier» : à Paris, les derniers jours du BHV, naufragé de la rue de Rivoli](https://www.lefigaro.fr/societes/c-etait-l-ame-du-quartier-a-paris-les-derniers-jours-du-bhv-naufrage-de-la-rue-de-rivoli-20261225)
 - [Échappant au contrôle d’Anthropic, des millions d’IA bâtissent les inquiétantes fondations d’une «civilisation» non humaine](https://www.lefigaro.fr/secteur/high-tech/echappant-au-controle-d-anthropic-des-millions-d-ia-batissent-les-inquietantes-fondations-d-une-civilisation-non-humaine-20261224)
-- [Le BHV fermera définitivement ses portes le 27 décembre au soir](https://www.lefigaro.fr/societes/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-20261224)
-- [Le système de télépaiement des contraventions probablement victime d’une cyberattaque, l'accès au site suspendu](https://www.lefigaro.fr/secteur/high-tech/le-systeme-de-telepaiement-des-contraventions-probablement-victime-de-cyberattaque-l-acces-au-site-suspendu-20261224)
-- [Dans le Morbihan, deux personnes meurent après avoir été happées par une vague](https://www.lefigaro.fr/flash-actu/deux-personnes-meurent-noyees-pres-de-lorient-dans-le-morbihan-20261224)
-- [Intoxications alimentaires : les bons réflexes pour éviter les bactéries dans son assiette](https://sante.lefigaro.fr/mieux-etre/nutrition-aliments/intoxications-alimentaires-les-bons-reflexes-pour-eviter-les-bacteries-dans-son-assiette-20261224)
-- [Cancer du pancréas : Emmanuel Macron annonce un accord pour «un accès accéléré» au nouveau traitement Rasonque en France](https://sante.lefigaro.fr/cancer-du-pancreas-le-gouvernement-accentue-sa-pression-sur-le-laboratoire-du-rasonque-pour-un-acces-precoce-a-son-traitement-20261224)
-- [«Il y a le gendre qu’on adore...et l’autre» : l’inavouable préférence des beaux-parents](https://madame.lefigaro.fr/bien-etre/psycho/il-y-a-le-gendre-qu-on-adore-et-l-autre-l-inavouable-preference-des-beaux-parents-20260613)
-- [«Je ne suis pas votre élève» : à Saint-Denis, Bally Bagayoko chahuté par Révolution Permanente et le PS en conseil municipal](https://www.lefigaro.fr/flash-actu/je-ne-suis-pas-votre-eleve-a-saint-denis-bally-bagayoko-chahute-par-revolution-permanente-et-le-ps-en-conseil-municipal-20261224)
+- [Bébés défenestrés à Pantin : le suspect, qui conteste les faits, présenté samedi à un juge en vue de sa mise en examen](https://www.lefigaro.fr/faits-divers/bebes-defenestres-a-pantin-le-suspect-qui-conteste-les-faits-presente-samedi-a-un-juge-en-vue-de-sa-mise-en-examen-20261225)
+- [« Un survivant du milieu traditionnel marseillais » : Raymond Mihière, dit « Le Chinois », ancien voyou rattrapé par ses démons](https://www.lefigaro.fr/marseille/un-survivant-du-milieu-traditionnel-marseillais-raymond-mihiere-dit-le-chinois-ancien-voyou-rattrape-par-ses-demons-20261225)
+- [Eure : un garçon de six ans et sa mère grièvement blessés après avoir été percutés successivement par deux trains](https://www.lefigaro.fr/faits-divers/eure-un-garcon-de-six-ans-et-sa-mere-grievement-blesses-apres-avoir-ete-percutes-successivement-par-deux-trains-20261225)
+- [Dette, déficit : Bercy missionne quatre économistes pour sortir la France du piège budgétaire](https://www.lefigaro.fr/economie/dette-deficit-bercy-missionne-quatre-economistes-pour-sortir-la-france-du-piege-budgetaire-20261225)
+- [Val-de-Marne : une fusillade éclate en pleine rue à Villejuif, un mort et un blessé](https://www.lefigaro.fr/faits-divers/val-de-marne-une-fusillade-eclate-en-pleine-rue-a-villejuif-un-mort-et-un-blesse-20261225)
+- [«C’est bon les gars ?» : Teddy Riner s’interpose en pleine rue à Saint-Ouen pour stopper une bagarre](https://www.lefigaro.fr/elections/presidentielles/c-est-bon-les-gars-teddy-riner-s-interpose-en-pleine-rue-a-saint-ouen-pour-stopper-une-bagarre-20261225)
+- [«Pourquoi moi ?» : quatre enfants ukrainiens survivants de frappes aériennes russes racontent leurs histoires](https://www.lefigaro.fr/international/pourquoi-moi-quatre-enfants-ukrainiens-survivants-de-frappes-aeriennes-russes-racontent-leurs-histoires-20261225)
+- [Neige, soleil et stations pleines : un Nouvel An au ski «comme on n’en avait pas vu depuis longtemps»](https://www.lefigaro.fr/voyages/neige-soleil-et-stations-pleines-un-nouvel-an-au-ski-comme-on-n-en-avait-pas-vu-depuis-longtemps-20261225)
 
 ### L'Express（快报）（付费墙：仅报标题）
-- [Thomas Andrillon, neuroscientifique : "Nous pensons souvent à rien, et nous ne nous en rendons même pas compte" - L'Express](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeVR2OFNwNWtpS1J4VUhvUFYxYjhpU0V4Z2dCYmI1TEZoTWZkQWlBTllNZlhndzBBWmdET0dEYUplOU91MmhXY3NBYkt6Wi1URW1teE40dTFNRnhydjA4QUlrY1JJM29fMHVyUG8zczc1OWx3S2JWckVsRk4ybVJHNXFfdERMZzFKX2FWdzd1ajFhSHJydzFjSWdfQ2pOLTlURk9meXhoUkRXdy1fcUZZTDFxTzlHOW5jaEhsbkp4QlZpSUZ0d3VDX0Y4RWpoQzZtb3dRSkV0ZG9oakVFTE0wQi1uODZ0Z0xfMHFZaWFZUElBQk5vR1NVcA?oc=5)
-- [Grèce : le "Predatorgate", ce scandale d'espionnage qui embarrasse le Premier ministre - L'Express](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWE9kVUc2VFJwOUllN3ZSUTNpMi04LTFxeXNjRGlsU3pSYzcxMzFlU3U5ckNfclVjU255cl95SmRramJpMHozVHl1S3pZSVVLVmp3UmxSOGRhV1k2SXdhRUduU2JGVDVTamxwbzZnM2M4MDllcTd5WnJpVmVleDdER1h0NXhURlFyUUJiX1V6S0FWR0VVVzE0MFRRU2E5NElqUnJlNEt3dktuM0RzS0I5T2R6MUI1VGVncEliZW95UFVkSWRLTUxsenk1akNzd0toMUNjS1l3Z3VQUFMzYTg5LQ?oc=5)
-- ["On n'a jamais vu un tel niveau de cybermenace en France" : l'alerte de Johanna Brousse, la magistrate qui traque les hackers - L'Express](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYUxVcHZzZVFoOTZ4cUVtMzJSVmJIUzNGc0EwQTFENzBhTkktVnROeHhxdHVMQXN1WEZHcW14RUxqbGNLN19UTzVOQlFaTHZzQnJ0clBYek5qbUEwMGVfYkptelRUT3Bkd09iT0RrYXR2RmpOYURhcV91elBLMWF2eWt1NzNrZ2FwUEp5R0ZYZ0lDWjkxRThYbHRqbF82Q29TT0dEd044dVhFUGZyNC1rcGtkMGIyVjVDSUxWTTdXeGZLSnhtdFBaaHNvOGJncG5JbnBXWFM1TjhrMlRtdzBUb1JZdU5kcEIwLW8yamU3eVVERWs1cWF2NmNEbEdkWmM?oc=5)
-- [Guerre en Ukraine : Kiev et Moscou observent un fragile cessez-le-feu pour Noël - L'Express](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWndweFFtWTJ5UlBCeVJianR4SmFNWk1OdzgzN3k4RUV4aktwWEZhbE1zd2RpUkNqYk1meFVRQlo1b3p4ZGJCUnVXRHFvQUVJTGhmSGZUWUNDOHkyb3g2OWwyVWdXWVgxNlo3cnl5em1rcXF6NXVzODE3cmN1TE1oTlU0Y0l1a3R2N2NFV3o3bThtZEFmVmhqN0JCOEtDNlk1ZV95R3NCbjhUdlNBWTczUFgxdUtab0tDSmFEczVPU3BtNEtPNzUzMkFabTlzXzR4WUo5ZzVWa1Rudw?oc=5)
-- [Ukraine : Valeri Zaloujny avance ses pions face à Volodymyr Zelensky - L'Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxNRkFRQng1VUlJRWFVZ3NFa0kycUdnaG5TTGRidnNiSWZ4RURVQzdGTE4yeXVTRGdSaGh2UGNBdnF6U0NQQmEwZ0xFM2pzckxwSi1lS1F1ckJFaU9lOFE3SWlRVmF2d3N0OXZpelBQOWhFZHhpNmZUM04zS2FjOEhDSnRRNUhobF93Zy1DNWR1b09UNXVoSGo5MDJRVi1OMGRfVDRCdUZLM2hPVWhCTXNpQ0ljeTJvQ09oOExkRUZIU041Q29FdzA1RHpBNA?oc=5)
-- [Guerre en Ukraine : Dzhamaldin Pashaev, le milliardaire russe au cœur des livraisons d'armes iraniennes - L'Express](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRzZ6YVJxOWF1NjgtcDJ5NVBwYW1ZMXQ1Nm1YcUhOWTA5UUZrNS1wMC1nS3NPelRFdHdRcG1jMU9YbllUTDFZaXIzYkFrZ0RtNTRZQnIyNzFxZlZnb2M5LWJ3Y1piVTc4RzJQQU9uNE9yUUVTeTJzU01YNlRGM25LSWxvQzhva0Z6ZjNvRDdFODRmcXVUeld5UFpodUNDRU1iSXlSSFRMLUVDZy10c1JCUE84VDFHOXB5OFBKNnF1WUdpYnlqQi1CTXpKSDBvWGZlMDJJOHNSX3BFTXpkWXFDcXY0dkZQRXV2c3NaQzJTOA?oc=5)
-- [Manifestations au Liban : le Hezbollah intensifie la pression sur le gouvernement - L'Express](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaS1Vak1XaFZmWExGa21xMzkxUDFXSHZneXp2MkZ4aXNmUkduakttSjJVQmczU1R5SWFxdnV0Nmd0SG5wUTdJTFA4MWlGbmxYV1ZKeEVzbjlmU3hqVlBCRENXeUdubzF6UFJrMEtLUVRpeUx3aV9FM3I5QWZfZEpJa0dOUlhiNUNrdUVQQUpFZVpNbHM5ZUVNRUhNOE1faXl1ZndJVGt5LVdlcGdPYW5aVHQteUlwa2t2M25ZOVVqdk5WaEVlWmV3NmNWdl9iZzJfUGc2TmlDX3kwUTN5dTNHM2ZydFVDSTFqbjgwYXVn?oc=5)
-- [Les grands vins de Bordeaux, ce trésor que la France n'a pas laissé filer - L'Express](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQV29wUnlfMUZhay03OWJVNlY4aXlpdkE5bThMczhYT1VlS0xhbkZVQ0xPelpXUTdNbHg5X2x3NFZRZ3ZoQUloTkVfLWlNbGlmS0xtdk9EVjV0QlpSalBZVGVaNG14X1p5d1pVUjQ4b2YzUUgwR3pFbFhTekdzcHcwUG8wN0hfLUE1UDVoN2Q3YUIzYTQ1NGVWUElzUWhzUk95WURsbE5LQUtYOE5MQ3NrbnFNZWdlWDdadW1SZ0dnb1VhU0VRWlR6LWMxOE93bW5qTGtLcWdFN1RqQ2Ru?oc=5)
-- ["Hunger Games", "Thelma et Louise", "Wall-E" : quand LFI vante des films libéraux pour Noël - L'Express](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcTZQNE4ybzFzbkxYUXhic1RJUmU2SkVKSm5kZzVKYlAwQ25Sa1ZrX2V6MkdoYlJBRWh5ZFBVdWpHQ28ydFZpUndudUktV0phd1hXT2JiM21EejZUTVNkTWJiTGtrY3F3MUZCbGNKSEI0RWR4eDQ3RFpHUWowQjBhaTFFbzJiRmVKaWJkeVlualZBaUxfWHhzNlRac2dCcmZPTTZxbGhXOGpOYW5ZdVRTeEtSWnFHc0tMdGxUeVBIVVV5MnJxSXlodFVXa0IzcGc0UXJCenRIWGJLSzFYemhxZE1RUQ?oc=5)
-- [Pour une remise à plat du système d'imposition français : les propositions du spécialiste du droit fiscal Frédéric Douet - L'Express](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcm5UQXptM05vTWRWVTdfel9QaU1rS3FtMzVwWFVMUVhfVU42QzJZSEREVGhRaV9Kd3RqUW1WWkVYMHdOaG1pTjQ2ZUNYRk1OdE5TejNrN2dqMzd5UnROV3ZCV1ZsbXlHMWlqVXRQMDlQalkzQzQxcTZoYUhsRHhsOF9GMFdoUXUwWFRndGFsdGxieHh3T29MbVRlYUt3enF6NFM4SmM4MDl0ZlduSzZmcW9hVDhLam1ubGtfWld0aS14RTM5YVhxZHpOMGl5dDl0ZG4zZmxLWnFIM3k3NjV0VkxSXzVyaEhZTWNRVUR1Qk00SDBFbFBZRUdQamhDZG1saC1qckZtcEE?oc=5)
-- [- L'Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDNxSElMSFZOVFdnTFYyX0Q5MW5hZW1qVFoxQ015NG5Wa05IdHRsWU1uM3VjZ01mUk01MWdPNEphUU1FVGtsY3Jzc2NhblFpTnhQMmh1clE1Zl92RTZPSmFtdDFiS25ZRDRQMDdnTUw5cE5rb285UG5hWDA1aUE5U0ltYkVmc0pQdW9ReWlleFNoRl8t?oc=5)
+- [2026, l’année où l'IA a bouleversé les mathématiques : trois médaillés Fields partagent leur vertige - L'Express](https://news.google.com/rss/articles/CBMigAJBVV95cUxNTk10Y3Q4d1QwVnM3OWJRRVpsWVppQmtraDZiLUpETld3TU5seE4wWDFlV0dNX1FYOVVfRlQ2cWRZNk5zeUJnbW1nS1FhVjVqd3hXbDM1N3NUR1NNNzAtQXR2Z3NtazFJcXkwOGVQUXhPV003VGRkQ1ROLXB1NkRXUGJETGZwTWJNZkFrYUtQYkF6bFB3bTg4TmFTYVBXTU1qTktxY0xIZU1NSl9ET3N5ek5OQlpsaUdyMENlaHZkQ3ZDc1l0SndDLWN4eHUtd21MYXVvSklEd2xScTZSZTdUaW83c3dBTnlUdWdwMUU5Qlc0RmtKUGhoX3ROTFFMSHR2?oc=5)
+- [Un patrimoine considérable, des ressources qui s'épuisent : le casse-tête de l'immobilier de l'Eglise - L'Express](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNV2VzMG5JSktScl9BVW9xSHhhZEVFRXNZV2dydGUxejBqbHpsNjZIRG9jSW1QY2JiTUlsRGc1bWNmXzhUVndnSXExMVRTVGo3QnNGcGN6MU5pM0R5V3lYcktrVnYxbUd2a3plTE9UQjgwOGtmWTFXb3dwaXFEdHk1OGo3MkNjemJacl9HQ0dxNWxpRTJUbGxNRE1EeTdacEJNQ2ZCNWxySWxyUkJobG1PTzJGSHVrZFdxOW1aVFlTcVIwRXd5dDVqZFhhZ2FrM1JqSHR0eWN6dVJLNjhPTTR6TDJFX2dCX2hRQmhTVA?oc=5)
+- [Présidentielle 2027 : ce que disaient les sondages à Noël il y a cinq ans - L'Express](https://news.google.com/rss/articles/CBMizgFBVV95cUxQUW5NeF9HNFVaTll1OXRiLVhzY0NCd2Ewc3l2TXFxTWR4WFBzS1hBazZvaF8wRmRBZVZCNGVnY09xek1IbjlPNmNPY0I2X041UzZPZ1hiTjdrX1U1VzM2djhBQkgwcEVhbzZkYXlNdENTaHVNeVBpdjRmaEJyVUVJMnRrWU8tTGJWbi1GZVNZWmxnbEN5X3RpRHZPS0ZmSGJLMEZWM0dnYkNJSV9EOTg5V0JnUVZCUndNT3ZPNXM2ZW5Dc3ZJNTNhOHZWbkQzQQ?oc=5)
+- [Morris P. Fiorina, politologue à Stanford : "Les républicains n'ont plus peur de Donald Trump" - L'Express](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUndudi02ZnUySVdWcG5RYU5PQkNRb1FJMFZKZndYWlFNNS13bHAwRVkwNzh4cTdwbm0tTmFjTEFuT1FFcU5BWUZQVFU1bkRoVW9ZcjlBbVZCYm85bnBLTEVUS0FKZ2JJUjZSYjVVWm9mcnZEMzNCeXdvR3FEaVE4YWJqVmxjdlM0U3FSdjhMSldMb01mLUtTOTVVbTlNOHAxWnhjbE8wTE5CVFBfTTBKSDMtVk1EZnhLcnZfTTJVVEFfYmZUc2YyVW9YTWdGLU1NeWl0dUNwMWxOS1JRcUJKa25zSHFCSjNpX1E?oc=5)
+- [La Finlande convoque l'ambassadeur de la Russie après la violation de son espace aérien - L'Express](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMjlySVhuZXppY0xObS0yY1RoaTMtaVRzQ0xCTFRsVHFrMEpNMzE1TFRVNFYzbFYzMkFUMlFuX2VMcllRUWMtSGZvamVZYWNBSVFwTWl4bmRuZkJGUHVadlhNMGhsNzdyT2t4aEFlZDNNYS1YY0U2YjAtWC1YYVJYQ1ktbTNZN2xvRWV5Uks3dXUtRXpMMXJkbm5DWXZvTVdDUzM1QnFvaU5PbkZTOFFIUnBKODIwZXpUY2xPZnBxNTl1SlJ2Y3F3dy1HdEpydGUxNHdOTHlXV0JuNlAwdVUzVDgxR0s0dw?oc=5)
+- [Sirènes d'alerte et lance-roquettes : comment Cuba se prépare à une intervention militaire américaine - L'Express](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdkY3WlZwOWg4RzBya25jS3RvdGE3ZTRCbnhRSjlkaDZHVUZ3UEcwNEZNM0dONVAwMjZpc2dHVVlPekdEQjJ1TUw1UzE4WExuS0RrOWd1RE80OGctamZyYUtoZlpBdHRxVjFWMk8wbTBZc1RBY0pSbzhPSERNWTh4Uy1tVmdXanFIaWlERk0yOUFodWRGOXRxSUxTSE9XcXpNYXhCZ1RySUdWdmlTYU0yNnQ0cmhIWWFkb1ZnekEwa1JoQlFIallpamU2THN0OFpCMFlXQ0F0ejh5ZmloU0RZRTFOc1QtWHJ0Z0FhcWdCakZOOWtydFFkUg?oc=5)
+- [Et si la France disait non à son tour à la "fatigue démocratique" ? Par Eric Chol - L'Express](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaElKV2ZtZkVmbVhtUF9KMW9PcmtVTW9VbGxoR1RMUXJ4VkQzdTVZdG5HOGFKQ3lSRDk2eDI2UDk1d3c5bklBUmlJczVOVEwzY09SRWExSVB1d3VwRnJ5X0VOY0pfZDNlVUJHcnhlMEIydzZ1eGllVzE1OGQ2Q0kwUnRPeDJ6NEIxa2hPUmdtRXc1OXN2aXdTdXNBMDg2RUtkOFRlWFJfUEJsODdqS241NEp1U2dWSEVBZ3locE5LSzhPSy1YWXdNdDJ0N2gyd29MbEE?oc=5)
+- [Face aux cyberattaques, le décryptage de l'économiste Nathalie Janson : "Notre société digitale est plus rapide, mais à la merci de pannes" - L'Express](https://news.google.com/rss/articles/CBMijgJBVV95cUxPQ0w0ZDg4ZVVoTGxjckRJWnM4SlZMVk5IcEMwVDhrb2lOS0U0TTFoYllMRUliUGZZaFpCS0VCa2twMkhPbnViV2VsTzVLaHhzeVdza2tGYmowMEtVTlo1Q2Fkc1FlR2o3eTVMaEhhVEREcG9PbWpUNTZPTmViUHFoMTdRRWpVcXBEM3Fnai1aYklmV0h3ZERNR0dqWHoyazB0R3ZEeEZVSHFuandIRURzX3otR1JKMVUxSndwazFfSnNOZEtNZ0Y4VnZCNEE5TGluSl9fRFhEQU1GRjhPOXF2VldBNnYtaEhDclZtODJZOWR3dEFwb2Q4ZnJueWhXVFRIbWlKbkI1NlVsQ3NhYmc?oc=5)
+- [Tarik Oualalou, architecte du futur stade Hassan II : "Au Maroc, il y a un enthousiasme de l'avenir" - L'Express](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUVJFVE5Pc25WbTRkVlhReW9QMzlNRlNtbHRtQUthekxVdnNWdzd0QldldUp0YV9LTHNpaG1qd3lWYlpjakU5bTNIM3A0d3ljZzR4SC1wcE91NVUwNTBWVTVIdGhfeV9TM3IzeVo1MmR6Uk1lemh5LVUyRkw3ejBPMGstVm5WN3NnOTB2ZXVNMFRWRlFjMlEtcXVrUjhmRmQwRk5DZTVmb0lHSWpOakxSY0F1RUJSbTF4UDliQnJvOXlhS2I0TUdPRDItQ0tRWEFOWXB5ZmZZU3F2UGlTeERmdjdISGNwbVVlTEh5aFk3MWo?oc=5)
 - [- L'Express](https://news.google.com/rss/articles/CBMikgFBVV95cUxQSnN1amlSSHJXaTlSSFY1MENydjdpU1NOTXg0XzJzaWFSVEJwVWIzR2MwYkM0aGhLcXVId3M1SWlJYlNfbklMQmNobk4xVy1wMXZtQWlqZDY1TE5hY0hDYnJKWkNUUzRDdEJzb0JIdUJiUlNuMzl3X1lkSEFyREZHLUE1NkhIZUpTSmJKSE03UWk0Zw?oc=5)
+- [26 décembre 2026 - Archives de L'Express en décembre 2026 - L'Express](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zdUdtUVRtWWVIM1QtTlpweEFnRElKaVA4NHhweGZaU2NrZ3l0dktrRGkzb09SNWhQODhEMV8yeWVnX3FnYVAwTVk3MTh5cmloVkVWMTRsNA?oc=5)
+- [- L'Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDNxSElMSFZOVFdnTFYyX0Q5MW5hZW1qVFoxQ015NG5Wa05IdHRsWU1uM3VjZ01mUk01MWdPNEphUU1FVGtsY3Jzc2NhblFpTnhQMmh1clE1Zl92RTZPSmFtdDFiS25ZRDRQMDdnTUw5cE5rb285UG5hWDA1aUE5U0ltYkVmc0pQdW9ReWlleFNoRl8t?oc=5)
 - [- L'Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxPcG5ZcU55TWZzTEp3VDJBaVhJYVZZWFM3a1FRMUNxVzYtSWI5cl9jR0ZHSmNqWG45aGJ1NmwxT25jbGdseEUwaWZBVDZLMWZGSW1xYUF3cHpLemp4UEtpMVFISFVrMlR2eGU4c3lDdm5qcGIxUnJnM0NyM2wtdjVkSVR3T0pHZzNsWkdPeVc0eTB6ZlBS?oc=5)
-- [25 décembre 2026 - Archives de L'Express en décembre 2026 - L'Express](https://news.google.com/rss/articles/CBMiV0FVX3lxTE53Rm9DUnlIME9PSHhwcXZpSVYzUVVpQk5XNFJKM1FXT1ZiWEd2NzFXT250MFl1Yk51YnRXT2JKMlE3TS16OG1Mc0VTMnVTQjB2LV96RU15UQ?oc=5)
 
 ### La Croix（十字架报）（付费墙：仅报标题）
-- [« À l’insu de tous » : Léon XIV raconte la nuit de Noël](https://www.la-croix.com/religion/a-l-insu-de-tous-leon-xiv-raconte-la-nuit-de-noel-20261224)
-- [Guerre en Ukraine : entrée en vigueur de la trêve… Le bilan du jeudi 24 décembre](https://www.la-croix.com/international/ukraine-russie-jour-1765-point-conflit-ukrainien-poutine-aujourdhui-20261224)
-- [Emmanuel Macron demande au président iranien de cesser les « actions hostiles » contre la France, Téhéran dément](https://www.la-croix.com/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france-20261224)
-- [Cancer du pancréas : Emmanuel Macron annonce l’arrivée prochaine du Rasonque en France](https://www.la-croix.com/medicament-contre-le-cancer-du-pancreas-sous-pression-le-laboratoire-s-engage-a-accelerer-un-acces-espere-des-janvier-20261224)
-- [Présidentielle 2027 : parrainages, candidatures… Le nouveau calendrier de l’élection](https://www.la-croix.com/politique/presidentielle-2027-parrainages-candidatures-le-nouveau-calendrier-de-l-election-20261224)
-- [Inscrire les racines judéo-chrétiennes de la France dans la Constitution, la proposition de Bruno Retailleau décryptée](https://www.la-croix.com/politique/inscrire-les-racines-judeo-chretiennes-de-la-france-dans-la-constitution-la-proposition-de-bruno-retailleau-decryptee-20261224)
-- [Au Pakistan, la répression et les disparitions d’opposants s’accentuent](https://www.la-croix.com/international/au-pakistan-la-repression-et-la-disparition-d-opposants-saccentuent-20261224)
-- [Gaspard Gantzer : « Et si, en 2027, nous re-scellions le pacte républicain ? »](https://www.la-croix.com/a-vif/gaspard-gantzer-et-si-en-2027-nous-re-scellions-le-pacte-republicain-20261224)
-- [Espagne : l’utilisation des langues « co-officielles » au Congrès remise en question](https://www.la-croix.com/international/espagne-l-utilisation-des-langues-co-officielles-au-congres-remise-en-question-20261224)
-- [« À Noël, un chrétien qui ignore tout du judaïsme passe à côté du Christ »](https://www.la-croix.com/religion/a-noel-un-chretien-qui-ignore-tout-du-judaisme-passe-a-cote-du-christ-20261224)
-- [Fête de la Sainte Famille : « L’enfant, lui, grandissait et se fortifiait » – année B](https://www.la-croix.com/religion/fete-de-la-sainte-famille-l-enfant-lui-grandissait-et-se-fortifiait-annee-b-20261224)
-- [Belgique : un crucifix et plusieurs statues de la Vierge vandalisés à l'approche de Noël](https://www.la-croix.com/religion/belgique-un-crucifix-et-plusieurs-statues-de-la-vierge-vandalises-a-l-approche-de-noel-20261224)
-- [Marie-Ève Carignan : « Pour lutter contre la polarisation, il faut redonner aux citoyens le sentiment d’être écoutés »](https://www.la-croix.com/politique/marie-eve-carignan-pour-lutter-contre-la-polarisation-il-faut-redonner-aux-citoyens-le-sentiment-d-etre-ecoutes-20261224)
-- [La Chine poursuit son travail de sape anti-Taïwan dans les Caraïbes](https://www.la-croix.com/international/la-chine-poursuit-son-travail-de-sape-anti-taiwan-dans-les-caraibes-20261224)
-- [Burkina Faso : au moins 30 civils ont été tués par des « hommes armés » dans l’est du pays](https://www.la-croix.com/international/burkina-faso-au-moins-30-civils-ont-ete-tues-par-des-hommes-armes-dans-l-est-du-pays-20261224)
-- [Ski alpin : Paco Rassat, la confirmation d’un champion éclos tardivement](https://www.la-croix.com/sport/ski-alpin-paco-rassat-la-confirmation-d-un-champion-eclos-tardivement-20261224)
-- [Aéroport Charles-de-Gaulle : les avions les plus bruyants progressivement interdits d’ici 2033](https://www.la-croix.com/societe/aeroport-charles-de-gaulle-les-avions-les-plus-bruyants-progressivement-interdits-d-ici-2033-20261224)
-- [À Noël, rappelons-nous pourquoi l’humain n’est pas réductible à une machine](https://www.la-croix.com/a-vif/a-noel-rappelons-nous-pourquoi-l-humain-nest-pas-reductible-a-une-machine-20261224)
-- [Covid-19 : faut-il craindre le variant « Perijove » qui se propage en France ?](https://www.la-croix.com/sante/covid-19-faut-il-craindre-le-variant-perijove-qui-se-propage-en-france-20261224)
-- [À Madagascar, la chute du parrain du litchi n’a pas amélioré la vie des cueilleurs](https://www.la-croix.com/economie/a-madagascar-la-chute-du-parrain-du-litchi-n-a-pas-ameliore-la-vie-des-cueilleurs-20261224)
-- [« Ce Noël solidaire, c’était peut-être le moment de changer »](https://www.la-croix.com/societe/ce-noel-solidaire-c-etait-peut-etre-le-moment-de-changer-20261224)
-- [La matière du riz, entre fusion et oblation](https://www.la-croix.com/religion/la-matiere-du-riz-entre-fusion-et-oblation-20261224)
-- [Crise à l’ONU : le sortant, l’intérimaire et l’inconnu](https://www.la-croix.com/international/crise-a-l-onu-le-sortant-linterimaire-et-linconnu-20261224)
-- [Bébés défenestrés à Pantin : une des jumelles de trois mois est décédée](https://www.la-croix.com/societe/bebes-defenestres-a-pantin-une-des-jumelles-de-trois-mois-est-decedee-20261224)
-- [Fêtes de Noël : la sécurité « des lieux de culte chrétiens » renforcée](https://www.la-croix.com/societe/fetes-de-noel-la-securite-des-lieux-de-culte-chretiens-renforcee-20261224)
+- [La famille, au cœur du message universel de Noël](https://www.la-croix.com/a-vif/la-famille-au-cour-du-message-universel-de-noel-20261225)
+- [« L’idée, c’est de partager la joie de Noël » : dans une église parisienne, un repas solidaire contre la solitude](https://www.la-croix.com/societe/l-idee-cest-de-partager-la-joie-de-noel-dans-une-eglise-parisienne-un-repas-solidaire-contre-la-solitude-20261225)
+- [Royaume-Uni : Charles III appelle à ne pas laisser l’IA « éclipser » notre humanité](https://www.la-croix.com/le-roi-charles-iii-appelle-a-ne-pas-laisser-l-ia-eclipser-notre-humanite-20261225)
+- [« La messe offre un horizon d’espérance » : à Trappes, la joie de Noël d’une paroisse qui refuse le repli](https://www.la-croix.com/religion/la-messe-offre-un-horizon-d-esperance-a-trappes-la-joie-de-noel-dune-paroisse-qui-refuse-le-repli-20261225)
+- [Aux Pays-Bas, les lunettes connectées de Meta interdites à la vente](https://www.la-croix.com/international/aux-pays-bas-les-lunettes-connectees-de-meta-interdites-a-la-vente-20261225)
+- [Val-de-Marne : un mort et un blessé par balle en pleine rue à Villejuif](https://www.la-croix.com/societe/val-de-marne-un-mort-et-un-blesse-par-balle-en-pleine-rue-a-villejuif-20261225)
+- [Bénédiction Urbi et Orbi : à Noël, Léon XIV alerte sur le sort des enfants d’Ukraine, de Gaza et du Soudan](https://www.la-croix.com/religion/a-noel-leon-xiv-alerte-sur-le-sort-des-enfants-d-ukraine-de-gaza-et-du-soudan-20261225)
+- [« Westend Girl » sur Arte : les apparences sont parfois trompeuses](https://www.la-croix.com/culture/westend-girl-sur-arte-les-apparences-sont-parfois-trompeuses-20261225)
+- [Guerre en Ukraine : « probable » missile russe en Finlande… Le bilan du vendredi 25 décembre](https://www.la-croix.com/international/ukraine-russie-jour-1766-point-conflit-ukrainien-poutine-aujourdhui-20261225)
+- [« Il n’y a pas d’ailleurs », de Pierre-Louis Choquet : un essai stimulant pour assumer notre condition de Terriens](https://www.la-croix.com/religion/il-n-y-a-pas-dailleurs-de-pierre-louis-choquet-un-essai-stimulant-pour-assumer-notre-condition-de-terriens-20261225)
+- [Messe de Noël à Bethléem : « Tout n’est pas résolu, mais tout n’est pas perdu »](https://www.la-croix.com/religion/messe-de-noel-a-bethleem-tout-n-est-pas-resolu-mais-tout-nest-pas-perdu-20261225)
+- [Burkina Faso : un influent pasteur enlevé par des « hommes armés » à Ouagadougou](https://www.la-croix.com/religion/burkina-faso-un-influent-pasteur-enleve-par-des-hommes-armes-a-ouagadougou-20261225)
+- [Comment le don de voiture remet en route les publics précaires](https://www.la-croix.com/economie/comment-le-don-de-voiture-remet-en-route-les-publics-precaires-20261225)
+- [Chef d’État-major de l’armée de terre : « Face au retour de la guerre de haute intensité, l’argent ne suffit pas »](https://www.la-croix.com/international/chef-d-etat-major-de-larmee-de-terre-face-au-retour-de-la-guerre-de-haute-intensite-largent-ne-suffit-pas-20261225)
+- [« À Noël, et si nous redonnions vie à la fraternité ? »](https://www.la-croix.com/a-vif/a-noel-et-si-nous-redonnions-vie-a-la-fraternite-20261225)
+- [RD-Congo : au moins 115 morts après des pluies diluviennes à Kinshasa](https://www.la-croix.com/international/rd-congo-au-moins-115-morts-apres-des-pluies-diluviennes-a-kinshasa-20261225)
+- [« Les Nouvelles Mésaventures de Cliff Booth » : Brad Pitt s’en sort bien, Tarantino et Fincher beaucoup moins](https://www.la-croix.com/culture/les-nouvelles-mesaventures-de-cliff-booth-brad-pitt-s-en-sort-bien-tarantino-et-fincher-beaucoup-moins-20261225)
+- [Racisme : un homme en détention provisoire après une agression d’enfants à Lisieux](https://www.la-croix.com/societe/racisme-un-homme-en-detention-provisoire-apres-une-agression-d-enfants-a-lisieux-20261225)
+- [Cyberattaque : le système de paiement des amendes inaccessible](https://www.la-croix.com/un-systeme-d-information-du-ministere-de-l-interieur-cible-par-des-activites-malveillantes-20261224)
+- [BHV : le grand magasin parisien fermera définitivement ses portes le 27 décembre au soir](https://www.la-croix.com/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction-20261224)
+- [Usines à l’arrêt, action à moins de 3 € : pourquoi Stellantis frise la sortie de route](https://www.la-croix.com/economie/usines-a-l-arret-action-a-moins-de-3-pourquoi-stellantis-frise-la-sortie-de-route-20261224)
+- [Noël 2026 : les crèches aussi font de la politique](https://www.la-croix.com/religion/les-creches-aussi-font-de-la-politiquepolitique-et-maintenant-les-creches-s-en-melent-aussi-20261224)
+- [Commentaire de l’Évangile du vendredi 25 décembre, jour de Noël](https://www.la-croix.com/religion/commentaire-de-l-evangile-du-vendredi-25-decembre-jour-de-noel-20261222)
 
 ### BFMTV
-- **标题**：[Le Père Noël autorisé par la préfecture de police à survoler Paris ce soir !](https://www.bfmtv.com/societe/insolite/video-le-pere-noel-autorise-par-la-prefecture-de-police-a-survoler-paris-ce-soir_VN-202612240561.html)
-  - **记者名**：未署名 | 2026-12-24T23:12:29+00:00
-  - **摘要**：Le Père Noël est officiellement autorisé à survoler Paris dans la nuit de jeudi 24 à vendredi 25 décembre, selon un arrêté humoristique publié par la préfecture de police. Ce document parodique accorde à son traîneau immatriculé "DUPA 2026" et tiré par neuf rennes une dérogation exceptionnelle entr…
-- **标题**：[Finlande : un engin volant venu de Russie abattu - 24/12](https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-finlande-un-engin-volant-venu-de-russie-abattu-24-12_VN-202612240559.html)
-  - **记者名**：未署名 | 2026-12-24T23:07:11+00:00
-  - **摘要**：Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.
-- **标题**：[Ukraine/Russie : la trêve ne tient qu'à un fil ? - 24/12](https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-ukraine-russie-la-treve-ne-tient-qu-a-un-fil-24-12_VN-202612240560.html)
-  - **记者名**：未署名 | 2026-12-24T23:02:21+00:00
-  - **摘要**：Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.
-- **标题**：[Le pape Léon XIV dit espérer que "la paix de Noël" se répande sur toute la terre](https://www.bfmtv.com/societe/religions/le-pape-leon-xiv-dit-esperer-que-la-paix-de-noel-se-repande-sur-toute-la-terre_AD-202612240555.html)
-  - **记者名**：未署名 | 2026-12-24T23:00:38+00:00
-  - **摘要**：Le patriarche latin de Jérusalem doit célébrer la messe de minuit en l'église de la Nativité à Bethléem, dans les Territoires palestiniens où, selon la tradition, Jésus est né.
-- **标题**：[Explosion en Serbie: une enquête du New York Times relance la thèse de l'implication russe dans l'explosion](https://www.bfmtv.com/international/asie/russie/video-explosion-en-serbie-une-enquete-du-new-york-times-relance-la-these-de-l-implication-russe-dans-l-explosion_VN-202612240554.html)
-  - **记者名**：未署名 | 2026-12-24T22:57:56+00:00
-  - **摘要**：Le bilan de l’explosion survenue dans une usine d’explosifs près de Belgrade dans la nuit du 11 au 12 décembre s’est alourdi à au moins 20 morts. Alors que le New York Times a révélé que, d’après le renseignement américain, ce sont les services secrets russes qui seraient à l’origine de l’explosion…
-- **标题**：[La ville de Zaporijjia bombardée: le témoignage de Damien, Français vivant en Ukraine](https://www.bfmtv.com/international/asie/russie/video-la-ville-de-zaporijjia-bombardee-le-temoignage-de-damien-francais-vivant-en-ukraine_VN-202612240552.html)
-  - **记者名**：未署名 | 2026-12-24T22:45:40+00:00
-  - **摘要**：Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front. Plus tôt dans la journée, le président russe Vladimir Poutine affirmait que la trêve était "respectée par les deux parties" malgré quelques "violations mineures".
-- **标题**：[L'accès au système de télépaiement des contraventions suspendu après une suspicion de cyberattaque](https://www.bfmtv.com/tech/cybersecurite/l-acces-au-systeme-de-telepaiement-des-contraventions-suspendu-apres-une-suspicion-de-cyberattaque_AV-202612240551.html)
-  - **记者名**：未署名 | 2026-12-24T22:43:12+00:00
-  - **摘要**：Le système de télépaiement des contraventions a été suspendu ce jeudi 24 décembre après une suspicion de cyberattaque.
-- **标题**：["Nous allons bien": le récit de quatre soldats ukrainiens coupés du monde pendant 320 jours](https://www.bfmtv.com/international/asie/russie/video-nous-allons-bien-le-recit-de-quatre-soldats-ukrainiens-coupes-du-monde-pendant-320-jours_VN-202612240550.html)
-  - **记者名**：未署名 | 2026-12-24T22:34:53+00:00
-  - **摘要**：Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front. Plus tôt dans la journée, le président russe Vladimir Poutine affirmait que la trêve était "respectée par les deux parties" malgré quelques "violations mineures".
-- **标题**：[Deux personnes meurent noyées près de Lorient](https://rmc.bfmtv.com/actualites/police-justice/faits-divers/deux-personnes-meurent-noyees-pres-de-lorient_AD-202612240549.html)
-  - **记者名**：未署名 | 2026-12-24T22:31:46+00:00
-  - **摘要**：Un jeune homme de 25 ans qui se promenait avec sa famille sur la plage des Kaolins à Ploemeur, s'est jeté à l'eau pour porter secours à une femme d'une quarantaine d'années qui a été happée par une vague. Les deux personnes sont mortes, après d'importants moyens mis en place pour les secourir.
-- **标题**：[Donald Trump s'est félicité du cessez-le-feu entre la Russie et l'Ukraine, qu'il affirme avoir initié](https://www.bfmtv.com/international/asie/russie/video-donald-trump-s-est-felicite-du-cessez-le-feu-entre-la-russie-et-l-ukraine-qu-il-affirme-avoir-initie_VN-202612240548.html)
-  - **记者名**：未署名 | 2026-12-24T22:25:53+00:00
-  - **摘要**：Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front. Plus tôt dans la journée, le président russe Vladimir Poutine affirmait que la trêve était "respectée par les deux parties" malgré quelques "violations mineures".
-- **标题**：[Trêve temporaire entre la Russie et l'Ukraine: "Pour l'instant ça tient, mais pas dans toutes les villes", observe Marianne Babich, conseillère en communication franco-ukrainienne](https://www.bfmtv.com/international/asie/russie/video-treve-temporaire-entre-la-russie-et-l-ukraine-pour-l-instant-ca-tient-mais-pas-dans-toutes-les-villes-observe-marianne-babich-conseillere-en-communication-franco-ukrainienne_VN-202612240546.html)
-  - **记者名**：未署名 | 2026-12-24T22:21:00+00:00
-  - **摘要**：Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front. Plus tôt dans la journée, le président russe Vladimir Poutine affirmait que la trêve était "respectée par les deux parties" malgré quelques "violations mineures".
-- **标题**：[Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front](https://www.bfmtv.com/international/asie/russie/video-malgre-la-treve-temporaire-entre-la-russie-et-l-ukraine-les-combats-continuent-sur-la-ligne-de-front_VN-202612240545.html)
-  - **记者名**：未署名 | 2026-12-24T22:12:55+00:00
-  - **摘要**：Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front. Plus tôt dans la journée, le président russe Vladimir Poutine affirmait que la trêve était "respectée par les deux parties" malgré quelques "violations mineures".
-- **标题**：[5.700 vols touchés, des milliers de foyers sans électricité... Une impressionnante tempête frappe les États-Unis à Noël](https://www.bfmtv.com/international/amerique-nord/etats-unis/5-700-vols-touches-des-milliers-de-foyers-sans-electricite-une-impressionnante-tempete-frappe-les-etats-unis-a-noel_AV-202612240543.html)
-  - **记者名**：未署名 | 2026-12-24T21:54:20+00:00
-  - **摘要**：Une importante tempête hivernale frappe actuellement les États-Unis, perturbant les festivités de fin d'année.
-- **标题**：[Une évolution favorable: alerte cyclonique levée face à l'approche de la dépression Zita en Polynésie française](https://www.bfmtv.com/outre-mer/une-evolution-favorable-alerte-cyclonique-levee-face-a-l-approche-de-la-depression-zita-en-polynesie-francaise_AN-202612240540.html)
-  - **记者名**：未署名 | 2026-12-24T21:32:50+00:00
-  - **摘要**：À l'approche de la dépression Zita, attendue dans la nuit du jeudi 24 au vendredi 25 décembre sur les îles du Vent, en Polynésie française, les alertes cycloniques ont été levées. L'évolution de la situation est jugée favorable par les services de l'État.
-- **标题**：[Paralysé par la grève, l'Opéra de Paris n'assurera pas ses spectacles des 24 et 25 décembre](https://www.bfmtv.com/culture/spectacles-expositions/paralyse-par-la-greve-l-opera-de-paris-n-assurera-pas-ses-spectacles-des-24-et-25-decembre_AD-202612240537.html)
-  - **记者名**：未署名 | 2026-12-24T21:26:04+00:00
-  - **摘要**：Une partie du personnel de l'Opéra national de Paris est en grève lundi pour des revendications salariales, occasionnant une perturbation des représentations pour la neuvième journée en quatre semaines.
-- **标题**：["Tout ce qu'on veut pour Noël, c'est un nouveau module de pompe": sortie spatiale urgente la veille de Noël pour effectuer des réparations sur l'ISS](https://www.bfmtv.com/sciences/tout-ce-qu-on-veut-pour-noel-c-est-un-nouveau-module-de-pompe-sortie-spatiale-urgente-la-veille-de-noel-pour-effectuer-des-reparations-sur-l-iss_AD-202612240530.html)
-  - **记者名**：未署名 | 2026-12-24T21:08:11+00:00
-  - **摘要**：Jeudi 24 décembre, deux astronautes de la Station spatiale internationale sont sortis dans l'espace pour tenter de réparer un système défectueux. Une deuxième sortie est prévue ce samedi 26 décembre.
-- **标题**：[Changement des dates de la présidentielle: LFI évalue le surcoût pour sa campagne entre 1,4 million et 2 millions d'euross](https://www.bfmtv.com/politique/la-france-insoumise/changement-des-dates-de-la-presidentielle-lfi-evalue-le-surcout-pour-sa-campagne-entre-1-4-million-et-2-millions-d-euross_AV-202612240528.html)
-  - **记者名**：未署名 | 2026-12-24T20:32:55+00:00
-  - **摘要**：Après le changement des dates de l'élection présidentielle, La France insoumise évalue le surcoût pour sa campagne entre 1,4 million et 2 millions d'euros, indique une source du parti à BFMTV, confirmant une information de FranceInfo.
-- **标题**：[États d'urgence, vols annulés, routes fermées… Une tempête hivernale s'abat sur les États-Unis et perturbe les fêtes de fin d'année](https://www.bfmtv.com/international/amerique-nord/etats-unis/video-etats-d-urgence-vols-annules-routes-fermees-une-tempete-hivernale-s-abat-sur-les-etats-unis-et-perturbe-les-fetes-de-fin-d-annee_VN-202612240524.html)
-  - **记者名**：未署名 | 2026-12-24T20:20:16+00:00
-  - **摘要**：Une puissante tempête traverse le nord des États-Unis.Près de 400 vols ont déjà été annulés à cette période de forte affluence.Plus de 120 000 foyers ont été privés d'électricité sur le territoire.
-- **标题**：[Cancer du pancréas: Emmanuel Macron annonce un accord pour un "accès accéléré" au Rasonque](https://www.bfmtv.com/sante/video-cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-rasonque_VN-202612240525.html)
-  - **记者名**：未署名 | 2026-12-24T20:20:02+00:00
-  - **摘要**：Emmanuel Macron annonce un accord pour un "accès accéléré" au Rasonque, pour lequel se battent des malades du cancer. Reste une condition pour rendre le traitement accessible en France, que la Haute Autorité de Santé rende un avis favorable le 30 décembre prochain.
-- **标题**：[Dates de l'élection présidentielle modifiées: "Pour les commerçants, d'avoir une tension comme ça, ça va être difficile", explique Thierry Marx, ancien président de l'UMIH](https://www.bfmtv.com/societe/video-dates-de-l-election-presidentielle-modifiees-pour-les-commercants-d-avoir-une-tension-comme-ca-ca-va-etre-difficile-explique-thierry-marx-ancien-president-de-l-umih_VN-202612240517.html)
-  - **记者名**：未署名 | 2026-12-24T20:10:56+00:00
-  - **摘要**：Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement. Elles passeront du 18 avril au 11 avril pour le premier tour et du 2 mai au 25 avril pour le second tour.
-- **标题**：[Entreprises, commerçants: l'interview en intégralité de Thierry Marx, ancien président de l'UMIH](https://www.bfmtv.com/economie/entreprises/video-entreprises-commercants-l-interview-en-integralite-de-thierry-marx-ancien-president-de-l-umih_VN-202612240513.html)
-  - **记者名**：未署名 | 2026-12-24T20:02:23+00:00
-  - **摘要**：Thierry Marx, ancien président de l'UMIH et chef cuisinier français, était l'invité de BFMTV ce jeudi 24 décembre
-- **标题**：["Très joli Noël à tous": fidèles à la tradition annuelle, les candidats partagent leurs messages vidéo pour les fêtes](https://www.bfmtv.com/politique/video-tres-joli-noel-a-tous-fideles-a-la-tradition-annuelle-les-candidats-partagent-leurs-messages-video-pour-les-fetes_VN-202612240511.html)
-  - **记者名**：未署名 | 2026-12-24T19:59:00+00:00
-  - **摘要**：Marine Le Pen, Gabriel Attal, Fabien Roussel ... Fidèles à la tradition annuelle, les candidats partagent leurs messages vidéo pour les fêtes
-- **标题**：["Il y a beaucoup trop de charges qui pèsent sur les entreprises", déclare Thierry Marx, ancien président de l'UMIH](https://www.bfmtv.com/economie/entreprises/video-il-y-a-beaucoup-trop-de-charges-qui-pesent-sur-les-entreprises-declare-thierry-marx-ancien-president-de-l-umih_VN-202612240510.html)
-  - **记者名**：未署名 | 2026-12-24T19:51:57+00:00
-  - **摘要**：Thierry Marx, chef cuisinier français, ancien président de l'UMIH, était l'invité de BFMTV ce jeudi 24 décembre
-- **标题**：[Allemagne: le nouveau gouvernement d'extrême droite de la région Saxe-Anhalt compte des ministres liés à des organisations néonazies](https://www.bfmtv.com/international/europe/allemagne/allemagne-le-nouveau-gouvernement-d-extreme-droite-de-la-region-saxe-anhalt-compte-des-ministres-lies-a-des-organisations-neonazies_AN-202612240509.html)
-  - **记者名**：未署名 | 2026-12-24T19:48:30+00:00
-  - **摘要**：En Allemagne, le nouveau ministre-président d'extrême droite de la région de Saxe-Anhalt, Ulrich Siegmund, a nommé dans son gouvernement des hommes ayant appartenu à des organisations néonazies ou ayant eu des liens avec des organisations néonazies.
-- **标题**：[Les États-Unis s'apprêtent-ils à intervenir à Cuba ? Laurence Haïm, journaliste spécialiste des États-Unis, nous éclaire](https://www.bfmtv.com/international/amerique-nord/etats-unis/video-les-etats-unis-s-appretent-ils-a-intervenir-a-cuba-laurence-haim-journaliste-specialiste-des-etats-unis-nous-eclaire_VN-202612240502.html)
-  - **记者名**：未署名 | 2026-12-24T19:19:41+00:00
-  - **摘要**：Les États-Unis mènent depuis mardi 22 décembre des exercices militaires près de Cuba. Ces manœuvres interviennent sur fond de tensions et de spéculations sur une éventuelle intervention américaine sur l’île.
-- **标题**：[Donald Trump affirme qu'il décidera "dans les prochaines semaines" d'une éventuelle intervention militaire contre Cuba](https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_AD-202612240501.html)
-  - **记者名**：未署名 | 2026-12-24T19:19:28+00:00
+- **标题**：[Menaces de Donald Trump contre Cuba: "On est un peu habitué à entendre ça", raconte Lyding Rodriguez, employée d'une agence de voyages à Cuba](https://www.bfmtv.com/international/amerique-nord/etats-unis/video-menaces-de-donald-trump-contre-cuba-on-est-un-peu-habitue-a-entendre-ca-raconte-lyding-rodriguez-employee-d-une-agence-de-voyages-a-cuba_VN-202612250322.html)
+  - **记者名**：未署名 | 2026-12-25T23:02:53+00:00
   - **摘要**：Alors que les tensions entre Washington et La Havane se sont intensifiées, Donald Trump a affirmé jeudi qu'il déciderait "au cours des prochaines semaines" d'une éventuelle intervention militaire des États-Unis contre Cuba.
-- **标题**：[Le BHV Marais et le BHV Parly 2 fermeront définitivement le 27 décembre](https://www.bfmtv.com/economie/le-bhv-marais-et-le-bhv-parly-2-fermeront-definitivement-le-27-decembre_AD-202612240496.html)
-  - **记者名**：未署名 | 2026-12-24T19:10:09+00:00
-  - **摘要**：Après 170 ans d’existence, le BHV, emblématique grand magasin parisien, s'apprêtait à être placé en liquidation judiciaire, faute d'offre de reprise en mesure de remplir toutes les conditions nécessaires à sa survie.
-- **标题**：[Le loup d'Intermarché: "Des éleveurs m'ont dit qu'ils n'étaient pas du tout contents de voir des publicités comme ça", raconte Frédéric Gontard, président de la Fédération ovine de la Drôme](https://www.bfmtv.com/societe/video-le-loup-d-intermarche-des-eleveurs-m-ont-dit-qu-ils-n-etaient-pas-du-tout-contents-de-voir-des-publicites-comme-ca-raconte-frederic-gontard-president-de-la-federation-ovine-de-la-drome_VN-202612240495.html)
-  - **记者名**：未署名 | 2026-12-24T19:03:52+00:00
-  - **摘要**：L'enseigne de la grande distribution a publié la suite de son conte de Noël avec le loup, un an après l'énorme succès de son court-métrage d'animation. Toutefois, ce "deuxième volet" est loin de faire l'unanimité chez certains agriculteurs.
-- **标题**：[Scaleway muscle son offre pour imposer son cloud](https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-scaleway-muscle-son-offre-pour-imposer-son-cloud_VN-202612240538.html)
-  - **记者名**：未署名 | 2026-12-24T19:00:00+00:00
-  - **摘要**：Aude Durand, directrice générale déléguée du groupe Iliad (maison mère de Free), était l'invitée de François Sorel dans Tech & Co, la quotidienne, ce jeudi 24 décembre. Elle s'est penchée sur l'intérêt de l'événement AI Pulse, la position de l'Europe dans la course à l'IA, et l'offre de Scaleway su…
-- **标题**：[Jean Ponce (Enhance Lab) : Enhance Lab, l'IA pour améliorer la qualité des images - 24/12](https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-jean-ponce-enhance-lab-enhance-lab-l-ia-pour-ameliorer-la-qualite-des-images-24-12_VN-202612240494.html)
-  - **记者名**：未署名 | 2026-12-24T18:59:22+00:00
-  - **摘要**：Jean Ponce, cofondateur et PDG de Enhance Lab, était l'invité de François Sorel dans Tech & Co, la quotidienne, ce jeudi 24 décembre. Il s'est penché sur ses recherches dans l'amélioration de la qualité des images, et sur l'activité d'Enhance Lab dans ce domaine, sur BFM Business. Retrouvez l'émiss…
+- **标题**：[Au moins deux explosions entendues à Kiev peu après la fin de la trêve de Noël](https://www.bfmtv.com/international/asie/russie/video-au-moins-deux-explosions-entendues-a-kiev-peu-apres-la-fin-de-la-treve-de-noel_VN-202612250319.html)
+  - **记者名**：未署名 | 2026-12-25T22:56:28+00:00
+  - **摘要**：Au moins deux déflagrations ont été entendues après cette trêve de 48 heures qui avait mené à une nette diminution des hostilités, malgré des violations rapportées par les deux camps.
+- **标题**：[Ukraine: au moins deux explosions entendues à Kiev peu après la fin de la trêve de Noël](https://www.bfmtv.com/international/europe/ukraine/ukraine-au-moins-deux-explosions-entendues-a-kiev-peu-apres-la-fin-de-la-treve-de-noel_AD-202612250316.html)
+  - **记者名**：未署名 | 2026-12-25T22:40:48+00:00
+  - **摘要**：Des explosions ont été entendues à Kiev, la capitale ukrainienne, ce vendredi 25 décembre dans la soirée. Ces déflagrations ont résonné un peu plus d'une heure après la fin de la trêve de Noël.
+- **标题**：[La Finlande soupçonne un avion militaire russe d'avoir violé son espace aérien le soir de Noël](https://www.bfmtv.com/international/asie/russie/video-la-finlande-soupconne-un-avion-militaire-russe-d-avoir-viole-son-espace-aerien-le-soir-de-noel_VN-202612250315.html)
+  - **记者名**：未署名 | 2026-12-25T22:37:30+00:00
+  - **摘要**：Un avion militaire russe est soupçonné d'avoir violé l'espace aérien de Finlande vendredi soir au large de Porvoo, en mer Baltique, a déclaré le ministère de la Défense du pays nordique dans un communiqué.
+- **标题**：[Nouveau soupçon d'une incursion russe en Finlande - 25/12](https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-nouveau-soupcon-d-une-incursion-russe-en-finlande-25-12_VN-202612250313.html)
+  - **记者名**：未署名 | 2026-12-25T22:33:22+00:00
+  - **摘要**：Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.
+- **标题**：[La trêve à peine terminée, l'Ukraine en alerte - 25/12](https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-la-treve-a-peine-terminee-l-ukraine-en-alerte-25-12_VN-202612250314.html)
+  - **记者名**：未署名 | 2026-12-25T22:30:01+00:00
+  - **摘要**：Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.
+- **标题**：[Ukraine: peu après la fin de la trêve de Noël, des explosions ont retenti à Kiev après le déclenchement d'une alerte aux missiles](https://www.bfmtv.com/international/asie/russie/video-ukraine-peu-apres-la-fin-de-la-treve-de-noel-des-explosions-ont-retenti-a-kiev-apres-le-declenchement-d-une-alerte-aux-missiles_VN-202612250311.html)
+  - **记者名**：未署名 | 2026-12-25T22:26:47+00:00
+  - **摘要**：Le cessez-le-feu de 48 heures à l'occasion de Noël entre la Russie et l'Ukraine a pris fin vendredi soir, ayant mené à une nette diminution des hostilités malgré des violations rapportées par les deux camps.
+- **标题**：[Résultats EuroMillions: le tirage du vendredi 25 décembre 2026](https://www.bfmtv.com/loto/resultats-euro-millions-le-tirage-du-vendredi-25-decembre-2026_AN-202612250009.html)
+  - **记者名**：未署名 | 2026-12-25T22:20:00+00:00
+  - **摘要**：Voici le second tirage de l'EuroMillions de la semaine, effectué ce vendredi 25 décembre 2026, dont les résultats sont consultables sur cette page.
+- **标题**：[Donald Trump annonce la livraison de missiles Patriot à l'Ukraine](https://www.bfmtv.com/international/asie/russie/video-donald-trump-annonce-la-livraison-de-missiles-patriot-a-l-ukraine_VN-202612250309.html)
+  - **记者名**：未署名 | 2026-12-25T22:14:22+00:00
+  - **摘要**：Le cessez-le-feu de 48 heures à l'occasion de Noël entre la Russie et l'Ukraine a pris fin vendredi soir, ayant mené à une nette diminution des hostilités malgré des violations rapportées par les deux camps.
+- **标题**：[Le cessez-le-feu de 48 heures à l'occasion de Noël entre la Russie et l'Ukraine a pris fin, des alertes entendues en Ukraine](https://www.bfmtv.com/international/asie/russie/video-le-cessez-le-feu-de-48-heures-a-l-occasion-de-noel-entre-la-russie-et-l-ukraine-a-pris-fin-des-alertes-entendues-en-ukraine_VN-202612250307.html)
+  - **记者名**：未署名 | 2026-12-25T22:10:26+00:00
+  - **摘要**：Le cessez-le-feu de 48 heures à l'occasion de Noël entre la Russie et l'Ukraine a pris fin vendredi soir, ayant mené à une nette diminution des hostilités malgré des violations rapportées par les deux camps.
+- **标题**：[La Finlande soupçonne un avion militaire russe d'avoir violé son espace aérien le soir de Noël](https://www.bfmtv.com/international/asie/russie/video-la-finlande-soupconne-un-avion-militaire-russe-d-avoir-viole-son-espace-aerien-le-soir-de-noel_VN-202612250305.html)
+  - **记者名**：未署名 | 2026-12-25T22:07:05+00:00
+  - **摘要**：Un avion militaire russe est soupçonné d'avoir violé l'espace aérien de Finlande vendredi soir au large de Porvoo, en mer Baltique, a déclaré le ministère de la défense du pays nordique dans un communiqué.
+- **标题**：[Eure: un enfant de six ans et sa mère grièvement blessés, percutés par deux trains](https://www.bfmtv.com/normandie/eure/eure-un-enfant-de-six-ans-et-sa-mere-grievement-blesses-percutes-par-deux-trains_AD-202612250302.html)
+  - **记者名**：未署名 | 2026-12-25T21:49:47+00:00
+  - **摘要**：Un petit garçon puis sa mère ont été percutés par deux trains différents près de la gare de Bernay dans l'Eure (Normandie) ce vendredi. Ils sont tous les deux grièvement blessés. Les circonstances de ces accidents ne sont pas connues, des investigations sont en cours.
+- **标题**：["Nous prenons cela très au sérieux": la Finlande soupçonne un avion militaire russe d'avoir violé son espace aérien ce vendredi soir](https://www.bfmtv.com/international/europe/nous-prenons-cela-tres-au-serieux-la-finlande-soupconne-un-avion-militaire-russe-d-avoir-viole-son-espace-aerien-ce-vendredi-soir_AD-202612250301.html)
+  - **记者名**：未署名 | 2026-12-25T21:34:41+00:00
+  - **摘要**：Les autorités finlandaises soupçonnent un avion militaire russe d'avoir violé leur espace aérien ce vendredi soir. Le ministre de la Défense indique qu'une enquête a été ouverte.
+- **标题**：[Une adolescente âgée de 15 ans portée disparue en Meurthe-et-Moselle](https://www.bfmtv.com/police-justice/une-adolescente-agee-de-15-ans-portee-disparue-en-meurthe-et-moselle_AN-202612250299.html)
+  - **记者名**：未署名 | 2026-12-25T21:25:05+00:00
+  - **摘要**：Une adolescente âgée de 15 est portée disparue depuis la nuit du 23 au 24 décembre en Meurthe-et-Moselle. Un rassemblement est prévu samedi matin à la mairie de Bauzemont afin de réaliser une première battue pour la retrouver.
+- **标题**：[Guerre en Ukraine: ces quatre soldats ukrainiens sont restés coupés du monde pendant 320 jours](https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-ces-quatre-soldats-ukrainiens-sont-restes-coupes-du-monde-pendant-320-jours_VN-202612250296.html)
+  - **记者名**：未署名 | 2026-12-25T21:18:46+00:00
+  - **摘要**：Quatre soldats ukrainiens coupés du monde pendant 320 jours sont revenus du front et livrent leur témoignage.
+- **标题**：[États-Unis: un semi-remorque volé entraîne la police dans une course-poursuite](https://www.bfmtv.com/international/amerique-nord/etats-unis/video-etats-unis-un-semi-remorque-vole-entraine-la-police-dans-une-course-poursuite_VN-202612250290.html)
+  - **记者名**：未署名 | 2026-12-25T21:01:18+00:00
+  - **摘要**：Lancé à plus de 145 km/h, l'homme de 33 ans au volant du semi-remorque, aurait refusé de s’arrêter lors d’un contrôle. Un refus d'obtempérer qui devient une course-poursuite avec les forces de l'ordre à travers six comtés du Tennessee. Le chauffeur sera finalement arrêté et le camion immobilisé.
+- **标题**：[Discours de Noël: le roi Charles III met en garde contre les effets des nouvelles technologies](https://www.bfmtv.com/international/video-discours-de-noel-le-roi-charles-iii-met-en-garde-contre-les-effets-des-nouvelles-technologies_VN-202612250287.html)
+  - **记者名**：未署名 | 2026-12-25T20:25:23+00:00
+  - **摘要**：Le roi Charles III a appelé vendredi à ne pas laisser la technologie "éclipser" notre humanité, dans un message de Noël évoquant les bouleversements engendrés par l'intelligence artificielle.
+- **标题**：[Bébés défenestrés à Pantin: le suspect, qui nie les faits, présenté à un juge d'instruction samedi en vue de sa mise en examen](https://www.bfmtv.com/police-justice/bebes-defenestres-a-pantin-le-suspect-qui-nie-les-faits-presente-a-un-juge-d-instruction-samedi-en-vue-de-sa-mise-en-examen_AD-202612250280.html)
+  - **记者名**：未署名 | 2026-12-25T20:02:34+00:00
+  - **摘要**：Le parquet de Bobigny a annoncé ce vendredi soir que l'homme soupçonné d'avoir défenestré des jumelles à Pantin (Seine-Saint-Denis) sera présenté à un juge d'instruction samedi. Le parquet a précisé que le suspect a nié les faits en garde à vue.
+- **标题**：[2027 : Quel évènement va boulverser l'économie ?](https://www.bfmtv.com/economie/replay-emissions/c-est-votre-argent/video-2027-quel-evenement-va-boulverser-l-economie_VN-202612250300.html)
+  - **记者名**：未署名 | 2026-12-25T20:00:00+00:00
+  - **摘要**：Chaque week-end, offrez un coach à votre portefeuille, C'est Votre Argent : Marc Fiorentino vous donne les clés pour investir. Acheter ou Vendre ? Actions ou Immobilier ? Spécialiste des marchés financiers, il vous parle cash pour vous aider à faire vos choix en matière de patrimoine.
+- **标题**：["Cela nous porte et nous pousse à y croire": la mère de Luka, porté disparu depuis deux semaines, salue la mobilisation citoyenne](https://www.bfmtv.com/police-justice/cela-nous-porte-et-nous-pousse-a-y-croire-la-mere-de-luka-porte-disparu-depuis-deux-semaines-salue-la-mobilisation-citoyenne_AV-202612250278.html)
+  - **记者名**：未署名 | 2026-12-25T19:57:09+00:00
+  - **摘要**：La mère de Luka, un jeune homme de 21 ans qui n'a plus donné signe de vie depuis la nuit du 11 au 12 décembre à Kehl, a souligné sur BFMTV la solidarité des habitants de la commune qui apportent leur aide pour tenter de retrouver son fils.
+- **标题**：[Guerre en Ukraine: il y a eu quelques violations du cessez-le-feu dans les régions frontalières avec la Russie](https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-il-y-a-eu-quelques-violations-du-cessez-le-feu-dans-les-regions-frontalieres-avec-la-russie_VN-202612250277.html)
+  - **记者名**：未署名 | 2026-12-25T19:54:11+00:00
+  - **摘要**：La première trêve de fin d'année entre la Russie et l'Ukraine dure jusqu'à ce vendredi soir. Deux autres pauses ont été convenues sous l'égide des États-Unis, du 31 décembre au 2 janvier pour Nouvel An et du 6 au 8 janvier pour le Noël orthodoxe.
+- **标题**：[Argentine: Javier Milei prédit une "fin inévitable" de l’inflation et défend son bilan économique à dix mois des élections présidentielles de 2027](https://www.bfmtv.com/economie/international/argentine-javier-milei-predit-une-fin-inevitable-de-l-inflation-et-defend-son-bilan-economique-a-dix-mois-des-elections-presidentielles-de-2027_AD-202612250275.html)
+  - **记者名**：未署名 | 2026-12-25T19:18:47+00:00
+  - **摘要**：Dans son message de Noël, le président argentin a salué le recul de l’inflation, passée de 211% à environ 32% en rythme annuel depuis son arrivée au pouvoir. Mais malgré les progrès affichés, la hausse des prix reste supérieure aux prévisions du gouvernement, tandis que le chômage augmente et que l…
+- **标题**：[Face à l'IA, le roi Charles III appelle à ne pas laisser la technologie "éclipser" notre humanité](https://www.bfmtv.com/international/video-face-a-l-ia-le-roi-charles-iii-appelle-a-ne-pas-laisser-la-technologie-eclipser-notre-humanite_VN-202612250273.html)
+  - **记者名**：未署名 | 2026-12-25T19:10:39+00:00
+  - **摘要**：Le roi Charles III a appelé vendredi à ne pas laisser la technologie "éclipser" notre humanité, dans un message de Noël évoquant les bouleversements engendrés par l'intelligence artificielle.
+- **标题**：[Disparition de Luka: les mots d'Emmanuelle Gaugein, la mère du jeune homme](https://www.bfmtv.com/police-justice/video-disparition-de-luka-les-mots-d-emmanuelle-gaugein-la-mere-du-jeune-homme_VN-202612250272.html)
+  - **记者名**：未署名 | 2026-12-25T19:08:25+00:00
+  - **摘要**：Cela fait maintenant treize jours que Luka Gaugein est porté disparu. Le jeune homme de 21 ans n'a plus donné signe de vie depuis la nuit du 11 au 12 décembre à Kehl, première commune allemande après le passage de la frontière depuis Strasbourg.
+- **标题**：[Disparition de Luka: "La mobilisation citoyenne s'est organisée de manière spontanée", raconte Arieh Adida, adjoint à la mairie de Strasbourg](https://www.bfmtv.com/police-justice/video-disparition-de-luka-la-mobilisation-citoyenne-s-est-organisee-de-maniere-spontanee-raconte-arieh-adida-adjoint-a-la-mairie-de-strasbourg_VN-202612250269.html)
+  - **记者名**：未署名 | 2026-12-25T19:02:51+00:00
+  - **摘要**：Cela fait maintenant treize jours que Luka Gaugein est porté disparu. Le jeune homme de 21 ans n'a plus donné signe de vie depuis la nuit du 11 au 12 décembre à Kehl, première commune allemande après le passage de la frontière depuis Strasbourg.
+- **标题**：[Disparition de Luka: "On n'a pas plus d'informations", déclare la mère du jeune homme, Emmanuelle Gaugein](https://www.bfmtv.com/police-justice/video-disparition-de-luka-on-n-a-pas-plus-d-informations-declare-la-mere-du-jeune-homme-emmanuelle-gaugein_VN-202612250268.html)
+  - **记者名**：未署名 | 2026-12-25T18:58:55+00:00
+  - **摘要**：Cela fait maintenant treize jours que Luka Gaugein est porté disparu. Le jeune homme de 21 ans n'a plus donné signe de vie depuis la nuit du 11 au 12 décembre à Kehl, première commune allemande après le passage de la frontière depuis Strasbourg.
+- **标题**：[Plus d’un million de cadeaux à revendre sur leboncoin chaque année: les sites de petites annonces submergés après les fêtes, et 2026 ne devrait pas faire exception](https://www.bfmtv.com/economie/consommation/plus-d-un-million-de-cadeaux-a-revendre-sur-leboncoin-chaque-annee-les-sites-de-petites-annonces-submerges-apres-les-fetes-et-2026-ne-devrait-pas-faire-exception_AV-202612250266.html)
+  - **记者名**：未署名 | 2026-12-25T18:52:02+00:00
+  - **摘要**：À peine les cadeaux déballés, certains trouvent déjà preneur sur les plateformes de seconde main. Une pratique désormais bien installée chez les Français, qui profitent des fêtes pour faire du tri et récupérer un peu d’argent. Mais derrière la revente des cadeaux, les motivations évoluent, entre co…
+- **标题**：[Élection présidentielle, colère sociale: "La vie démocratique passe aussi par les mobilisations", explique Guillaume Roubaud-Quashie, porte-parole du PCF](https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-colere-sociale-la-vie-democratique-passe-aussi-par-les-mobilisations-explique-guillaume-roubaud-quashie-porte-parole-du-pcf_VN-202612250265.html)
+  - **记者名**：未署名 | 2026-12-25T18:40:14+00:00
+  - **摘要**：Alors que l'élection présidentielle s'approche, l'idée d'une primaire de la droite et du centre avec Bruno Retailleau, David Lisnard, Édouard Philippe et Gabriel Attal, elle semble s'éloigner. Le patron de Renaissance et candidat à la présidentielle assure que "l'important maintenant, c'est que cha…
+- **标题**：[Élection présidentielle, candidats: "Il faut qu'un tri se fasse", estime Marc Ferracci, député EPR](https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-candidats-il-faut-qu-un-tri-se-fasse-estime-marc-ferracci-depute-epr_VN-202612250264.html)
+  - **记者名**：未署名 | 2026-12-25T18:27:15+00:00
+  - **摘要**：Alors que l'élection présidentielle s'approche, l'idée d'une primaire de la droite et du centre avec Bruno Retailleau, David Lisnard, Édouard Philippe et Gabriel Attal, elle semble s'éloigner. Le patron de Renaissance et candidat à la présidentielle assure que "l'important maintenant, c'est que cha…
+- **标题**：[Cyberattaques en France, données volées: comment bien se protéger ?](https://www.bfmtv.com/societe/video-cyberattaques-en-france-donnees-volees-comment-bien-se-proteger_VN-202612250260.html)
+  - **记者名**：未署名 | 2026-12-25T18:07:51+00:00
+  - **摘要**：Le ministère de l'Intérieur a été la cible d'une cyberattaque, touchant une vingtaine de comptes de messagerie, une enquête a été ouverte. L’IA donne aux pirates une vitesse que les équipes de défense peinent à suivre. Mais leur épuisement vient aussi de plus loin: des décennies de logiciels fragil…
 - **标题**：[Ukraine-Russie: la guerre](https://www.bfmtv.com/international/europe/ukraine-russie-le-bras-de-fer-mondial_DN-201904150203.html)
-  - **记者名**：未署名 | 2026-12-24T17:27:23+00:00
+  - **记者名**：未署名 | 2026-12-25T22:40:48+00:00
   - **摘要**：Après des années de tension, le président russe Vladimir Poutine a relancé le conflit entre son pays et l'Ukraine - dirigée par Volodymyr Zelensky - en annonçant, le 21 février 2022, "reconnaître l'indépendance de la République populaire de Donetsk et de la République populaire de Lougansk", deux r…
+- **标题**：[Engin volant abattu en Finlande: la France condamne les "actions irresponsables" de la Russie](https://www.bfmtv.com/international/europe/engin-volant-abattu-en-finlande-la-france-condamne-les-actions-irresponsables-de-la-russie_AD-202612250258.html)
+  - **记者名**：未署名 | 2026-12-25T17:59:28+00:00
+  - **摘要**：Le ministère français des Affaires étrangères a condamné, ce vendredi, la violation de l'espace aérien finlandais, probablement par la Russie, après qu'un engin volant a été abattu par les forces aériennes.
+- **标题**：[Engin volant abattu en Finlande : Paris condamne les "actions irresponsables" de Moscou](https://www.bfmtv.com/international/asie/russie/video-engin-volant-abattu-en-finlande-paris-condamne-les-actions-irresponsables-de-moscou_VN-202612250259.html)
+  - **记者名**：未署名 | 2026-12-25T17:59:03+00:00
+  - **摘要**：Paris a condamné vendredi les "actions irresponsables" de Moscou, après que la Finlande a annoncé qu'un engin volant abattu mercredi dans son espace aérien était "très probablement" un missile de croisière russe chargé d'explosifs.
+- **标题**：[LES ÉCLAIREURS - Donald Trump fait monter la pression sur Cuba](https://www.bfmtv.com/international/amerique-nord/etats-unis/video-les-eclaireurs-donald-trump-fait-monter-la-pression-sur-cuba_VN-202612250242.html)
+  - **记者名**：未署名 | 2026-12-25T16:43:23+00:00
+  - **摘要**：Alors que les tensions entre Washington et La Havane se sont intensifiées, Donald Trump a affirmé jeudi qu'il déciderait "au cours des prochaines semaines" d'une éventuelle intervention militaire des États-Unis contre Cuba.
+- **标题**：[Face à l'IA, le roi Charles III appelle à ne pas laisser la technologie "éclipser" l'humanité](https://www.bfmtv.com/international/video-face-a-l-ia-le-roi-charles-iii-appelle-a-ne-pas-laisser-la-technologie-eclipser-l-humanite_VN-202612250233.html)
+  - **记者名**：未署名 | 2026-12-25T16:00:55+00:00
+  - **摘要**：Le roi Charles III appelle à ne pas laisser la technologie "éclipser" la compassion et la générosité, "lumière de l'humanité", dans un message de Noël évoquant les bouleversements engendrés par l'intelligence artificielle. "Alors que la chaleur blanche de la technologie brille toujours plus fort, n…
+- **标题**：[Guerre en Iran et au Moyen-Orient](https://www.bfmtv.com/international/moyen-orient/iran/frappes-en-iran_DN-202603020421.html)
+  - **记者名**：未署名 | 2026-12-25T15:12:16+00:00
+  - **摘要**：Israël et les États-Unis ont mené une série de frappes en Iran dans le cadre de l'opération "fureur épique", samedi 28 février 2026. Les opérations ont mené à la mort de nombreux responsables du régime des mollahs, dont l'ayatollah Khamenei. Dans la foulée, l'Iran a initié des représailles, ses for…
+- **标题**：["Des mesures spéciales": l'Iran a autorisé le passage de navires chinois par le détroit d'Ormuz malgré le blocus américain](https://www.bfmtv.com/international/moyen-orient/iran/des-mesures-speciales-l-iran-a-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_AD-202612250227.html)
+  - **记者名**：未署名 | 2026-12-25T15:12:16+00:00
+  - **摘要**：Le président du Parlement iranien Mohammad Bagher Ghalibaf a déclaré ce vendredi 25 décembre que son pays a permis à des navires chinois de franchir le détroit d'Ormuz malgré le blocus naval américain. Il a insisté sur la dimension stratégique des relations entre Téhéran et Pékin, qui partagent "de…
 - **标题**：[Volodymyr Zelensky](https://www.bfmtv.com/international/europe/volodymyr-zelensky-president-de-l-ukraine_DN-202212210320.html)
-  - **记者名**：未署名 | 2026-12-24T17:27:23+00:00
+  - **记者名**：未署名 | 2026-12-25T14:16:14+00:00
   - **摘要**：Né le 25 janvier 1978 à Kryvyï Rig, une ville industrielle ukrainienne au cœur d'une région majoritairement russophone, Volodymyr Zelensky a succédé à Petro Porochenko et est devenu président de l'Ukraine le 20 mai 2019. Avant de se lancer en politique, il s'était forgé une belle carrière dans la c…
-- **标题**：[Guerre en Ukraine: Vladimir Poutine assure que la trêve de Noël "est respectée par les deux parties", mais évoque des "violations mineures"](https://www.bfmtv.com/international/asie/russie/guerre-en-ukraine-vladimir-poutine-assure-que-la-treve-de-noel-est-respectee-par-les-deux-parties-mais-evoque-des-violations-mineures_AV-202612240455.html)
-  - **记者名**：未署名 | 2026-12-24T17:27:23+00:00
-  - **摘要**：Vladimir Poutine a assuré ce jeudi 24 décembre que la trêve de Noël entre la Russie et l'Ukraine "est respectée par les deux parties".
 - **标题**：[Vladimir Poutine](https://www.bfmtv.com/international/asie/russie/vladimir-poutine_DN-202108310680.html)
-  - **记者名**：未署名 | 2026-12-24T17:27:23+00:00
-- **标题**：[Emmanuel Macron, Friedrich Merz, Ursula von der Leyen: le message de Dmitri Medvedev, vice-président du Conseil de sécurité de Russie, aux dirigeants européens](https://www.bfmtv.com/international/asie/russie/video-emmanuel-macron-friedrich-merz-ursula-von-der-leyen-le-message-de-dmitri-medvedev-vice-president-du-conseil-de-securite-de-russie-aux-dirigeants-europeens_VN-202612240437.html)
-  - **记者名**：未署名 | 2026-12-24T16:44:39+00:00
-  - **摘要**：La trêve temporaire entre la Russie et l'Ukraine, mise en place à l'occasion de Noël, semble tenir jeudi, a déclaré le président russe Vladimir Poutine, selon lequel "elle est respectée par les deux parties" malgré quelques "violations mineures".
-- **标题**：[Guerre en Ukraine: "Côté russe, le cessez-le-feu sera appliqué", assure le porte-parole du Kremlin Dmitri Peskov](https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-cote-russe-le-cessez-le-feu-sera-applique-assure-le-porte-parole-du-kremlin-dmitri-peskov_VN-202612240429.html)
-  - **记者名**：未署名 | 2026-12-24T16:33:34+00:00
-  - **摘要**：La trêve temporaire entre la Russie et l'Ukraine, mise en place à l'occasion de Noël, semble tenir jeudi, a déclaré le président russe Vladimir Poutine, selon lequel "elle est respectée par les deux parties" malgré quelques "violations mineures".
-- **标题**：[Vladimir Poutine affirme que la trêve de Noël avec l'Ukraine "est respectée par les deux parties"](https://www.bfmtv.com/international/asie/russie/video-vladimir-poutine-affirme-que-la-treve-de-noel-avec-l-ukraine-est-respectee-par-les-deux-parties_VN-202612240425.html)
-  - **记者名**：未署名 | 2026-12-24T16:24:24+00:00
-  - **摘要**：Première de trois trêves de 48 heures prévues au cours des deux prochaines semaines, cette pause dans les hostilités, presque cinq ans après le début de l'invasion russe de l'Ukraine, a commencé à 21h01 GMT mercredi et doit durer jusqu'à la même heure vendredi soir.
-- **标题**：[Finlande : l'engin volant abattu viendrait de Russie](https://www.bfmtv.com/international/asie/russie/video-finlande-l-engin-volant-abattu-viendrait-de-russie_VN-202612240419.html)
-  - **记者名**：未署名 | 2026-12-24T16:11:57+00:00
-  - **摘要**：La Finlande a annoncé mercredi 23 décembre avoir abattu un engin volant, drone ou missile, qui avait pénétré dans son espace aérien en provenance de Russie. Un incident qui n'a pas fait de victimes.
-- **标题**：[Au moins 30 civils, dont des femmes et des enfants, tués par des "hommes armés" au Burkina Faso](https://www.bfmtv.com/international/afrique/au-moins-30-civils-dont-des-femmes-et-des-enfants-tues-par-des-hommes-armes-au-burkina-faso_AD-202612240413.html)
-  - **记者名**：未署名 | 2026-12-24T15:57:09+00:00
-  - **摘要**：Des "hommes armés" non identifiés ont tué au moins 30 civils, dont des femmes et des enfants, lundi 21 décembre près de Fada N'Gourma, dans l'est du Burkina Faso. Les tireurs, qui étaient "vêtus de tenues de l'armée" burkinabè, n'ont pas été officiellement identifiés et sont soupçonnés par certains…
-- **标题**：[Crise politique en Belgique: "Je déplore vivement que nous en soyons arrivés là", déplore le roi Philippe](https://www.bfmtv.com/international/europe/belgique/video-crise-politique-en-belgique-je-deplore-vivement-que-nous-en-soyons-arrives-la-deplore-le-roi-philippe_VN-202612240405.html)
-  - **记者名**：未署名 | 2026-12-24T15:02:20+00:00
-  - **摘要**：Le roi Philippe de Belgique s'exprime, ce jeudi 24 décembre, lors de son message annuel de Noël, dans la bibliothèque du château de Laeken, à Bruxelles. Son discours est axé sur la crise politique que traverse le pays.
-- **标题**：["L'impression d'assister à un cauchemar": au Pakistan, un attentat-suicide fait au moins 27 morts](https://www.bfmtv.com/international/asie/pakistan/l-impression-d-assister-a-un-cauchemar-au-moins-27-morts-dans-un-attentat-suicide-au-pakistan_AD-202612240394.html)
-  - **记者名**：未署名 | 2026-12-24T14:35:13+00:00
-  - **摘要**：Un attentat-suicide survenu dans le nord-ouest du Pakistan ce jeudi 24 décembre a fait au moins 27 morts et 37 blessés. Le drame s'est produit lors de funérailles dans la province de Khyber Pakhtunkhwa.
-- **标题**：[Pérou, Paraguay, Bolivie... Le phénomène El Niño fait des ravages en Amérique latine, des dizaines de morts recensés](https://www.bfmtv.com/international/amerique-latine/perou-paraguay-bolivie-le-phenomene-el-nino-fait-des-ravages-en-amerique-latine-des-dizaines-de-morts-recenses_AD-202612240392.html)
-  - **记者名**：未署名 | 2026-12-24T14:14:22+00:00
-  - **摘要**：Plusieurs pays d'Amérique latine ont été touchés par des pluies torrentielles, et dans certains cas des inondations, depuis plusieurs jours, laissant derrières elles plusieurs morts. Des phénomènes climatiques liés à l'actuel épisode d'El Niño, officiellement le plus intense jamais observé.
-- **标题**：[La trêve de Noël en vigueur entre la Russie et l'Ukraine, les deux pays s'accusent de violations](https://www.bfmtv.com/international/europe/ukraine/la-treve-de-noel-en-vigueur-entre-la-russie-et-l-ukraine-les-deux-pays-s-accusent-de-violations_AD-202612240361.html)
-  - **记者名**：未署名 | 2026-12-24T13:17:42+00:00
-  - **摘要**：Première de trois trêves de 48 heures prévues au cours des deux prochaines semaines, cette pause dans les hostilités, presque cinq ans après le début de l'invasion russe de l'Ukraine, a commencé à 21h01 GMT mercredi et doit durer jusqu'à la même heure vendredi soir.
-- **标题**：[Le ministère russe de la Défense accuse les forces ukrainiennes d'avoir violé la trêve à 346 reprises avec des attaques de drones et d'artillerie](https://www.bfmtv.com/international/asie/russie/video-le-ministere-russe-de-la-defense-accuse-les-forces-ukrainiennes-d-avoir-viole-la-treve-a-346-reprises-avec-des-attaques-de-drones-et-d-artillerie_VN-202612240331.html)
-  - **记者名**：未署名 | 2026-12-24T11:49:32+00:00
-  - **摘要**：Le cessez-le-feu à l'occasion de Noël entre Moscou et Kiev est en vigueur jeudi malgré de premières violations rapportées par la Russie, le président ukrainien Volodymyr Zelensky et les Européens appelant de leur côté à saisir cette occasion pour le prolonger jusqu'à janvier. Première de trois trêv…
-- **标题**：[Texas: trois ouvriers tués et et trois autres blessés dans un effondrement sur un chantier](https://www.bfmtv.com/international/amerique-nord/etats-unis/video-texas-trois-ouvriers-tues-et-et-trois-autres-blesses-dans-un-effondrement-sur-un-chantier_VN-202612240328.html)
-  - **记者名**：未署名 | 2026-12-24T11:46:52+00:00
-  - **摘要**：Trois ouvriers sont morts et trois autres ont été blessés mercredi 23 décembre dans l'effondrement d'un entrepôt en construction dans le sud du Texas, près de Laredo (comté de Webb), à proximité de la frontière mexicaine.
-- **标题**：[Deux Youtubeurs australiens auraient placé un mouchard dans un porte-avions britannique](https://www.bfmtv.com/international/oceanie/australie/video-deux-youtubeurs-australiens-auraient-place-un-mouchard-dans-un-porte-avions-britannique_VN-202612240318.html)
-  - **记者名**：未署名 | 2026-12-24T11:29:48+00:00
-  - **摘要**：Deux Youtubeurs australiens affirment avoir réussi à cacher un traceur connecté à bord d'un porte-avions britannique. Une révélation qui a poussé la Royal Navy à ouvrir une enquête, alors qu’elle assure n’avoir retrouvé aucun appareil à bord.
-- **标题**：[Bolivie : des mineurs secourus dans une mine d'or inondée](https://www.bfmtv.com/international/video-bolivie-des-mineurs-secourus-dans-une-mine-d-or-inondee_VN-202612240306.html)
-  - **记者名**：未署名 | 2026-12-24T11:06:24+00:00
-  - **摘要**：Au moins 25 ouvriers pris au piège par une crue éclair dans une mine d'or de l'ouest de la Bolivie ont pu être secourus mercredi, après de fortes pluies liées au phénomène El Niño, selon les autorités, qui ont fait également état d'un mort.
-- **标题**：[Le correspondant de BFMTV en Ukraine livre les coulisses de cette image impressionnante d'une frappe russe sur un pont](https://www.bfmtv.com/international/asie/russie/video-le-correspondant-de-bfmtv-en-ukraine-livre-les-coulisses-de-cette-image-impressionnante-d-une-frappe-russe-sur-un-pont_VN-202612240286.html)
-  - **记者名**：未署名 | 2026-12-24T10:49:21+00:00
-  - **摘要**：Ce jeudi 24 décembre, la Russie a accusé l'Ukraine d'avoir violé la trêve de Noël avec des attaques de drones et d'artillerie. Le ministère russe de la Défense a déclaré avoir recensé "346 violations de la trêve", qui a commencé mercredi soir et doit durer jusqu'à vendredi soir. Deux autres trêves…
-- **标题**：[Guerre en Ukraine: la trêve violée à plusieurs reprises, Zaporijjia fait état d'une frappe de drone russe](https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-la-treve-violee-a-plusieurs-reprises-zaporijjia-fait-etat-d-une-frappe-de-drone-russe_VN-202612240280.html)
-  - **记者名**：未署名 | 2026-12-24T10:43:03+00:00
-  - **摘要**：Ce jeudi 24 décembre, la Russie a accusé l'Ukraine d'avoir violé la trêve de Noël avec des attaques de drones et d'artillerie. Le ministère russe de la Défense a déclaré avoir recensé "346 violations de la trêve", qui a commencé mercredi soir et doit durer jusqu'à vendredi soir. Deux autres trêves…
+  - **记者名**：未署名 | 2026-12-25T14:16:14+00:00
+- **标题**：[L’Ukraine et la Russie s’accusent mutuellement de violations à l’approche de la fin de la trêve de Noël](https://www.bfmtv.com/international/europe/ukraine/l-ukraine-et-la-russie-s-accusent-mutuellement-de-violations-a-l-approche-de-la-fin-de-la-treve-de-noel_AD-202612250219.html)
+  - **记者名**：未署名 | 2026-12-25T14:16:13+00:00
+  - **摘要**：Le ministère russe de la Défense a accusé ce vendredi 25 décembre l'Ukraine d'avoir violé à plus de 3.000 reprises la trêve de Noël de 48 heures, qui doit prendre fin ce vendredi à 23h. L'Ukraine a également dénoncé des "violations" de Moscou, et ce vendredi, les autorités de la région orientale de…
+- **标题**：[De Kiev à Nairobi en passant par le Japon: tour du monde en images des célébrations de Noël](https://www.bfmtv.com/international/de-kiev-a-nairobi-en-passant-par-le-japon-tour-du-monde-en-images-des-celebrations-de-noel_AN-202612250217.html)
+  - **记者名**：未署名 | 2026-12-25T14:06:32+00:00
+  - **摘要**：À travers le globe, des millions de personnes célèbrent Noël, sous différentes cultures, conditions météorologiques ou contextes politiques.
+- **标题**：["Nous n'aimons pas qu’on nous menace": Cuba met en scène sa préparation à une éventuelle intervention américaine](https://www.bfmtv.com/international/amerique-latine/nous-n-aimons-pas-qu-on-nous-menace-cuba-met-en-scene-sa-preparation-a-une-eventuelle-intervention-americaine_AD-202612250210.html)
+  - **记者名**：未署名 | 2026-12-25T13:39:18+00:00
+  - **摘要**：Au moment où Washington accentue sa pression contre Cuba, l'île communiste met en scène sa défense militaire. Le président cubain a appelé "poursuivre et intensifier leur préparation" au combat.
+- **标题**：[Finlande: l'engin volant abattu "probablement" un missile russe chargé d'explosifs, l'ambassadeur russe convoqué par Helsinki](https://www.bfmtv.com/international/europe/finlande-l-engin-volant-abattu-probablement-un-missile-russe-charge-d-explosifs-l-ambassadeur-russe-convoque-par-helsinki_AD-202612250207.html)
+  - **记者名**：未署名 | 2026-12-25T13:16:09+00:00
+  - **摘要**：Le président finlandais a déclaré ce vendredi 25 décembre que l'engin volant abattu mercredi dans le centre de la Finlande était "probablement" un missile de croisière russe transportant des explosifs. Helsinki a convoqué l'ambassadeur russe.
+- **标题**：[Noël : lE pape Léon XIV appelle à "un réveil des consciences" face aux "avancées technologiques"](https://www.bfmtv.com/international/video-noel-l-e-pape-leon-xiv-appelle-a-un-reveil-des-consciences-face-aux-avancees-technologiques_VN-202612250200.html)
+  - **记者名**：未署名 | 2026-12-25T12:55:27+00:00
+  - **摘要**：Le pape livre ce dimanche 25 décembre 2026 la bénédiction "Urbi et Orbi" depuis la basilique Saint-Pierre de Rome, au Vatican. Il s’est déjà exprimé hier en soulignant espérer que la "paix de Noël" se répande dans le monde entier dans son homélie lors de la messe de la veille de Noël à la basilique…
+- **标题**：["Bientôt, nous aurons beaucoup de paix", affirme Donald Trump en répondant à des appels pour Noël](https://www.bfmtv.com/international/amerique-nord/etats-unis/video-bientot-nous-aurons-beaucoup-de-paix-affirme-donald-trump-en-repondant-a-des-appels-pour-noel_VN-202612250198.html)
+  - **记者名**：未署名 | 2026-12-25T12:49:31+00:00
+  - **摘要**：Le président américain Donald Trump a répondu à des appels téléphoniques pour Noël, aux côtés de la Première dame, Melania Trump ce jeudi 24 décembre.
+- **标题**：[À Kiev, des habitants défilent à l'occasion de Noël, profitant de la trêve avec la Russie](https://www.bfmtv.com/international/europe/ukraine/video-a-kiev-des-habitants-defilent-a-l-occasion-de-noel-profitant-de-la-treve-avec-la-russie_VN-202612250189.html)
+  - **记者名**：未署名 | 2026-12-25T12:06:46+00:00
+  - **摘要**：À Kiev, des habitants ont défilé ce vendredi 25 décembre à l'occasion de Noël, profitant de la trêve avec la Russie qui est en vigueur jusqu'à la fin de la journée.
 
 ### LCI（法国新闻频道 / TF1 Info）
-- **标题**：[Réveillon de Noël : pourquoi la CRS 8, unité spécialisée dans le maintien de l’ordre, est déployée à Strasbourg - TF1 Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUFBfVkdkQWpxcFllQjZ1SmF1Mnl0WFk2V0RmUkNCbFhBcGJnQ2tyd0daUzlBc1FGQTBEZ1FSenNRaGNaMEZ1SzQzS29uU3ZPel8xM2JMdWZuOXZnTTVYYXRaTlBGZ0pXUXUxRnJxUE1ZdTlMN3FSN1FVcTFHYUZXemlOZ0dXX0JBd2NxQ3VsNEdfNS01MnBkVEtCaXZlbktPVE1Kekt3M2Itc1Y1SXNGQlVqTTB4N01rOW5FcTgtRk9FZVdZR2VWMGNkWG13b3NCVGpDdjNUS1dKVjl1S2pnMUZTZVRaYWhLLThENnJRakc1TkVkcm9YYWMzeUxyelU?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:42:20+00:00
-  - **摘要**：Réveillon de Noël : pourquoi la CRS 8, unité spécialisée dans le maintien de l’ordre, est déployée à Strasbourg TF1 Info
-- **标题**：[Certains virements bancaires seront impossibles pendant 3 jours : on vous explique pourquoi - TF1 Info](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMmpoSkpoNjlUWTdnTF9SY3pQZWdmRHQwTjlFb2ZKTWJKMEdwSzVSOC1OMDltSm4zN0stWUZYc0ZJZ3ViRVRIUE1SY3p4Q3IwQ2hTSFloSTNsM205QzV4LWVYM1hSUUs1RWhKdHpWb05EQmJ2QWZrajFqc0NXX19TdS1tSDNXaHpwenNpWE9GSmJWYS02c0lpR2J1R01zT0xrV0Q0NThkbWlZZ1JfRHF1WHF1ODdPbUFadjhIMmFkWXZjOW5felN1NkZTOWNYNDFxMUFISjY1YUdEaG9CNzh3TTN1SFA?oc=5)
-  - **记者名**：未署名 | 2026-12-24T14:00:10+00:00
-  - **摘要**：Certains virements bancaires seront impossibles pendant 3 jours : on vous explique pourquoi TF1 Info
-- **标题**：[Au moins 26 mineurs piégés 40H dans une mine d'or en Bolivie secourus après de fortes pluies liées à El Niño - TF1 Info](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZlpNaHZKWmNnam9FUl90cWVwLVJsUndXQ3lzZUgxNjRUM2VlWHByQW1hLTBCZFdyNHhfdUlDOUNhNmdNOTVmLThRUDdydzV6MkUwM2w2OWU4UUl4NUxaNlk2WFhsSHdWdlNrVnFXTUd1WHcwRHUtbGVyVXUxSXNWSldLeUJNVmVIVldXeDlzYVIwS2Fmc3lublVYY2NuOGZFNnNLc0FIU2stRm1CRzdlNHNnUFhabEowWFN5MlQzamktMU0xU1hNTjdpTEIyVXVKYzhUckI1cEpmenRuWkFmV2pCUW41eGhKYlZva2Y2bnpMWU0xYUZTTHlnUW5jQQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T13:10:08+00:00
-  - **摘要**：Au moins 26 mineurs piégés 40H dans une mine d'or en Bolivie secourus après de fortes pluies liées à El Niño TF1 Info
-- **标题**：[Morbihan : une femme et un jeune promeneur qui tentait de la sauver meurent noyés - TF1 Info](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNamh3aDV1NEVRQTItZUw1MTZDdHFoRkowLV9oZU9DNjNtc09tMjhqdWpMaDh6eHptenZOTnloTkpQa2U5ZkY3RzNRT1V0TFhJMzJ5YVRheGc0VU9uR2ZBZzk1SjZocUx3VFd4UmdnTWlFSVpyMkQ4RkZOUVRUZ1IxSWdXelFxV2ZSS2toVWhIR042ZDhFT2swQThDQXoyZEFUZzRnVnNVOEdJTVBad3ZMbEtBbnlLdVdBd3AxdDRNR1pLVDJvUXBUZnVleFdyd3VldlIwVHE0YTlIQQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T21:46:13+00:00
-  - **摘要**：Morbihan : une femme et un jeune promeneur qui tentait de la sauver meurent noyés TF1 Info
-- **标题**：[Cuba : Trump dit qu'il décidera dans les "prochaines semaines" d'une éventuelle intervention militaire - TF1 Info](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdjIyLVpBQWh4MzIwTklqOV9QVEFsQV84NXZQaWk5d2ZkTWxhMTZqS2E5SC1MTUZJRU9tRDNMbkRjMTZ0WVBTYWpXSUgxVU1aWjl0WFNucm9xVHJWUWFXeDEyakF3U3JZZVd6T2lBc2paTGRvZk5xSXJ0cm9acVZ5NXNmSXdvYUFBU2h3Wmh5c2g5UWxscE5Ybm1Eb0NOTm0zNEZFTFNST0xWTjhNOVJBSTJhYjhyMTl6Q2Q4aXM5dlZqRkc5ejQyWUF1UjBEdHFPUzZEZFREVWt0VHBLZ3h6bEp3?oc=5)
-  - **记者名**：未署名 | 2026-12-24T20:07:35+00:00
-  - **摘要**：Cuba : Trump dit qu'il décidera dans les "prochaines semaines" d'une éventuelle intervention militaire TF1 Info
-- **标题**：[Rappel produit : ne consommez pas ces rôtis pour le réveillon de Noël, ils peuvent être contaminés à la salmonelle - TF1 Info](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZm1sS0hsSmV2UnVZM0ZBSEtUMVRBWTRGWUZBU3FIYVlqTDJyMHpXdW9jUlRuZDJBYmphSktYa3dudnlXVm1kNW5YcW1tVmdEbzFZS2JWU0xGYnNhZWxqTmV2UTBoVE9lTTAwTGN0NkxTZW9vbFVaMVVGdUcycWZkTm9MVExHcFpjOWhCNE03TGx6QVc5REdOeGptYnd1VmJLTjJLOWFpQk41TTFYaEtDWlNiQWh1Q0RNQWJqX01QZWhjQm5zeGpYaWF3VEZEVjdBanlSVXdIWEljWG9VVUxiWS1aaXR3aU90?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:38:21+00:00
-  - **摘要**：Rappel produit : ne consommez pas ces rôtis pour le réveillon de Noël, ils peuvent être contaminés à la salmonelle TF1 Info
-- **标题**：["Banalisation de la violence" et "aveu d'impuissance totale" : la "garantie émeutes" pointée du doigt par Nicolas Doze - TF1 Info](https://news.google.com/rss/articles/CBMikgJBVV95cUxPNDFXcVlranYwajJIYlV5NjNVWFhtRTBJYjVvTVRxOGZQMGpWU1dtNWQxY0N4N29ZdHBSQTg3cVBWSlp3ODcxTVR2TC12RVNwSkZjbkpJZEMwOXRlOFlQT0hRUkdJOVVjS1pKVGJpWVhDV0twazFSOV9lQzZwb1c3c09tczBpeW1KTlVGUVJFMnMtal81NnZVdzRQNWtDd1NjYjZaTWtyMGtyLUNuUTZKODlrT1VrVlExaU9CSXB6bjZaNGNvVnNPUHp1Ty1zcFYyLW5NNTdtTjcxbnNodGtIWHhHRzFucXE4ZjZ3eTFDTndlQmdmUHhuNmN3MENrWmtwN2lnNXB2OXF6eFRaVHB6ZVV3?oc=5)
-  - **记者名**：未署名 | 2026-12-24T15:36:09+00:00
-  - **摘要**："Banalisation de la violence" et "aveu d'impuissance totale" : la "garantie émeutes" pointée du doigt par Nicolas Doze TF1 Info
-- **标题**：["Je pense que c’est plus sage" : Jérôme Guedj, soutien de Raphaël Glucksmann, se réjouit sur LCI de la modification des dates de l’élection présidentielle - TF1 Info](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNZ041X2hFakhKQW1SZEdwSUZDRGRYaFBodUpNd0QxRFNsNFgwdnNITklMcFV4VWVMN0FaSloxVVBIcWpHQmo1NzBjR2FsM0RSMVJuS3JnSUZ6Q0xlT0VONXA1NlU2elRwbjVkSFJLVHVCeUVKWk03cm9GNnhER2J2WTR0RVpIZi11cHNKSEg0U3QzZXFqRXhqNTNOVDRKTFIybnVFRjhscTNRdm5lQ2lLTnNXQkpVQzQzblExd1o0bHkzOTV3OGJQTjFjOGJwMllyUkM1Z2JBMGNmN2Z2OElMVkNJUURrSkZKSEs1VWV0N1pyVkpwbDNKa0x0cU10MTIxQVRadldmcjNuNUNCSmxjUmhZNXlMQmVuY0ppMV9wWWxsNm9GUjVobHpfc1J3Wld3SHl5T2ZWVnk0dF9XZTlFU1h5MWRIY0JB?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:06:33+00:00
-  - **摘要**："Je pense que c’est plus sage" : Jérôme Guedj, soutien de Raphaël Glucksmann, se réjouit sur LCI de la modification des dates de l’élection présidentielle TF1 Info
-- **标题**：[VÉRIF' - Un "nouveau coronavirus mortel" se répand-il vraiment en Chine ? - TF1 Info](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPN05BUW9hQzJZZGZzc29iOWFfbmxiSk9CNlBhNG9MdFFWSTlYLXBTNGtFWWhqdFNtMF9nQW9vR3VzYkhfRWk3eXBQcVl1ZTltN1pMOU1ULXZ5MTI3aHdBV3N6TVlBZDVjT1FHa1lDdFhxelNyS2U3cUhiZ3NGUFhTYkp3Rl9aTmhTemxpZ2lnSDByby1pWk5La1NqbnJBNmZxYk9yX1ZHNkNkWVhheDJtSjU4M2lEcFZtaHhUN3paTjVSR29hZ2pVbVJPZ1RCQlNrRTAyejZVWkY5TTZPUWRJ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T17:29:52+00:00
-  - **摘要**：VÉRIF' - Un "nouveau coronavirus mortel" se répand-il vraiment en Chine ? TF1 Info
-- **标题**：[Panne sur l'ISS : deux astronautes sortent en urgence dans l'espace la veille de Noël - TF1 Info](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcGtYNS1Lci1Xc1F5WF9yU090Z2ZIMVlIMmY4bzRJTWxLbk85TXNWcWNsei1Wa29wclUtNUNIMHpGbC1mbzVHNWxFbEJtSUlncllJVkgxX0lUNTdvQ3RFSl9tamNXSWNLSENEeVFMaXEtV0xNd242ZXM0VDZOZmdVd2RFU1pxeG5NR05VcFhQNjdtUmMtTUZUQmRmQjVWQkRiUENMdE1zbnVjYXJST01wdnZiYzhjNXlwSmpNQzlMSVFIR0NjdGhDU0xkU3dXb2c4dUJ1WWpJSXdCRXFZR2pSMTdoZw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T17:08:19+00:00
-  - **摘要**：Panne sur l'ISS : deux astronautes sortent en urgence dans l'espace la veille de Noël TF1 Info
-- **标题**：[Titres-restaurant : la loi qui pérennise leur usage au supermarché promulguée au Journal officiel - TF1 Info](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNemZQR3FUNFNhelpWMXRtQ2plRTlXb0k1SGNuY0E3QU1PbVpqSXJ1d1NWYWRvRmEtZHdrenJmZm8zVnpWdlJkVTlDRHp0MFQtekJ6dG5jcUFtdHc2bGlGeGpiTjFidHJsclFqRmYwaFgwTk5rT1F2UGtYQ3JUZk5mNTN5a0RQbkk2ekVlZmIyWEFnUFNNOWhQbnNjY1Uzc2FleVk3ZmRaWllkbGZnMU5NWkdYY3RNZktiaDBILU1zeHVTWTNldWd6c0FQX2swNlgzeU53bGhHXzFocjJW?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:36:20+00:00
-  - **摘要**：Titres-restaurant : la loi qui pérennise leur usage au supermarché promulguée au Journal officiel TF1 Info
-- **标题**：["Cher Père Noël, merci pour ce merveilleux cadeau" : l'ex-Miss France Amandine Petit enceinte de son premier enfant - TF1 Info](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSlA1MjVoMGJzY0ZLTDVFOXczTVUtSHlta0ZXNlRJMWVyNFlUZndVMFdNcFVQNFRhQXpYcV9VcGM5THRiMmg5SHVzZHhWXzhFd20xTEE1RVhFcmR4WlR1QjUtX0dtVEpKNkRkNGYzTTQzQWhyR1lrdDVsWXQtU2oxR0pBS0tURUY0cHowN1ZwM3d5WE9ucDZuNU9rclpIVVMwUUxhd1A5b1F2YWRVNlVJWG1nTG92dzlUb25WQVI2dVF2cTR6T1FFVXFLTGdQTXBUZmI2SlhkV0wtVm81QWduazJ2UTFNTXQ1UUE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:20:10+00:00
-  - **摘要**："Cher Père Noël, merci pour ce merveilleux cadeau" : l'ex-Miss France Amandine Petit enceinte de son premier enfant TF1 Info
-- **标题**：[Un homme poignardé à mort par un résident dans le hall d'un immeuble près de Nancy - TF1 Info](https://news.google.com/rss/articles/CBMi1gFBVV95cUxON3BUb3liMTBuQ2V6VzVrY0RrblFnRTNEcDBFeEktSkFFekNFR1N4RXh4RGdvMS1pbC00dEtCZURZN3c2dzM1QTVuYkg5a1d0NFltdzliNTFLdjVPMXhNeFNDSUtycnM5VEM4UE1LcE5IUnkwNzczek1OckRDQWpZMmJ1cGNMa2c2MjRtRGQ4SFNYOTRqQzR3ZDJ0VzFuZkU0V3FFSXJYLU1ISHY3WWkzY1g3UGI5aHVpYjJ6VEk3RDJSOVdkYWJwa0dFSnRIWnlZbkNlWG9R?oc=5)
-  - **记者名**：未署名 | 2026-12-24T14:11:28+00:00
-  - **摘要**：Un homme poignardé à mort par un résident dans le hall d'un immeuble près de Nancy TF1 Info
-- **标题**：[Les avions les plus bruyants seront totalement interdits à Paris-Charles-de-Gaulle à partir de 2033 - TF1 Info](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMi1rUk5hU0hraWdsdFM2YXNnTVNrck1RemJSYk5MTFFlT1NYS0JQQ2NjR1BFV0xWWWtUMVdfeVQ0c2tCbndrZEJveFhRWEtpYnhMbFFTX3prZ0h3bmNfdzhZekxrYU9NRUtUOUFpdi1PcWhzWXZRVGRFMGxPUDl1S0F4UWljUVk5ajhucjBaZlR6Qm50M04wVlZBblhtTHVFSzFQUTNuNkpGczJ5TjhxSGRHeEM1ajZLMDBiM2VRUDRnaXdqYTNMNzlTQTZVS3lrTktQTkpzTFhYSEU4QmFn?oc=5)
-  - **记者名**：未署名 | 2026-12-24T12:46:28+00:00
-  - **摘要**：Les avions les plus bruyants seront totalement interdits à Paris-Charles-de-Gaulle à partir de 2033 TF1 Info
-- **标题**：[Macron demande à l'Iran de faire cesser les "actions hostiles" contre la France, Téhéran dément - TF1 Info](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUFVeG1FSFcxdVhqMWtnODBYbENoSlRfV3BrT1NLczJOSVB0bkFZZkJxNkpYcGNFUUkwR1pKRjNnM1dIWkV0VVZVVGFsWXVlX19zUlFGdFZzekpGNkZBc0lzN183cnZweEFoVWRZNVd4Tm5aVXUzemthTlFDWHNXZEJYZFd3cmJ4V1R3dWRIV2R2NFcwZTlhNHRJVUdzZjYzcHNIWEFpYzc4NWdGaDFMSE5tMGFoRWpJYTdRaEFBY3JuNm5obzhxeTRsTFVWd09hVVJtME1B?oc=5)
-  - **记者名**：未署名 | 2026-12-24T14:44:39+00:00
-  - **摘要**：Macron demande à l'Iran de faire cesser les "actions hostiles" contre la France, Téhéran dément TF1 Info
-- **标题**：[Cancer du pancréas : Emmanuel Macron promet "un accès accéléré" au Rasonque, traitement novateur au cœur du combat de Valérie Paecht - TF1 Info](https://news.google.com/rss/articles/CBMigAJBVV95cUxObE0zeG5RSHZqUlQyd0FvdGJocVBBaG5YVjBOa1V2RTRIS3FEakRQMk1tSTVDSVZJdTE1LXBBSmtJX2tUR1pQZU42Vm0wNDQ3RHJYTW9lODNkdU82MW8tSlpLTXRjajBORVRxZnBla3IyRXNOLTB0TVNLNF96MHJvX0sySXBSTTI4LW95ZGdhcWlqNzhyeE9IM3hoanQ0bmpDM2ItQmFvQUFlZWJ4MkNhaHVoNm93QmZReDc3OGdUYmluOG9jOE1Cbjk3Nzc2d01nWVRUUkVSQ001UkhIUWwzdHFKcWgtTFpvMmxubmx0SDdjTzh4VDhTNWMzdUNlUG9S?oc=5)
-  - **记者名**：未署名 | 2026-12-24T16:10:57+00:00
-  - **摘要**：Cancer du pancréas : Emmanuel Macron promet "un accès accéléré" au Rasonque, traitement novateur au cœur du combat de Valérie Paecht TF1 Info
-- **标题**：[Foie gras : origine France pas garantie - TF1 Info](https://news.google.com/rss/articles/CBMinwFBVV95cUxOYm94SEJIRUpiUGxqNTFsMDJqSDhtcHVLZHVERTNiY0RGLTB1MDlsOVJrd2VUTzJnZXhpVkVZV2dwdXBxVHlPUW8wQlV4T0lHS09keUNKeE4tNHh4YTJkdEdOZ3JkVm9tQld6YlNOeWF6V3BlSzFkb2NjWkEwWnFlTGxOeVRQcU1NV0ZHT0habmVlODNtSTBSX3J6Z01NWE0?oc=5)
-  - **记者名**：未署名 | 2026-12-24T21:10:16+00:00
-  - **摘要**：Foie gras : origine France pas garantie TF1 Info
-- **标题**：[Bientôt un camembert 100% américain ? Une loi menace les appellations d'origine protégées européennes - TF1 Info](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUjEwVUdpcFVNbkg4dGxSdkhpdTllMnFDRFk1U21hcDVEdW5HNkNpTTJkLWUtRHZ2blZqalZqem8xMTdjckxTcWNlLXgzMmNqd2FyYkg3OHJqQVNrN1dfNzRpWTZoS0cyN1lBZEQ5anJTZmZUaDBTWF8wOWJMR2dtX3h6d1FRd3MwbndhRlM0ODR2cUNtTEViTEhlcEV4UjJnQnBDcktJeDhIWHJsLVFodEgwZFA0cnE4UDZwVkF4SUttc0JaSzdrdE11bGlwUHZOcE1sbEhyVVM3ZHhnREFuLWZDYUhGWkNvVmszV2pfS3FtMC05MjdaQlZ3UEtydw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T18:58:29+00:00
-  - **摘要**：Bientôt un camembert 100% américain ? Une loi menace les appellations d'origine protégées européennes TF1 Info
-- **标题**：[Ils cuisinent un réveillon de grand chef à petit prix - TF1 Info](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdzBSTkNWd0NTLXJqenNjbTd3T0JocHdMaVp3cjZ6QnlnRkQzaWhrdnZxU1NKTDYxVzI2djJqb1ZlYklra3lfVUY1cmNuUVlFRUhYajdOR19OX0R1YzlTZW9vRzBlMjdHQldGdjRaNno2SUptbUVzeW9YckZLaWlaeGsxMTMyRTE4QnlVM3pzRmxoSXg4c2huXzVuZjVHaEJNZ1BCV0RiUEQyWDV2MWt1QmRndDM3N0ZXTWJYaGtUTlU0SXhVTFl6c2h3?oc=5)
-  - **记者名**：未署名 | 2026-12-24T13:05:11+00:00
-  - **摘要**：Ils cuisinent un réveillon de grand chef à petit prix TF1 Info
-- **标题**：[Un don si important - TF1 Info](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWZwTUVvNHkycy1lNHYxY0ZBam1nRmw1b3Q3NmtaMXdMQUo4MEZEdW5uWGxkQUVrQWtrSGVEOG9IbHJSREVxQVRxSzdSTERtZkVSQ0p5c3ZDbDNlcExRZ19KLUlqRUtxQ2N6RUk4eGduaGtxY3dsdV9Qd3JNZjV5X2dzc2sxNFlaaUE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T13:10:16+00:00
-  - **摘要**：Un don si important TF1 Info
-- **标题**：[Calcul du loyer : quelle surface prendre en compte ? Le 13H à vos côtés - TF1 Info](https://news.google.com/rss/articles/CBMizgFBVV95cUxNaGZ2TFNYaU9odEkwZHJNT2Jlc1BsYUdrUFhfd1RpcnlYb2xfcUFpNmxvRUM4VVlBUjEzM3c2MVI3bEU4UWRpY0RBclh4WndXTEhlaHE3b0tGYnRGeDgwM3pIMlJ3SExDZXZzU2RTWkk1c3A4TGFPOURLZklOekZkUFVCdXZVYnBPdU1TWmJlaGV1aTYya0hYaHRUei1lR0l2OVBmSW1MN01uajRfendHQXhvTlRmaE5fdk9NTHhFcG5LLWlsQTQ0aW1lN1dQQQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T13:20:18+00:00
-  - **摘要**：Calcul du loyer : quelle surface prendre en compte ? Le 13H à vos côtés TF1 Info
-- **标题**：[L’effervescence dans les rayons - TF1 Info](https://news.google.com/rss/articles/CBMilwFBVV95cUxOd0pGZ0hFMUQ1TTRmUnNOY2xPbVFPaXRBaHkwN09YQmtZb1FDRGFDSTkwQWVtOWJFNURYdzE5aTUyZXBqWUlYUmV3eXBoVzNfa29ReTh5VUo5b0xIRWNPM3Mtc2VNTF9kckZueFA4YXIwalNNd0lQNEdNTVZ4bUNxZi1xVVhJb1dXZjlfNzVwZklzbUZoOXpz?oc=5)
-  - **记者名**：未署名 | 2026-12-24T13:20:16+00:00
-  - **摘要**：L’effervescence dans les rayons TF1 Info
-- **标题**：["La moitié des maisons n'a pas encore été réparée" : quatre mois après la tornade, la détresse des habitants de Pomas - TF1 Info](https://news.google.com/rss/articles/CBMikwJBVV95cUxQaFE3YzVkRzlXNjgtcmJmY0ZtdUtjcGUwR1NVZ1VCRWcyaXdseURyR3k2TEdCLXZVOVBMWTUwNENwMFdOT1ZOa0w4UmhHMXpya3dFNXpKNVRwelltT3IxZjQ3RjlPNWU2N3U4RVZKdXBKSnA0LWRJRXlDSzFyMnRKT2J1SEtiV3otXzhpMTA1SEpmUURJRTBIZXF2NmpiYkpJQUo4M0xTalY1OEpFbU5fS1pqSzN5QjZPdjR5WHJpcEg5UWZKNDZqcVJtY2dFN3BMaUtvckxNZXJCWFhtc0x2M0s1c1VVWkRNQWxxaXJUTkFNSGxuSkwxN1Bqa0toV3hNNkQ3Xy1BRDNhTmRYdDdEY20ybw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T16:03:00+00:00
-  - **摘要**："La moitié des maisons n'a pas encore été réparée" : quatre mois après la tornade, la détresse des habitants de Pomas TF1 Info
-- **标题**：[Banques : les virements à l’arrêt pendant trois jours - TF1 Info](https://news.google.com/rss/articles/CBMirgFBVV95cUxQS2picmwxX2xJWUhzdmpQRWM0bGVuYnRqc0RsSVNiNzVPYm5MVTgwUHZ1WHdYSXJ2LVJ3YlRvY1FRdzZfQVBoeF8wZkFOa0lKWGFEOFR0ZnJuTmdPS19BUE9DbWNFMVo3R1czOWpoa2xzdGNBQlg5SWxia1JaRzBscDl0cTVvOGpwaXNMelVzcS05TDdRUGs3d3pKX0xweENOZjEzOGFLc0xibFRfZFE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T12:45:17+00:00
-  - **摘要**：Banques : les virements à l’arrêt pendant trois jours TF1 Info
-- **标题**：[La surface de mon appartement a diminué après des travaux : comment vérifier que je paie le juste loyer ? Le 13H à vos côtés - TF1 Info](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRmZsTnNraFpEVkxyUXBxTzk3RWs2WnFuYkdYZFhINDVlN2swUnhDaTJremhFOExKMEN6SDl1VnAtRnR5TzZNZU5WV09pN012ZjFnWFF5QV95ajJCMlp6ZWJsWFZuUllmclBRZnhoSWtaQ0pPaWwxd0xIeE1fc21IT2Z3end3ZExFQ09kWWFlVmo3TnV1NzIzQVpGM0xNYW1rTXJkTFh3MXhzQnpxT2pMWGt4djVHNjBObUpRbHZsOGtOakpPc0x1M1M2VDJpTHdyQjI3dy1DMFhTWTZLQ1dWclhYOVltLTNIellBMU9HdHNXc2hLaGlzZG95YmMzdw?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:01:00+00:00
-  - **摘要**：La surface de mon appartement a diminué après des travaux : comment vérifier que je paie le juste loyer ? Le 13H à vos côtés TF1 Info
-- **标题**：["Les provinciaux ont-ils encore le droit de venir à Paris ?" : les automobilistes montent au créneau contre les prix du stationnement - TF1 Info](https://news.google.com/rss/articles/CBMimgJBVV95cUxPQXlFY3JyVmc2WnNONEZlOFVJTkVZTlBFcEt2T3FnS2RtdzY3bEtjZ29OMzkyd1NvUlFoWFRPTUtaSmlTbTVfamY0cTh6Q2tzUUFBOEZmOE4yN25xQ0lSNmdwQ0ZDX3Vac29IOVhzNk1LNmhXNC1ZWHZXWHFSbXlXMjJ2Qk9Jcnp1UnU5d3U4bDd4WUttRGd0UWthWDBPNENXbTdPbzRhRlUtdTBQRXNDakVfcHNOSjF4UWJVRHdOeXhqOHZkTEFpYUd0UDAyM2F3LVZEWUFULUtWN3hDd0s0bXRBVkhWeFBxYV8tVUN3N3pKaGx2cjY3YTNQYVFrS0JLOHJDT1hRNjhjMTA4OWJodTdTMkl2QXZHOVE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:41:00+00:00
-  - **摘要**："Les provinciaux ont-ils encore le droit de venir à Paris ?" : les automobilistes montent au créneau contre les prix du stationnement TF1 Info
-- **标题**：["Réglé au millimètre" : du port de Boulogne-sur-Mer au marché de Rungis, la course contre la montre des produits de la mer avant les fêtes - TF1 Info](https://news.google.com/rss/articles/CBMitAJBVV95cUxPVDVYbi04Q3FoMVV4UWI4WHAwNWFiTVZNR1B5bEtzVl9jWnRHZnNkQUtvN1BFV1E3aEx6dTBlTUhLWm1obk0xbGFCVXlucEl4eFNrcHBMc2hLWmlRcFhqS3NzZWtLMjZsTG5oWlo1NFZMV1RiTUJZN1pLWE5iVlJyYTEyME9nUG41ODRHejRRZ2FiZnViVlBBTWhzcEFRUEhmcjBOM3ZhUFUzZ2pHMWkwNTlyV3lOUGhJMDRXb2w2LVpuLTJxZnBFVjFTNV90ZFdRbmRqNUF5dEVGS3JyRW5rV1BIR25kQkw5TzA0VURwUDdHakVZcmxzS2xlZ3hKV0hGTHlXZUxXbC1wMGhOVE9rZ2xxV0hIR0UxcTdxRG5VNFRTREVlM2tLblpnN1MzNGZTUHRMag?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:13:49+00:00
-  - **摘要**："Réglé au millimètre" : du port de Boulogne-sur-Mer au marché de Rungis, la course contre la montre des produits de la mer avant les fêtes TF1 Info
+- **标题**：["Une plage réputée pour sa dangerosité" : à Ploemeur, l'émotion après la mort de deux personnes emportées par les vagues - TF1 Info](https://news.google.com/rss/articles/CBMilwJBVV95cUxPYVBXbE00TW53NTV6NjBJMENOVFQ0OHkzV1BwSXNDYndWRXV6LXZfcTFUWjFFMWZYcElfY1hKZDZpZUdOQWp5OVhRUTJKRW4ycndYOHpHcUpOczBoV2FKQ1NaM1FhQTdXbXota1lSUXAxdUlCcjJHNTNKTUVzeHJvdVI5TFRJWTZ1cHNuWElfTGJsREVHU0FWRnl0aXpSaFlYekZHQllvQVZ1cWVLeXJzRU9meFktWElxTG9GRDlySkZKMW83WTRyR0c4YUJEOUZOZEc2YTY0b0lhR00xZ21adDFLa1BIc2dIMXJ6OFVlYi1mdDBXODRmV0w5SlpyeUFtSTRRekQxYllkZjRTaWpHU1hublh1dGc?oc=5)
+  - **记者名**：未署名 | 2026-12-25T14:51:20+00:00
+  - **摘要**："Une plage réputée pour sa dangerosité" : à Ploemeur, l'émotion après la mort de deux personnes emportées par les vagues TF1 Info
+- **标题**：[J'ai une fuite d'eau à la maison, qui doit payer pour le surplus de consommation ? Le 13H à vos côtés - TF1 Info](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNk9wY1hUc2JCc0w1MnZvNFpyTUdFYllBbXliMmpfaEJJV25HZVhvUjl5SXJNTWFHZkNKN0kycUhSaVU4b2Fsa0hBaGVuNFZBcFE0X0tmYjZ3U0Z0eGhGWjVQX29fR1NvRllzSmlJSnBvRTh0Q2dBeGlyN3hIby14N0kyeVQ4cTRCWVJDckJJSUdKQnJSNUhta0F4eEpUU2M0VHZwNzhqQ3F1YVFZQnNNWWxvWE1sSzd0WmN5VzFhdzhjV2x1SnVGanRBRThVLUxRV0t4VHlhWDQ5UFU0V1lzTQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T11:16:26+00:00
+  - **摘要**：J'ai une fuite d'eau à la maison, qui doit payer pour le surplus de consommation ? Le 13H à vos côtés TF1 Info
+- **标题**：[L'Alpine A390 immobilisée et rappelée pour un "risque d'incendie" - TF1 Info](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTDlMeDVZdWNvVHFER2xiRjI5ejFlSnZBckZOQ2QwTjByZVpGbWRXTEttZVd3eGNpenFDb3dvc0tIQ2JIQjdzRi1BX2VuSHBfVzBPZXlVUC10VHdEVDBNeTY0b19TUEdodGxsYU5wcW40NW05cU9STldjY0VNSDFMS01Gd3gyLW1uYi0zNEFkcWN3cmlhVERuLTN5QzNkMlZfUl9KNDlLNGk3WVJzaHdCUG1ScThET2xCU1VzeDlNdzhuZF9RUnBIV3RJZ2lOMlJxcUdmaGFzWjNKUl9LWWdBUEdKSVRHT2tlVmc?oc=5)
+  - **记者名**：未署名 | 2026-12-25T18:12:05+00:00
+  - **摘要**：L'Alpine A390 immobilisée et rappelée pour un "risque d'incendie" TF1 Info
+- **标题**：[Barbelés, chaînes tendues : attention, danger m0rtel en forêt - TF1 Info](https://news.google.com/rss/articles/CBMizgFBVV95cUxNX244enRuOGVPZmNpUlkxaF9jRl9pVXRvVmltREttTDNXVklXdUlDMzhxOUxzN2JLQVlDRnF4RXI2TVNCZzJPTC0yLW9GRzhzWTF1aG9UUUtiNXlXZUhlLWxfTkhfbVdsZ0M5eDNqX2J1dHIxZTJUS3haVjVsMGQxOGdLSjh1aXVtTUItUWFxMDV2WjBHRFAtZXBJMTV6cG50NWpnbXNzOFNmZGhwSk5ITG9rVkFTWHh5VTR2dm9DOGdncUlnWXh1X0NWcjBFdw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T11:00:11+00:00
+  - **摘要**：Barbelés, chaînes tendues : attention, danger m0rtel en forêt TF1 Info
+- **标题**：["On peut parler de miracle" : un grand espoir du judo et son frère sauvent des skieurs emportés par une avalanche en Savoie - TF1 Info](https://news.google.com/rss/articles/CBMinAJBVV95cUxQWGtWV1B0XzNjeWhieTdrRHFLbEFBRHdQMVhna01rTWN4LWRQN1NhTmstNk01dkxHUkZ0RmI1UjN3cUVteGdTYm1NNWoxekRCNFN4X0xKQUplcncyN0N5WGxWM0dtc2h2WmxlMGd1WWM4R29QLUNIdk1NQ3d2RlJwMDdiR1JVLWdrRUlwTVdDNTcxRnBqb3VPVDlwQzdEb2JGSWhoS3FUOU5iZFdpZk1uMEJPMDdaRFZua0h4WUhhdl9ReGd4RjZUWXBLbHlBVE5DSlMzRTZ5X3FfZGNQaFZJbFRLbGJ1Z1diYW9OTkdJYVdUbWY3eEJRN1hKa1BZUjF5RHJhMzRVRmpTQXNtSERGZmNIdzdtZVpHMmJuOA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T15:45:36+00:00
+  - **摘要**："On peut parler de miracle" : un grand espoir du judo et son frère sauvent des skieurs emportés par une avalanche en Savoie TF1 Info
+- **标题**：[Bébés défenestrés à Pantin : le suspect présenté à un juge samedi en vue de sa mise en examen - TF1 Info](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS3FERkY3anVYOHRCMmVGRUJuOEdRRFdxc1kxbzdjQ0stVUlkMGhKM2VQODh1VHU5eGFhWFpVN0M1dGJtSG14RS1mOXotRWNkZ25TQlNoRGpuTS1jVGQ1S29sVUxaVGx2SUNHcVh4MTd0NzhVTFBCR3pRbV8wby1RUmc2VmctUHY4T2syWmFUNUQtaFNRMmx6NGRSdU9DNEFleFpmUnZwOXZHeGMxTFlUTGxPby1LWmVwSk50UGZfNkFKY284T2dVcC1KbE5RMUczdldGMFNJTlVMdVBuUGV3QkRn?oc=5)
+  - **记者名**：未署名 | 2026-12-25T20:09:46+00:00
+  - **摘要**：Bébés défenestrés à Pantin : le suspect présenté à un juge samedi en vue de sa mise en examen TF1 Info
+- **标题**：[Un Père Noël arrêté en état d’ébriété après un accident de la route aux États-Unis - TF1 Info](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUHdQVk4zQWdhUko0QUVNZ25VUzcyWXE2NjVWSjN0R1lwZnlFcmJTZGJReGtWUWdXa3Q2cDhOQjJKcnBPZjlUTjJzMl9LdGdGclZBN1JNdEE1YzdZcW5GMk5kb2RIVlNjZktvb2xiREtsQkpPaXNoTnFGaHdPM0ZTdmRXZTRyM1luLXBmckZrYlJnczB4R0ZpQ3hDaFVib09tWVFYYTBXVzBqVThqRVZFUWhoamhqNXh1TVVQU0ZGdXp3aVlsNnU3M3F6d2hKLV8tVnRfTDhzem81Nmw0RXI0S3E5ZXg4bjFVMkdLNkRhbw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T11:50:09+00:00
+  - **摘要**：Un Père Noël arrêté en état d’ébriété après un accident de la route aux États-Unis TF1 Info
+- **标题**：[Deux frères sauvent des skieurs ensevelis sous 2 mètres de neige après une avalanche - TF1 Info](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOekl0ei1fWlozS0szQmJPSV9GeUpwVEJZMUtRdV9UdGFwRW4zUENraEVTS2tKbG5zUnNBMXp5dkIxcTkwc2M2NlVMeU90VERXc3JCcmF1azJxV21GYWhGMlN5UEZ4UVh6TlRIRXpOOEtIbXFVcnpBUGdMN28xUm0yb19MV3lIcEFOWjg1Qk5BeVVLcGtYOHRUN0Jkc0xYV0NERnVjTUlzSjVqRXhvWmNuVE1hUkdtTnRBUDNSYWMybnBIZXlQWExCRDB6MnBnSUNQQlFFX240TWREemY1dDNpcXZOeGFDVHE3QmNhdGxKU0g?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:35:08+00:00
+  - **摘要**：Deux frères sauvent des skieurs ensevelis sous 2 mètres de neige après une avalanche TF1 Info
+- **标题**：[Morbihan : une femme et un jeune homme de 26 ans qui tentait de lui porter secours meu*ent noyés - TF1 Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQd240b2JYaE1naXBOWmk0azBpaGx5N2N0ampWclQxR3NEUGNWVjRYLUQyeE5NVVNQN1A1ek1idkJqVDQwZ3pyeFMtb2FuWDgtbEtBSFRjZ2NmYUM3aGw0V0t0MWJzQ3VyUTFPOUZoRnJVR1FKaVhUbkgydzVwY0hPUFNWZHRSMzVjQzFGQ0JVT3V2Q3kzVlN6aG5Hd0QwSXNXU0puekZzajVnUGd6dzVxYk5MMk1JeXM2N0tvY1Z2UmMxRUJKWUU3YmdVZ0gtNnBteXAyNVpqTXR0THo4T1VaTFJPZHhUNF9pejA4dklrbnhYcm8wUENObmZsUG1ySms?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:25:07+00:00
+  - **摘要**：Morbihan : une femme et un jeune homme de 26 ans qui tentait de lui porter secours meu*ent noyés TF1 Info
+- **标题**：[Piratage : impossible de payer ses amendes en ligne - TF1 Info](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa0VhVHluTFlER0ozUUYyRGNuMHJxZ2RQeHM2eGN2YmpUanVNYUZSYTBXZU96ZGYzNnYyVmhvQzlRRXRDcjNpa0lvMjR5ZTFkM2FpM2pzb3JYNlBINjJScmJZY3lfNWNlY1pGQjY1ZFFYaW14LU5weXFzNVJyYllCVExGbzc4R3hSd2lpSVZvMTZLX0x6NG9mbG1TVlJiNkR6LTdnVUd3RzJLYzJUNjhZRXVzVlJrSk1MY0RxZ05LYjd1VkE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:35:11+00:00
+  - **摘要**：Piratage : impossible de payer ses amendes en ligne TF1 Info
+- **标题**：[Val-de-Marne : un homme tué et un autre blessé dans une fusillade en pleine rue à Villejuif - TF1 Info](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOemtPYzNCZUJzaDhhMmVXUmNqVnd4RlRmdzhKcVVWMWlLLTdEa2NyT0VlR0o0UUxVdVhacVllbnVzUGtmWDRuZWpvMTBKOWNjTzlpdUhpUkJkdnN1OWZ1bFNOU2VwQjZjY3ZySThieWFKNWQyY0NhakhTcjVXOVdRdnh0SXI2UnFaVmlIMHZRLVBVbGVTaTNDaE1NVG9EU3Rfa3dXb0dTNVJJVkZBdjJFUzdSTWM2ZmVQdGJHaUJQVldTbWFOZ0NFbU9PNzhxMzQxWWRrdkdzVFRWa0ZPNGNV?oc=5)
+  - **记者名**：未署名 | 2026-12-25T14:07:59+00:00
+  - **摘要**：Val-de-Marne : un homme tué et un autre blessé dans une fusillade en pleine rue à Villejuif TF1 Info
+- **标题**：[Guadeloupe : un homme de 30 ans tué par des gendarmes après le braquage d'un petit supermarché - TF1 Info](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRUZCSEM4OGpLMWtzWFZGWHlla0lkSVNXMGo1aTZTb0xaU3cxMnJUNFFWWTJidWVUV1JGRDFCR29iZDY1SEp5cFlKMHpSalg2aGZrVjE2eko4R3FqamRKYkFBOGV6Xzl0LWYyYkIzYl9KSy1tUTJ0VDF4LW5KYWRUZHc0NFJEZml2ZlN0X18tZEs1UnRpTXZhdVBsUDVYeTVtWFdYSHYtSjlPT1k2T1Rmb2V6M0J5dFc5RTd0Q2VJWEwwMG1yeWcwNUFOYnhmcW4yVWlQekRFUEstWnJ1cWR1Z0ZSOA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:42:22+00:00
+  - **摘要**：Guadeloupe : un homme de 30 ans tué par des gendarmes après le braquage d'un petit supermarché TF1 Info
+- **标题**：[Eure : un enfant de six ans et sa mère grièvement blessés après avoir été percutés par deux trains - TF1 Info](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOEc5LWdqSjVUdEpESFkzQU9lam8xOTdSUVc5MEp3eU44Z19mc29Hd29jSE9NMXpfYWFYb2RlXzFaVkVHc1Nod0c5WkotaEtnbkcycnNiYjZmbk9EaHNONmd1V3BjdnNVSEFzeGwyTllxSkpaWDFxU1FFMktJcl9NRjhaTU5hb2phUWMycTY4Q0lhem9OOXFJVDNSZTFpTldkZ3hpNlpsc3c4dHVqVGJvZXhqa1U2UW94dW41eV9tYk4yZEVSTFB1QjZZdzhFMEFHazc4d3N6TkhJNHpaRjlmR0Z3MVRMRE5x?oc=5)
+  - **记者名**：未署名 | 2026-12-25T22:24:52+00:00
+  - **摘要**：Eure : un enfant de six ans et sa mère grièvement blessés après avoir été percutés par deux trains TF1 Info
+- **标题**：[Léon XIV prie pour que la "paix de Noël se répande sur la terre" lors de la messe du réveillon - TF1 Info](https://news.google.com/rss/articles/CBMiggJBVV95cUxQTU5PUEF4a1JjRXNlai1kMGRJMXBFdnI1cEtUUzZkQ1pxZjFzUXdoTzNZbWQyenZuZVNDOFhGR09hSXRmSkJMSWdtd1VVS2tVMXUyQlJJU3RRU3p6SGViSXcyazk2N19wanlQaTgtTGwxQWNZWkk3bmx3blk0UldNendWMVpFd3dLZlBNQzZhd1ZMZlhwNmp1S2tsdThKS3BDQzVaR3p0Y2Z0NzJiMEtqR2RDaXEyLWU1VEZaOVV2VVVoWEVpX1NWby10cXNDdXRfRmVrcTlLSmhQX0Zhb1Y0NzE5Slc1RERXc09sdEVrNEpQdjFZcWhVdUZCVDNPU3JxT0E?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:30:08+00:00
+  - **摘要**：Léon XIV prie pour que la "paix de Noël se répande sur la terre" lors de la messe du réveillon TF1 Info
+- **标题**：[Bientôt un brie 100% américain ? Les menaces de Donald Trump - TF1 Info](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZjNzbV93c3hDSVBxblpPakxULUt6UGY4a3R2Mk1uZTQ2M290NGllQ05QNTg3bUVBYThWVzdQejMxb09vUXY2TldmZUVDZWl1dHg5Z2RaMTN6blBfWGRiSldKMDJpS3UyX1N1NFcxOHNVdW5rUEM2UWl0NWZDMGttN19RUUpvLUNqMkRGUXRBU1hmYzJGWDlQc2R3SzBPQ01mZ0xEdjFfQ3kzWmNJOHRZWHZyRHFSZWRfYlh5SDRB?oc=5)
+  - **记者名**：未署名 | 2026-12-25T15:50:08+00:00
+  - **摘要**：Bientôt un brie 100% américain ? Les menaces de Donald Trump TF1 Info
+- **标题**：[Séparés depuis 40 ans, ces deux frères se retrouvent par hasard dans la même résidence - TF1 Info](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOW5UQ0xwcnI4R2EtSW04M3pEOG9COFM0SFFQN2VjWVp0Qm5ERXlQNDBjeThwSUYzUGE2QTd0U0I3ckVzeFZ5ZHZVWmFDanN0bXBFczFEYXdTeUxBMy0zVmNvUUd3ZVoyMUxNMjRUN1NSUjgxR0IxTnd2NGZFQWJmdTZDblo2QlU3RTJPelJvbkdnUmc3UXY5RFBXTHZnRVcwaThUb09Fbm9WRjM4LW5jc3Z1TkphUnJHa3ZfUjNmS1QwNkNzcG1CLU10bVJEVVZUMy1ZbXJKUXRrM1BzRnBBTmMyS0U?oc=5)
+  - **记者名**：未署名 | 2026-12-25T15:00:10+00:00
+  - **摘要**：Séparés depuis 40 ans, ces deux frères se retrouvent par hasard dans la même résidence TF1 Info
+- **标题**：[Chèque énergie 2026 : plus que quelques jours pour en faire la demande si vous ne l'avez pas automatiquement reçu - TF1 Info](https://news.google.com/rss/articles/CBMijwJBVV95cUxQSTl3Sm5KN3pxOTRNX3o3TGN0MUlZeUFzSzN1ZzFVOGdYalVuMXdBbERJSjdsbDNIOE4xeS1ZbWlOMFdVOFhhcGZiM3cwT280WjBkN3hmM2dvcUN5TVI1clU1VnhaUzdFX1Q2YmFHMk1jNDJpT3JidkhXX19WM1U2RUhzMmRkbTNwSi1aNGFxV2NnUlU0UXBRN2NHbUZxWVZvUkstUmxwN1pyTG5oUFYzR2p6MHpKRzdvU1BiVEFvNEoxcDMtZ01UdThWc0trSHBxWXNINDVVeENkTmNvcUJQVU5MdHladEVSY09aWDFEcE95N2tPeG5UbE11T3RHcHRBdng4Vl9id09kRmd5bHBn?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:19:24+00:00
+  - **摘要**：Chèque énergie 2026 : plus que quelques jours pour en faire la demande si vous ne l'avez pas automatiquement reçu TF1 Info
+- **标题**：["On ne va plus se quitter" : séparés depuis 40 ans, ces deux frères se retrouvent par hasard dans la même maison de retraite - TF1 Info](https://news.google.com/rss/articles/CBMihgJBVV95cUxPS1Z5M3FRVS1FQVlaTVdwbFdPbHdERGRkSGdKUm9vUjRNenN1S0RZc1gtSEd1dUFVSEpYNzM2VXJnY1dXU254bTY2R1h4QUU3bHpySlhNd1pENnQzRUpjdDVFNXNzX3JSSjB0eTRZV1VIR1ZwV3lrQnAwSXp0U1dGUmxKMEU2dk84X0VNckF4dnJRRTZrVENaWGF5TDdNMG40dk0yeU4wdG5EQ0VhR3RWVzRWMmU3R2lDdHZoR1dGWXBHSm1GRmt4QVpPNTRrUGNWWjluMDdmSHUwWmQ5ZV9fNS1XU1JOYTZCNmNIcEtBeVNxSVlvUDhuZGx4Rm9aWmVMcGdRRGln?oc=5)
+  - **记者名**：未署名 | 2026-12-25T12:59:22+00:00
+  - **摘要**："On ne va plus se quitter" : séparés depuis 40 ans, ces deux frères se retrouvent par hasard dans la même maison de retraite TF1 Info
+- **标题**：[La ville la plus cambriolée de France - TF1 Info](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbzdQTFJzelk4S2tlRHlfajlyU0hjQloxbUlFWm1ickFORncxeW9yRG1pa1diZHNveDF5cXYySmNSRUgwYjlWVXVCM05ucHJPRWRORHlzNkdSRE82YW9rRmNDVHJXcGNXNDNGVmxsUWNYUS16UEF5cXR3MXNLbjJZOHFTdzhjSVJnbjU1MmRTX3pYZjJqZWkyT0RPMEoyQkRzSEE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T21:15:17+00:00
+  - **摘要**：La ville la plus cambriolée de France TF1 Info
+- **标题**：[Jour J pour la série "Harry Potter" : cadeau de Noël empoisonné ou sortilège parfaitement exécuté - TF1 Info](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZEJLUlpUY2oxUHRYMF9PbTlSS1BJM1FpZkhoamttNTY1clFYTnFHLUFtVV85cDBpcFFJMi1tQmVPTWp1aEdBVGZxS3F3SlZNR1lOWG1GcXdrM0dZUWxtS2ZQRlRta3JXOEtzMU5HODlubTJpWXpDRHJVTjc2b2dtNEpiRWFKQkpldTJyNEUwVUNxZmotRkRfRWFUNkNOQUdmb25tWnMxQjdKVTU0SFVENHNTUWZLazhyUjBSaGRwQWR0ZkhoeU44SkJNanlFM05qbjNxNlVaUEQxNk40U21qcA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:01:00+00:00
+  - **摘要**：Jour J pour la série "Harry Potter" : cadeau de Noël empoisonné ou sortilège parfaitement exécuté TF1 Info
+- **标题**：["On en parle beaucoup" : 2027, année décisive pour la retraite par capitalisation ? L'analyse de Nicolas Doze - TF1 Info](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSHAzQTlCdTkyYnhzT09MLU5YcjlBak12MkI4ZWJ1M2lYRHU0VmhVQ0hMdy1xZHkxbE1vUkQ0OFhpY1J6Ql9uVUs2MW9BS3FnSzlwMVNEeTNUS21DWmVBY1ptNzBuVXFzb1VDaWNZb21kcUZTa2ttWnpsenB5MnNSUkNIc0dWTlBseDBoWTV0TmVONC0yYkF1ZWk3SWJ6T3doTTlxbkxseDYzX3RHQTcxZ2h1TWNBTkhPVmNhRGsxd0JSOEFVMzB3clAzRDlHdXEwcjFNd0lsYmJSeUlWeHlkVldndlR1a1d0?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:57:30+00:00
+  - **摘要**："On en parle beaucoup" : 2027, année décisive pour la retraite par capitalisation ? L'analyse de Nicolas Doze TF1 Info
+- **标题**：["Les Français prennent leur temps" : pourboires, addition, durée du repas, ce qui distingue les touristes étrangers au restaurant en France - TF1 Info](https://news.google.com/rss/articles/CBMihwJBVV95cUxNZlhFekhOVXZLb2o1SS1WbzdYSUo5RzVLeUNhYUdiT2h5c1dwbUt3SzJhc2hQS0FxTFNPVmliNE4wbS1la1ZJcUNTYXFSZEFMOGVfYlpWdzJvRTJaOHh2cnpaVU9adzZNaHY0d1NTT1hsVzcyNEhESXFPYklBMDF1M2JzaXR1TVUyVWNDbjRydE9ENW00M2R4aU1oUjMwaDU1dXh2YzdHNktvQ3RVX0Rya3BCanlLSmFERWF3c1R3MWJ3ZXpHQ2dYcGdTcnJvWW9nRllkdl8yS2RXX21tdnRLa0JBTnJ2dTdIb3p1WllJN0UxajlwdjhiNHFqd1VVZ0hjczZEZXEwTQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T20:00:00+00:00
+  - **摘要**："Les Français prennent leur temps" : pourboires, addition, durée du repas, ce qui distingue les touristes étrangers au restaurant en France TF1 Info
+- **标题**：[Dans son message de Noël, le roi Charles III appelle à ne pas laisser l'IA "éclipser" notre humanité - TF1 Info](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaGM1ZXhzMVZycnAtZXZMX2xQSGlETGJlR0JjbFlONEpyNXdyVTBCTS1LSmxuMTJoZG5mMElKdnV1YUxJZHFCaTZ0eDYxREJtZC1INWxzZE5maHZIa2NpX0FHT3pqY1hoV1ZKZ2x3TWNXNE5BWE5PTF9SZ1lUMWt5X0F0aWduYUNmNGg0N2htOUFka3Uyb2ZWdXQ5UE9qZFdKNUtGb2FNcVJHZEdnbnhDcWFYdHJyNGV2MmNzZjAwVVl3TDNyZF9ReG9EcC1mTVlia2loaGw5dko?oc=5)
+  - **记者名**：未署名 | 2026-12-25T16:35:24+00:00
+  - **摘要**：Dans son message de Noël, le roi Charles III appelle à ne pas laisser l'IA "éclipser" notre humanité TF1 Info
+- **标题**：[Royaume-Uni : grippée, la reine Camilla a manqué l'office de Noël de la famille royale - TF1 Info](https://news.google.com/rss/articles/CBMizgFBVV95cUxOZklPekphemt1bjEwNWswYlBNTjctTFRfazRFS0NrTWdTWTBoZ2VndnNoQmg1ZFdyM0J3cmZkd0hVY083QkoxOVlqa0wxWlBjZEFzWW90Sm8tZ2M0RlNJaDFRQnpXb0p3VGlvbXRkX1ZwT1V0M2hqb2c2bUJuT3hKVzV3c3BnWHNNOVY0Uk5EdE0yZ3B1N0Y4Y293ODR5ZXRBbzFDZzNyX25lXzFRdTVBel9BUDNlTEF3VjBKQ1ZzWXBqN2ZIQTJUSGptdUp6dw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:25:20+00:00
+  - **摘要**：Royaume-Uni : grippée, la reine Camilla a manqué l'office de Noël de la famille royale TF1 Info
+- **标题**：[Né en 1865, cet homme est convoqué par la justice polonaise… pour être officiellement déclaré mort - TF1 Info](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcHhuc3AzSXNCaWRrTUV3dmJfa1JvcGhBN24xVUc3MDFtSGNseHZTWHg4R1BwaDg1MC05SmpIU2M5WXZJNXZBQllQTE5iN0RlYk0wakwwTVQyT2daYjEyZFA1Zl9MUGlGSVJrbkg2cEx4OHl3NkRVUXI5bnFOWlZYNHBEenRsNS03eTFweVFmdEhudW02SmhnMVpVU1NBUDVmSWtlQkZsdkM4RUhtX3RZSzBHVWNDcWllV2RXdnZSTkN2RS01UlRtcGt0NDZkdzlIY1YtNmRuQ2lqMTZzb1lYSXhuRW1nQQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T08:00:00+00:00
+  - **摘要**：Né en 1865, cet homme est convoqué par la justice polonaise… pour être officiellement déclaré mort TF1 Info
+- **标题**：[Revendre ses cadeaux de Noël pour payer ses factures, une motivation de plus en plus citée - TF1 Info](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRXB6NVBLcVZBWHNaV1BpQzNOLTljbjlNRUdISG9PbGRFN3Z4VV9NMUo5VzAtcS1fYm9xWnMyTGN2azA1TUUzQnRGWjUzeDRHdUloOEoxcGZlRkYtWlRkOVFuSW82WW1FajJWSmVEUHExSnI5YjdnTEx4V3pyYUUyOVc2Q0xlTzNyZDNqN1R3TC03T2hLSDgzM3Rnazk2U2IzemxLZTZOREZEWWRSdnBzR1RfOVh2RUNBOXR2QU5aTjFFcHR4b2lzelNRZkc0amR6YjZ4bQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:06:00+00:00
+  - **摘要**：Revendre ses cadeaux de Noël pour payer ses factures, une motivation de plus en plus citée TF1 Info
+- **标题**：[Voile d'hivernage : cette erreur trop courante qui peut avoir des conséquences néfastes sur vos plantes - TF1 Info](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUndMZzBaeUN1cGp2MEFPc0FrZjk5blZfUDBYcUFqRU0tUjRkVHBzbWgxS09aLXN3TEpHdnhDLWlaQ0xXOHpUOWpPaDBpSldEQm5ndnhfX2RzbGh1TjNzZEZxUmJRU2JBX3lSVXJpNGxQYjhUMWtRTHZySmFYRnRoSmV2TkR6T2M5ekxOSXVaN3pBSTRySVAtRXVreVVvRnJxQzFXQU5xLWdIb1BmSU9TWThFZktRZnNDcFVYUm1iNU90UWRWR3dEU2hrd3pfM1Y0SVdMd1VsZ2tCQzZqekE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:00:00+00:00
+  - **摘要**：Voile d'hivernage : cette erreur trop courante qui peut avoir des conséquences néfastes sur vos plantes TF1 Info
+- **标题**：[François Hollande de "Retour vers le futur" ? L'ancien président partage une drôle de vidéo de vœux - TF1 Info](https://news.google.com/rss/articles/CBMimgJBVV95cUxQQW1mU0k1aEZFSkxWRTBiV2M4aHdnNHJHU0Q4aWpTaWg4d29IMnczenBod1J3ZWROUWZpNkR2R3AwU1dkUFBRVVEwOHNMZUxtYVBIUXFCd2ptc2IxcDhEYlhzR0N2Vms2d0pqeEdjRGZmZzlWYkdXOENfSjhxSXlGS1haMDVXdnFhZEYtem5tVW9QQmNJM0owZmJQb3ZaOG1ack8yLXg1cHVXVVM1eGUtUTY4WmRoX0tudVVGY0FMSy0yTEVhclNmblp2cko3ek9GQWZhUlp5N0otQlNJMUZNcUgwOXB6N1VBZ21RaFFmb1Y2alpSMDY0T1NNSEk5dHplMTM4Tms4X1pFVE05RkVSVDByanJJTUZlbGc?oc=5)
+  - **记者名**：未署名 | 2026-12-25T15:35:35+00:00
+  - **摘要**：François Hollande de "Retour vers le futur" ? L'ancien président partage une drôle de vidéo de vœux TF1 Info
+- **标题**：[Présidentielle 2027 : Teddy Riner s'interpose lors d'une bagarre et dément toute mise en scène - TF1 Info](https://news.google.com/rss/articles/CBMiggJBVV95cUxNdEhnZVVKcVJ2OFF3Zm9HZTRtLVZEV002X0Y4UFRGVmx3U243dy0zazdwSTgxZHFSUTNsN1BJT1NLN3ZBY1hDRW5QMGxHRlJPZndGSWM4eFBmMTcwbzUzZnlmc2szbi1oeHEyWGlKNGlsaHE3VnZUMGRFYjBtak1uLTJaSmR4b0dKeTdsV2Q4b2dzLUNzYnRJczdQNE1BdzFPbEVRbnItbnhxYjBNb3dPN1V6djVjd1BUX2kzanQySFpaMHF0RHYtYlZwM1l6bjJjM1RsRGs5VjZtUTl4UnNmdDJsT3J0YWdhNG5ZWDZ2SkxzVWFQMmxnVXBoSnhLV0ZxSlE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T19:22:05+00:00
+  - **摘要**：Présidentielle 2027 : Teddy Riner s'interpose lors d'une bagarre et dément toute mise en scène TF1 Info
+- **标题**：[Aux Pays-Bas, la justice interdit la vente des lunettes connectées de Meta, accusées d'atteinte à la vie privée - TF1 Info](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZHNlLTFVTlNRM19XWEFkN2RuZnZ1a3l5dldCd1U3aEtJWEp6cEJnczlNekxIcWRFcFZ1OVhOWDljX01zSVpHRnotVVRaX010Z3pndU9iNGxPaFE3S2Nwd0YtbGV4NmlaYzE1X3N0VGNmcE5mRk1sN1E1M0tHSEFJRDlQR2ZYQWZfUFhIQzBmQXNabkl1QXZqZUNLMjF1TWpPeHdfYWtSSVdwV2MzYlZwdWFpMTRRTUcxZWVUT3NqMEtSdTFCMDdaQ1BoMDAtX3JqLWh2ZTlON1BQNk40dnVzMk9xeVl6ZXRFRHhTQTJ4QUY?oc=5)
+  - **记者名**：未署名 | 2026-12-25T12:37:27+00:00
+  - **摘要**：Aux Pays-Bas, la justice interdit la vente des lunettes connectées de Meta, accusées d'atteinte à la vie privée TF1 Info
+- **标题**：[Au moins 7 milliards d'euros par an : un rapport dévoile les sommes gigantesques consacrées par la Russie à sa propagande - TF1 Info](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTEMxUF9kT1lPdTFlaDhXMW5wQjdRTVFhc1dOMEdUQ25hdkYwMktnS0JYMXJaWlF2Rkt3dk5kci1TcHI1aDNhRVRzMENrUlJLY1U3ZVI3bXJJZ1FwQnNaaURtaktaZEdZVHdKcHVrV0hQd28wYTFYdFl3dy1weVRTU3BvTEpGa3VHcm9VdjgyR0VVY3dleXRIemhWLWcwSXhqaC1oZWQwQjEwUlpFbnBseWZEbEVWbWk2WU9nMVFxVW1vaFFhV2VkVGpfOHlSaDZLNng2TkZvUHZTWV9naXh6YlRGQXIwMWRSNTFTLXBnZDQtRlc0eFhrcFZtUDRRQQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T11:58:54+00:00
+  - **摘要**：Au moins 7 milliards d'euros par an : un rapport dévoile les sommes gigantesques consacrées par la Russie à sa propagande TF1 Info
+- **标题**：["Très probablement un missile russe" chargé d'explosifs : ce que l'on sait sur l'engin volant abattu en Finlande - TF1 Info](https://news.google.com/rss/articles/CBMigAJBVV95cUxQRkh5QTdUUFJPU1V5VjBMc2JRbXdTdDlNVGwyM3FWYUM5T3M3ck5lNUlhVjdBZkpWbUlBYnNENFRHMGZlNDBvYUZPdnBKM2J6TktET3BTSkJMNVd2UVA5QUFmM0gzOW5FbFVIcXFuMG5DZ2t1aU9BRk5MVUp0VzRLQWMyVWdMamZCQmVOVmZtU3lVWmgtb29fQVplbVNMMTM1SkFLWHZvNGtJVjdVeTBrZzBmMllxcXJPOG53ZXFobEdqUE5CWnlDUEQ0WFg4MDVpWUpVRWxsRUZrWWw0dDNaMjExaDdIbUc3WU9velVCMENWQzNZTi1UQVpDUUZTUXh1?oc=5)
+  - **记者名**：未署名 | 2026-12-25T21:39:29+00:00
+  - **摘要**："Très probablement un missile russe" chargé d'explosifs : ce que l'on sait sur l'engin volant abattu en Finlande TF1 Info
+- **标题**：[LCI Direct du vendredi 25 décembre 2026 - TF1 Info](https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3E2MXc5WVFObHBnSTU5SVNhMWxqbHVISE1YOUxfeHl5MFNzMW9Uc2hvZkxJSW5Ec3JFRGRvb1JzUFJmMUJHSnpFbnBYdG1qcm5QbUVNMEtYcXBPeFBxdURyUHlLQjBVLXRWM2pqeXZPM2hVQWRyLV9oTllmNTZGbURZaG1lUDJWdTFTRkpMbVM4d29sVld2d2hEQUxYcWV4?oc=5)
+  - **记者名**：未署名 | 2026-12-25T19:34:11+00:00
+  - **摘要**：LCI Direct du vendredi 25 décembre 2026 TF1 Info
+- **标题**：[Val-de-Marne : un homme t*é et un autre blessé dans une fus*llade en pleine rue à Villejuif - TF1 Info](https://news.google.com/rss/articles/CBMi-AFBVV95cUxObVd3dmhvU2g3S3JyejVlRWZiNkxaQVh3Nkg0WGQ3M3Q3TlptSmZBLTRHTFRhU3B2QkxFYWtnR0xvcUc1STR5bkdSYW1Md1NhcURBWmVISHlPdTlqSmdseDBYT3VOX2dFT1pFNTBaSy0xNUtaSEVseWZqXzR3ZHJhSFFXc1Bfd3QtV20zQzhvOHJUN1ZTQTNCUVJac1dxTF96eFM0YVVoZWRDLUtpcVN6MkNCVFFuQ0kxWjZTdnYxRmlNQ2YtZm14QlZBQnNENXBQbDJCUWpOc3VoenBYSUtyQXNQdmxYb1gzMFhJR08wUE13UDZfNjVmMA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T19:50:08+00:00
+  - **摘要**：Val-de-Marne : un homme t*é et un autre blessé dans une fus*llade en pleine rue à Villejuif TF1 Info
+- **标题**：[Camion volé : deux heures de course-poursuite à 145km/h - TF1 Info](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONTFPdV9obV9kM2RJVEZQTDBBTWZhREFma3czMm9zVHRUdnBjN3d2cW9KdXI2RjRHZnhObktSSS1mZ2tyYWZDbWZMelZ4VG5qeHZaSFhIdXdsU3c0ek1OVHZJUVVtQmo1X0JQdC01TjgxaDctRzY5M0tsOUZVNHczV2RLN2J3UkVQdHNDQ3FBb1RtRXpRaUxiNEh5cExfUU9mR3MwUG5lSFlqMF83OE5aSHpDRnIwTVdtaFZsNE5MZFg1dkNsU01Ccg?oc=5)
+  - **记者名**：未署名 | 2026-12-25T20:20:08+00:00
+  - **摘要**：Camion volé : deux heures de course-poursuite à 145km/h TF1 Info
+- **标题**：[Le JT de 20 heures de TF1 du vendredi 25 décembre 2026 - TF1 Info](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmlJS0VlYUNDWW50NzdZV3VET1dQdUNlWkN3dTB4ZVdtczZwdHdKWVAxR3J1akVlb2FxbGhEUjNOaFZzRnRoQklVZmNJeVU0TTltVjZlc05xamdQMjlWRzNEekZmUkdRcG0ya2E1cjNBaTF3eHZmS1FiTFVrdmNpdmhOT2l2THlFVlpMZHo5UHNuOGw5RXRQZEVFUG1EY2V2N3BUMXAwZ1U1VFFCb2NuMzhfOUs?oc=5)
+  - **记者名**：未署名 | 2026-12-25T19:40:44+00:00
+  - **摘要**：Le JT de 20 heures de TF1 du vendredi 25 décembre 2026 TF1 Info
+- **标题**：[Camembert, brie... Les Américains attaquent nos fromages - TF1 Info](https://news.google.com/rss/articles/CBMitwFBVV95cUxQWlJQY3lnSWdqSk1Oa2laZC03QWxpSkRXYXpneUFBd1FzYUZGNXNKS29fSUh1S0hSdDkwUVMyWkg0UHRtRTlsNFhSMURGeElJX2pMWHB6eFNmLWFXU053TWZ1NVhWNWw2bjZjMjQzaElyWC1ZbjJnYk1nbXZYX2dGLTVIRDNfWmhXZnN3V1ZfR2VFOXF0eGlmYWVjMTZyOGNzRHBLQTBLYUYwS1NIZFdVeUpKaWpWVWs?oc=5)
+  - **记者名**：未署名 | 2026-12-25T21:15:16+00:00
+  - **摘要**：Camembert, brie... Les Américains attaquent nos fromages TF1 Info
+- **标题**：["Un Noël pas tout à fait normal" : une fin d'année 2026 sous le signe de la douceur avec jusqu'à 23°C attendus - TF1 Info](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM1FCX2YyMTIyWmloNV9uMmtKRHh5eFB2MXRoZ3VfT25LQ2JvYUZYMnJpSmExTjhRY19PdUJxN1Y3MGtyOGVIczdQSGJLNUpjZnJGbkZoNHR5LTQyYmZieWJhMVUyZUNqUXdidDAwckE2U3phUnlkaVFaRzZXdnFKcnZUOV9UdHJYdDkyd2hpLW5fd0ZkekxKRDlOU1F3YlY1bGNWN2dpaE43Z01udlZkTDVWbWttcm40aUxOYXRnUXVHR2dPTDNvdEZiWUV5cVpEYkJ3Rmg4YjY3ZU40X29fT21uakthUmt5dEMtSmtQUjNZZVNqTHNtdg?oc=5)
+  - **记者名**：未署名 | 2026-12-25T11:35:17+00:00
+  - **摘要**："Un Noël pas tout à fait normal" : une fin d'année 2026 sous le signe de la douceur avec jusqu'à 23°C attendus TF1 Info
+- **标题**：[Elle a imaginé la garde-robe iconique d’"Emily in Paris" : Marilyn Fitoussi l’assure, "le fashion faux-pas n’existe pas" - TF1 Info](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQTzBaeUZ0R1NkNDdDVHRDR0VhSWVTZGtIdnVhbG9SaXM2WkE0Tl9PQ1pvd0FzRDZOaXN1TXBseVljOFhrRERhcXhNNnlxbHA1TzQ0bWx5QlpiSG4wMDZPOWd3RjQwY2RpWG5GT3RzSEtnRHlIMEo2U0pDMFV3OEh2SE5aZHR3ZTUtUjBEN0NyaGZJZk50VHlrcExEcXZfcExCcFdJcklSRDlVbmVCVlAxQ3M2bkZjTTl0R0xaVnp5NEZfempEYk9yQXoyNW9LSmxOcmpKOUp4Nkk3MkpGaWVKQTB3QmZIaXFmbGxKRnV4cVdPNjFLR3ZDOHh0S3g1d3dLcW9KcEFINkNDUkt0S2ZVd0QxS0t2WjRMMGRSWG5BN2M0VU9ublVQXw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T06:30:00+00:00
+  - **摘要**：Elle a imaginé la garde-robe iconique d’"Emily in Paris" : Marilyn Fitoussi l’assure, "le fashion faux-pas n’existe pas" TF1 Info
+- **标题**：[Météo (TF1) : replays, extraits et vidéos - TF1 Info](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwc1U1ZVN0ZTVDSVo1Z3hyZnVQeGVUS3JzTXZaczlsMFNjRFRaanhLS18ydUJubm5DbjVVZWwxeEhmM1R5WC1lb1cyOENJSmZzNUdVR1piRU9LLWhuaVhrUmY3Z0U?oc=5)
+  - **记者名**：未署名 | 2026-12-25T02:16:26+00:00
+  - **摘要**：Météo (TF1) : replays, extraits et vidéos TF1 Info
+- **标题**：[Retrouvailles surprises - TF1 Info](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzdLSUlINjBBekNIT0Rxbk5zdndMX01tVWtBdlZhRDBKWEJpYzVoLUhWVFk4bmQ5cnNHUjV6Uy1NT3AtYWFyTzE2Tml2bVFhMy0tclpWc1VNdXBtNGlpSjlyYVA5ZFpzajFvQWh3SlVWQk9RYi1CYjFnNmo0VEwxZzAtUlNQdjJEZGVwenNGQnF3Zw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:55:12+00:00
+  - **摘要**：Retrouvailles surprises TF1 Info
+- **标题**：[Vous partez au ski à Noël ? Découvrez les niveaux d'enneigement dans les stations - TF1 Info](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTG5fY1VMMlllck9nYVhjWWZEMlFDZjFvZFBWcHgxcndEUXdwblBZdXJ5aHpFYzVnUF9iM1pjUDZmdzFiN25ucUQ3NTkxckRGcnhXYnVtVkYwODdHMkc0cGpBUEtlWVFzR0g2R1ZFN1B6Um5mcXAtdUxMX24zQ2hlVUFDV0FRcEJHWGRoeDg2M3N0X3NYbm9MODlTbGRGcEtnWVdsQjhMWkxHbGRORmNRaWRobzE3Z1d0U1pQYkhETDNsNEJ3Z0l0SjVkSklxQlhhNjRZVQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T08:11:33+00:00
+  - **摘要**：Vous partez au ski à Noël ? Découvrez les niveaux d'enneigement dans les stations TF1 Info
+- **标题**：[Une opération de Trump à Cuba ? "Les Américains sont opposés à une nouvelle aventure militaire", juge Romuald Sciora - TF1 Info](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVnlWSDQyRjByUG9pLWg3YmsxN1FnUkJFNFlJNFZ0OXVqanBzUDhOOHR0RVFRV2NCZlZyZHB5cV9IUExFTmNQQjlzUTgybE1hbDZlNzNmTTR4cXFFbmtVNV91VHVQN2pxMkQyWXNDckdTODViZzB6Mkg5a094UUM3T2MzNU9hV0dEQkVwN3ZMVnhCTTE1UzhCWHVRbVhWQ3ZsT2NkODdMNl9sZFo4Z2hRaExBeWNyUkhFUTRBQVVvUFZxREVFRUVMNnlqT2VFRXpGSGh3X0VkUHg3R2o1aFBGRlZaNG90QjBFZVVrcERwenVYMWFzdE1DUTRGYw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T17:20:28+00:00
+  - **摘要**：Une opération de Trump à Cuba ? "Les Américains sont opposés à une nouvelle aventure militaire", juge Romuald Sciora TF1 Info
+- **标题**：[À Noël, les troupeaux descendent la colline - TF1 Info](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTWVESVVmWnk4OE5feUh1X3c4MURzemdFSDd3c3pzX3p6MjlXUXI4SEVSdWJFaWhtSFVTeHk1UFJZNE1RYjdlQ0VTcTBzOG9OenF6YzhIZEVQUzVFUzJPSTJNb2dnaTNOWDhxclJCRUFyVzFvNE5Eby1ZRkptc2pqZkozaE1JTi1PX3VDRXFNNmtpYTUzalRWNi1VMmpDUlZReXFGODZ3RFBKLUNBWnVwNWdXbWs2YjNVVjl4eC1n?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:50:17+00:00
+  - **摘要**：À Noël, les troupeaux descendent la colline TF1 Info
+- **标题**：[Ne jetez pas vos bouchons en liège : ce sont des alliés précieux pour vous débarrasser des auréoles sur votre table en bois - TF1 Info](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOS1FQelRPeE5hRUlLVkJOUjlGQzFvTC1VMF9McjhPV3Q0em1zVkswaXhPMXdrd1UwWGxaa3NDUkRFUTg4MDJudFUtNlpmM29HdkxITGFCUHktMVdjbGt0ak9MWEItbFBJclVPNXcxZFZhVUZJdGtWbFMxV182a2hWU2l4anB2STc3WVFJS05ILVVnbkJrdk9BNk52Y3pjTEo3ZVJGMnd4bEJ2aHpMd0JWRVpTNUc1M3BHd3BhQjJDdjBZLXpfN3ZVVEJsWWV3YlJORGZjT1I4OFFKRlczNEk0c0pPWGItRTFmUGdmcFltc1hGRk9q?oc=5)
+  - **记者名**：未署名 | 2026-12-25T03:01:01+00:00
+  - **摘要**：Ne jetez pas vos bouchons en liège : ce sont des alliés précieux pour vous débarrasser des auréoles sur votre table en bois TF1 Info
+- **标题**：[Noël en terrasse : 25 °C, un 25 décembre - TF1 Info](https://news.google.com/rss/articles/CBMingFBVV95cUxPbzg3WENEMlVoNXlBbUNqbV9pMnRoTmNKUmFJWkd3V0s4UDNobGYySUl1eW5Za21Nb2dEQVFQYi1Fd3RMTVM1cjY0Vzc5WDcyTnh4Tk9pbU4tS0tKa29iZEpJbGc4TFA2WU54aGdHS1doYl9ndzkzUUI1MXQ0UktxYUhZUEVoSVQ5V1BOSEFMM2JpdWZJWjRRS1FnZEVjdw?oc=5)
+  - **记者名**：未署名 | 2026-12-25T20:00:18+00:00
+  - **摘要**：Noël en terrasse : 25 °C, un 25 décembre TF1 Info
+- **标题**：[Cette imprimerie a le ticket ! - TF1 Info](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOURULUVsOWotS3JScXhZcUJFQnJtRDhYWlo3UFViOWkzNldjWm1mOTNxZENBTlhHYnNmbVBVWnNNb0NCaWJXQXg2OUlmdEJjNVhzNm5xMXJxTHRsVFFsNXR1NmFGMWFMN2hQMlZtQkNSbzNmRmd0UE5NT21YVkVIY1hnQkFTX1ZRMFNEQUlSYUhweFQxN2c?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:25:11+00:00
+  - **摘要**：Cette imprimerie a le ticket ! TF1 Info
+- **标题**：[Grande distribution : en quoi consiste le déréférencement, une "arme courante de négociation" ? Nicolas Doze fait le point - TF1 Info](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQU1hGUlpSRmZwQXBpWDRqa1hMYkNyazgyZ2xhcTcxS0MxaVVsTTdwdE8wdHpVTUhBN1lXanVDY0NrMDk4a3kxc2lqM1p4Z05zUnNndXZLel9mX2xhV1JRTlZIOFFHbktiejhDcTVvTjdULXJkczc1MGlFUUhIVkg4aEZsOXQtSERmV3Vtdll5eFRzaV9VNEIxaFc5ZGRLMzdIN1ZLX0VwS2tGejJfWmpBRmdPVGIxQVAtMjZiN1hDNDZKekstVVR2SkVlNERPR2N0REpsQ2xiUmcxM2ExQVFwTFlMcnczSGNFYTNKOE5ZZ2hpSU1Ub3c?oc=5)
+  - **记者名**：未署名 | 2026-12-25T13:39:45+00:00
+  - **摘要**：Grande distribution : en quoi consiste le déréférencement, une "arme courante de négociation" ? Nicolas Doze fait le point TF1 Info
+- **标题**：[DOCUMENT LCI - Guerre en Ukraine : "Je peux pleinement me concentrer", le rôle essentiel du pilotage à distance de drones - TF1 Info](https://news.google.com/rss/articles/CBMihAJBVV95cUxQWmUzbU1TVDU0YlhtMGsweVp0cnV4c19fWXA1SzkwNS1GbzhQNGRQdTNNSE4yaHBjOG55Szl2Rk40VE90RWNDTXY5QW5jUm5sN0ZXNkluc2lQeUxwMnUyR0RXYTU2Yzh2R0Zkb0UyTUllY2hxUGk1ZEdHZ2NKaHM0bUlLdko2NWJ3WXdFcHdrSFdTcTdZeVhfdm1yNFZoYXowVlRIUFp6b3lVd2QxRDRfQmNzNG4wdlN6aFo2N3dCaFVzdWIwVmRNZnB4OW1nUWozako0U3V5Q1JXTmRNVDE1OUpLZjZiTjZpT0poMldacFBXZmJqa19PN1hGa3JjRmlIZk9XTQ?oc=5)
+  - **记者名**：未署名 | 2026-12-25T10:54:48+00:00
+  - **摘要**：DOCUMENT LCI - Guerre en Ukraine : "Je peux pleinement me concentrer", le rôle essentiel du pilotage à distance de drones TF1 Info
 
 ### LCP（法国国民议会电视台）
-- **标题**：[LCP Canal 8 - LCP-Assemblée nationale](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zei11ZXdxOWpkTktJaThIaDh4U2t3U3h2OVoyMXR3NnhBYWpWbjI1YVROTmxCaS1MN1h1WUhUZjJBODZveG5jLW1CemtRdnFJQUM0eQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T23:05:12+00:00
-  - **摘要**：LCP Canal 8 LCP-Assemblée nationale
 - **标题**：[De l’histoire des totalitarismes aux grands enjeux de la République : trois semaines événement en janvier dans DébatDoc sur LCP | LCP - Assemblée nationale - LCP-Assemblée nationale](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRHhndXExZnhfeFZDWGdZWlFiWHVkaGRkQldOeDlXSmNGbkk2aFNnMXJOcDJDSVZrQmNSb0RZdzV2UVM3Y2NNVGdSQ0ZlZVlycXpLTWVNaTQyRmJLazVhMVQtM0dzSF9TMnM0SWR3LTYyd2pEY2Q1OGlIU19jSDBwMVJxU3ozMWdzcnl3UVhBdl94MUkycEx4d3V1UWtkX3J4Q1Itc21lZldidkJzUC1fcw?oc=5)
-  - **记者名**：未署名 | 2026-12-25T03:03:54+00:00
+  - **记者名**：未署名 | 2026-12-26T02:19:50+00:00
   - **摘要**：De l’histoire des totalitarismes aux grands enjeux de la République : trois semaines événement en janvier dans DébatDoc sur LCP | LCP - Assemblée nationale LCP-Assemblée nationale
 
 ### Public Sénat（法国参议院公共电视台）
 - *自上次运行以来无新更新*
 
 ### Le Grand Continent（大欧洲大陆）
-- **标题**：[En Belgique, le piège trumpiste se referme sur l’extrême droite - Le Grand Continent](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQktMM3BxQ1ZnelFCTEpiUzdHbVNObEd6ajNIejYtWmdrdUtodkxwb2xIMTROTjZKWUlJMk1MMExSeGtCdTEwYXZib0QzRUVKVzNuMlNhblhJR0k0a3NRLWdUVDFOdGNfQzBISWFQcmJTa3U4aWlIcmNFNXpUcGkycHZKQ1hMTlE0WE92UzlyN0tUUGQ0UVU0XzRWd21jQ2JTYXE4SHJ3QQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:11:27+00:00
-  - **摘要**：En Belgique, le piège trumpiste se referme sur l’extrême droite Le Grand Continent
-- **标题**：[Le choix du foie gras - Le Grand Continent](https://news.google.com/rss/articles/CBMicEFVX3lxTFA5TGtLLVo2a2JBdWNnc3gyYlR4dXdJNXo3UkxoWnhIUi1paW41cm9wWFJVdHVNRlUwck5HTWZQYjhJeG5hWlRJTDhfMW43eHlmZWdGWFRyZTVHWER6R2J2MGg1MjcwVEtBcGxzZHRtX2k?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:07:44+00:00
-  - **摘要**：Le choix du foie gras Le Grand Continent
-- **标题**：[Ce soir, à Kyiv, on fête Noël en Europe - Le Grand Continent](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM013SldBcmtaNTNzWnY5MGNiX2NYdjhYXzdPRlAzMHVLNWppN3lnSkp1cGxCWDJsY0w2Vnd6UHo0RWlCdThMM2hYSjN2bGlHXzdaNWZ1ZHN2S2w1dXRzOTZhWENwQnY1UTNFU0NHMDlpX0cyczBrQTRZcGpyandMT0ZMMEw5QWM?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:28:10+00:00
-  - **摘要**：Ce soir, à Kyiv, on fête Noël en Europe Le Grand Continent
-- **标题**：[Élection présidentielle 2027 : un guide pratique pour les repas de Noël - Le Grand Continent](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVFJlNFNsMWdXQ1NZNDdnM1lWNlFGUWVwODBzVU5FM19qSzItMkxfTWN3NFkzSzZxMXpuQ3U5TGNDWm5LQ3RZSkh1Yjh6ajhPdXg1aTUxVi1XRVpfcEktZG9pVGdRU3c3bWw4NVNfTzk5dUpDTm1zc3JFMmpzdkJ5b0ZNZFRpTWZ1OTB3SWVjZzdFaHNqbm8xMnFPM0tWQ3JCcDFLTDlRQzR2Y09zMkgzVXpn?oc=5)
-  - **记者名**：未署名 | 2026-12-24T14:00:00+00:00
-  - **摘要**：Élection présidentielle 2027 : un guide pratique pour les repas de Noël Le Grand Continent
-- **标题**：[Vitali Klitschko - Le Grand Continent](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YX0RhbHdfbHZEeU5mLW9VU2NWZUFrakgzOFVHVURWdFBjMC1tWUJ5a2loVTFRRWJnMkNvT2I3TDVRVWIwQ2RpLUFUZzRTOEdiMTFSU19vM2hUY3NtV2Jj?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:28:10+00:00
-  - **摘要**：Vitali Klitschko Le Grand Continent
-- **标题**：[Un empire égalitaire ? Le laboratoire austro-hongrois - Le Grand Continent](https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWRZODlKN3NNal9DYmwyTnBqTEt3cTRDdFRKWkp0OWNJdUZXcWFDeWpGQ2Rld0l4NUNRZTl2TW1jaXBfLUVpYmF5a0liQ1dNaF9SNUtMVENRMU9lcmVUWDVCZnVjOFc2Sm9wbnpoUkUwcERhdW14NWo0UTRyVHp3UXUxVGE4X0dKV0YxdXppeGxxTjR1?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:03:21+00:00
-  - **摘要**：Un empire égalitaire ? Le laboratoire austro-hongrois Le Grand Continent
-- **标题**：[Comprendre le mouvement étudiant en Serbie - Le Grand Continent](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjFhb3h5R3lxM2F5c3V4bHVuWlN6ajZpX3FpMTBrQTFBdzV6TjBUSERLeWxDakM2d3p4UHRveDRHeWt4NVIzd3F2blZCbnJHOW9MWGlKa2JrVnJ2SFZkRENRRXZuMVktWnFVV2U4WjJOX0hpNzBRcDhtSTZxZ2NqTktTWEY1YmhkekE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T22:35:30+00:00
-  - **摘要**：Comprendre le mouvement étudiant en Serbie Le Grand Continent
-- **标题**：[L’empire sans fin : Rome ou la fabrique des citoyens - Le Grand Continent](https://news.google.com/rss/articles/CBMikwFBVV95cUxQbkN0NkRxS3B5TW9NV2IxWThSR0VyWmc3cU1jZm9RVF9RLVJyNDM4RThua3l0VXp1a1lMQ0ZWSnJQVVZSZ0xmV0FsVHJyRUNJYWRUdFdDS1RmTFpzMXE1dEZaU0NDVHdYQ0pYSE40YzJyTFo1bURoWmZJR3FUVzkwSzFFRWgyd0xfLUFranRyWWNvWk0?oc=5)
-  - **记者名**：未署名 | 2026-12-24T16:15:26+00:00
-  - **摘要**：L’empire sans fin : Rome ou la fabrique des citoyens Le Grand Continent
-- **标题**：[Aujourd’hui, le retour des impérialismes ? - Le Grand Continent](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTTNHOWNUT3c5bk5mcU9YY25wYVNsUUw2ZW8zbHlKWGs0dDBuUGY2YXFtb1VwelBSQTVGRXd5Qk9ScTMxRFViSHZPc1Q0Tjc1VS1QR3ppM1A0LXdmWDVnRmxmeHVNYUxXOGdHVlFERE5vQ1J6YURpN3RvMjFyN3k2TFdIRkJOSTNa?oc=5)
-  - **记者名**：未署名 | 2026-12-24T14:10:13+00:00
-  - **摘要**：Aujourd’hui, le retour des impérialismes ? Le Grand Continent
-- **标题**：[L’empire d’Alexandre le Grand et ses héritages - Le Grand Continent](https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmhmRjdTbTJyV2c4bGd5Sm53V1Q2SkhxRFlzX3I0TXVMaHV2dlJieVY3Z21RYVN3ZUxtM3E1bTg5cTY5bkNCTEVtZVlIUzhGNk5taGR5T3pIcDdZRHhyRjdlYzhZaEVVN0FrRS01QnRvQkw0aGNLUkwzb0tlYUNhQVdhem5nTVZzcFl4MQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T16:15:26+00:00
-  - **摘要**：L’empire d’Alexandre le Grand et ses héritages Le Grand Continent
-- **标题**：[Comment dissimuler un empire ? L’énigme des États-Unis - Le Grand Continent](https://news.google.com/rss/articles/CBMimgFBVV95cUxNQW56X0laaVBScHVReWtmVVg5LTByc3J3Wi03WUVkMGZMT3pHLWZkX0hkeDdCeTNIb1NxVGFLYzZNRGxncVNPeGZQY1haLUR6REF5bDIwaXhzdTNaUFJEanZaaEc2eXJmeG04ZnFPNlBjR1h2WXZCb3JqRExadmNINTJYNHlxVnlyOHlramJJa2dyNmNtNF9aMlRn?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:05:24+00:00
-  - **摘要**：Comment dissimuler un empire ? L’énigme des États-Unis Le Grand Continent
-- **标题**：[L’Empire ottoman entre trois continents - Le Grand Continent](https://news.google.com/rss/articles/CBMigwFBVV95cUxPSEhRUFdzOHZNX1FaWUM0emhTaFR0NExGMGo2b3RxNlRwcDNZaENEc09sa1JNVVVhWXpvd0wwbHZpdkVwVlBzUS1qLWVjbEdoM202UTVwQ1lfQkRON3dady1BT3ZzaDNEZV8xVlVSajZFQWQ1QTYyVHVSaGNKRWg2UURqSQ?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:17:26+00:00
-  - **摘要**：L’Empire ottoman entre trois continents Le Grand Continent
-- **标题**：[Régner par et sur les mers : l’Empire britannique - Le Grand Continent](https://news.google.com/rss/articles/CBMikwFBVV95cUxOQjRDZ3lSU3JPWEZjVGxmVXZ2Rk9XMm8xQUxGc05BRWtpWFhyRXhpSEt4QnVxWWk0RnR3cEVMeTktM19jMk44OUlZU3BlNTBua3RxSnV5OW5VNXVXaFFDQ09JODZCY2NHdVA0Zk1WVFdneXlWLURzT05NbmllVldUelJzN3FBd2pUZWNNVjAyT1o5NHc?oc=5)
-  - **记者名**：未署名 | 2026-12-24T11:05:22+00:00
-  - **摘要**：Régner par et sur les mers : l’Empire britannique Le Grand Continent
-- **标题**：[En Pologne, le temps consacré à la religion à Noël a été divisé par deux en vingt ans - Le Grand Continent](https://news.google.com/rss/articles/CBMixgFBVV95cUxOV25QQm9zWVdubFV2TEZtNWRfVXhac0tURERVa2xWU3hWVjRlQkx0elVsNlZDSmpiVGFzRU9QUkxmdHlkdkxVOXB3amN6MmlVTzBjdndqTFZ2TVFCTXlab29QcFJJUzJ3WkljdG1hRUl2Um9qWkxhb2x2RnNBdmtGel8tcm9SbmhGWEtLT0Y4SVNFb01iVjZsSThoNE5RWVVfXzYyN2ZuOVBkUWQ4X1ZHbHp3N1pqZDlPR0gxQUllcU4yX0ZROUE?oc=5)
-  - **记者名**：未署名 | 2026-12-24T10:35:55+00:00
+- **标题**：[En Pologne, le temps consacré à la religion à Noël a été divisé par deux en vingt ans - Le Grand Continent](https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGtaWElFVEpCNldfN05xZzVMVGhsNmxPUklDOUU1T3JXeVUxNVp5TTh2Rl94NmhQQ1F6RGJjNVVWNWppMm1wZlhXNFVXQWVQaXc0YVlETnZ0Y09Jdmc1VTVmbV9tM0VmRFVuYjBOSEN3bW00UjBYdnR6dTllT3FkYkhvUm1wVjI5VEtLcnZYbURHdk1ic2luUUJOUHdDZkxqblo3cGpvYlRQZ0lhX05MOVVjZmZvOUIxYnFabGd1cHkyUGhxM3c?oc=5)
+  - **记者名**：未署名 | 2026-12-25T05:00:00+00:00
   - **摘要**：En Pologne, le temps consacré à la religion à Noël a été divisé par deux en vingt ans Le Grand Continent
+- **标题**：[Cate Blanchett, l’IA et la beauté des fausses notes - Le Grand Continent](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdkxhTDZKdlVQeGRxTnBkNlNUemxWNXdnZXZvMU1FSGdBdmdsMjROYzBPSGtKVGM3OTUtbklpRG9xMERzdi1EdHRaX3NKVkJIUlRNeG5lUmdOellldlE5aWpxN016QUtsQVZSQy13dUFTODV3cWxlcEpvcURrQzFKU3l1S21LV3VyM3dYdllydkx5T29CdEE?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:30:43+00:00
+  - **摘要**：Cate Blanchett, l’IA et la beauté des fausses notes Le Grand Continent
+- **标题**：[Bruegel ou la fragilité de la glace - Le Grand Continent](https://news.google.com/rss/articles/CBMif0FVX3lxTE43ZzBoa0YxeUItOHBzd1h4MDhDWlR0NTJSNm5VNTM1UURPNFRSU01CMDNLbVZ3VHFuUXRhc1RYQ3hJQy1UN3gtM3dtVjNIOWlweDhnM2pCcHhLTVlkU3hsQjRVdlFQNDV5eWdsY3lVOWFXeTlSTGQ3WUxOR1ZjNzg?oc=5)
+  - **记者名**：未署名 | 2026-12-25T09:35:29+00:00
+  - **摘要**：Bruegel ou la fragilité de la glace Le Grand Continent
+- **标题**：[Tine Meganck - Le Grand Continent](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHRnpfeWFFOU9SVnNIZWJyS0FNT0w5WVFUOEZVanNWclpZMjhDZFhxQWlwcE82SkpudlhGVnBmcVR3RXpDdHprQ3Znb2tvdy0zcWRMOU5FZFo0Ti1UTmI4MEVmMA?oc=5)
+  - **记者名**：未署名 | 2026-12-25T22:45:19+00:00
+  - **摘要**：Tine Meganck Le Grand Continent
 
 ### Courrier international（国际邮报）（付费墙：仅报标题）
-- [L’incroyable collection de lettres d’amour des archives de Coblence](https://www.courrierinternational.com/long-format/reportage-l-incroyable-collection-de-lettres-d-amour-des-archives-de-coblence_245029_1)
-- [Les Pays-Bas plongés dans le brouillard, pour combien de temps encore ?](https://www.courrierinternational.com/article/climat-les-pays-bas-plonges-dans-le-brouillard-pour-combien-de-temps-encore_294444)
-- [Les Afro-Palestiniens, une communauté centenaire de la vieille ville de Jérusalem](https://www.courrierinternational.com/article/reportage-les-afro-palestiniens-une-communaute-centenaire-de-la-vieille-ville-de-jerusalem_290916)
-- [En Corée du Sud, une fronde étudiante pour sauver l’indépendance de la justice](https://www.courrierinternational.com/article/manifestations-en-coree-du-sud-une-fronde-etudiante-pour-sauver-l-independance-de-la-justice_297861)
-- [Les cryptoactifs du clan Trump, la vache à lait qui risque de s’épuiser](https://www.courrierinternational.com/article/etats-unis-les-cryptoactifs-du-clan-trump-la-vache-a-lait-qui-risque-de-s-epuiser_297769)
-- [Au Pakistan, un attentat suicide visant des funérailles fait au moins 27 morts](https://www.courrierinternational.com/article/terrorisme-au-pakistan-un-attentat-suicide-visant-des-funerailles-fait-au-moins-27-morts_297796)
-- [Russie : le cauchemar de Doudinka, “sans chauffage, sans électricité et sans eau”](https://www.courrierinternational.com/article/siberie-russie-le-cauchemar-de-doudinka-sans-chauffage-sans-electricite-et-sans-eau_297766)
-- [Dans l’est de la Libye, Saddam Haftar va succéder à son père, Khalifa](https://www.courrierinternational.com/article/politique-dans-l-est-de-la-libye-saddam-haftar-va-succeder-a-son-pere-khalifa_297828)
-- [Chine : à Shanghai, une réforme des VTC fait enrager les habitants](https://www.courrierinternational.com/article/transports-chine-a-shanghai-une-reforme-des-vtc-fait-enrager-les-habitants_297795)
-- [Le Japon célèbre Noël à sa manière, entre romantisme et poulet frit](https://www.courrierinternational.com/article/societe-le-japon-celebre-noel-a-sa-maniere-entre-romantisme-et-poulet-frit_297773)
-- [Des archéologues exhument une mosaïque exceptionnelle en Grèce](https://www.courrierinternational.com/video/video-des-archeologues-exhument-une-mosaique-exceptionnelle-en-grece_297774)
-- [À Sydney, la fin des tapageurs “Noëls des backpackers” ?](https://www.courrierinternational.com/article/australie-a-sydney-la-fin-des-tapageurs-noels-des-backpackers_297768)
-- [Sur Yandex Maps, le Google Maps russe, des forêts ajoutées pour camoufler des sites militaires](https://www.courrierinternational.com/article/cartes-sur-yandex-maps-le-google-maps-russe-des-forets-ajoutees-pour-camoufler-des-sites-militaires_297770)
-- [Marie et Joseph réussiraient-ils à atteindre Bethléem aujourd’hui ?](https://www.courrierinternational.com/article/cisjordanie-marie-et-joseph-reussiraient-ils-a-atteindre-bethleem-aujourd-hui_297772)
-- [Le sort des chiens errants, rare cause d’unité nationale en Géorgie](https://www.courrierinternational.com/article/animaux-le-sort-des-chiens-errants-rare-cause-d-unite-nationale-en-georgie_297765)
-- [Liban : après avoir paralysé Beyrouth, le Hezbollah annonce une trêve de Noël](https://www.courrierinternational.com/article/politique-liban-apres-avoir-paralyse-beyrouth-le-hezbollah-annonce-une-treve-de-noel_297771)
-- [SpaceX reconnaît avoir ralenti les terminaux Starlink de l’armée ukrainienne](https://www.courrierinternational.com/article/guerre-spacex-reconnait-avoir-ralenti-les-terminaux-starlink-de-l-armee-ukrainienne_297763)
-- [La cyberattaque contre la CCIJP expose certains journalistes à un grave danger](https://www.courrierinternational.com/article/vu-de-l-etranger-la-cyberattaque-contre-la-ccijp-expose-certains-journalistes-a-un-grave-danger_297764)
-- [Catherine Pollard devient la première femme secrétaire générale de l’ONU (par intérim)](https://www.courrierinternational.com/une/une-du-jour-catherine-pollard-devient-la-premiere-femme-secretaire-generale-de-l-onu-par-interim_297762)
-- [À Kiev, les coupures d’électricité génèrent aussi des conflits de voisinage](https://www.courrierinternational.com/article/energie-a-kiev-les-coupures-d-electricite-generent-aussi-des-conflits-de-voisinage_295415)
+- [Sommes-nous tous devenus stupides ?](https://www.courrierinternational.com/long-format/idees-sommes-nous-tous-devenus-stupides_245243_2)
+- [Au secours, mes enfants sont devenus de vrais petits Français !](https://www.courrierinternational.com/article/vu-du-royaume-uni-au-secours-mes-enfants-sont-devenus-de-vrais-petits-francais_256844_1)
+- [Trump n’écarte pas une attaque contre Cuba : “Il faut vérifier s’ils ont des armes”](https://www.courrierinternational.com/article/analyse-trump-n-ecarte-pas-une-attaque-contre-cuba-il-faut-verifier-s-ils-ont-des-armes_297960)
+- [PetiteKnit, la Danoise qui a transformé le tricot en un business très fructueux](https://www.courrierinternational.com/article/portrait-petiteknit-la-danoise-qui-a-transforme-le-tricot-en-un-business-tres-fructueux_294473)
+- [Dans la tête d’une personne atteinte de TDAH](https://www.courrierinternational.com/une/une-du-jour-dans-la-tete-d-une-personne-atteinte-de-tdah_297630)
+- [La solution à l’invasion de “poisson-lion” au Panama : le manger !](https://www.courrierinternational.com/article/environnement-la-solution-a-l-invasion-de-poisson-lion-au-panama-le-manger_290928)
+- [Un projet de data center proche des jardins de Monet “inquiète la France rurale”](https://www.courrierinternational.com/article/tech-un-projet-de-data-center-proche-des-jardins-de-monet-inquiete-la-france-rurale_297927)
+- [À l’ombre du British Museum, l’étrange affaire de la vitrine brisée du magasin de cachemire](https://www.courrierinternational.com/article/enquete-a-l-ombre-du-british-museum-l-etrange-affaire-de-la-vitrine-brisee-du-magasin-de-cachemire_288266)
+- [Cancer du pancréas : comment le daraxonrasib a fait disparaître des tumeurs](https://www.courrierinternational.com/article/medecine-cancer-du-pancreas-comment-le-daraxonrasib-a-fait-disparaitre-des-tumeurs_288896_1)
+- [Série, musique, jeu vidéo : la sélection de “Courrier ados”](https://www.courrierinternational.com/stories/culture-serie-musique-jeu-video-la-selection-de-courrier-ados_297137)
+- [Cape Town : l’été, la culture et l’art de vivre (3/5)](https://www.courrierinternational.com/article/blog-voyages-cape-town-l-ete-la-culture-et-l-art-de-vivre-3-5_294109)
+- [L’année 2026 vue par les photographes du “New York Times”](https://www.courrierinternational.com/diaporama/en-images-l-annee-2026-vue-par-les-photographes-du-new-york-times_286002)
+- [Les marchés de Noël, ou la nostalgie en toc d’un monde qui n’a jamais existé](https://www.courrierinternational.com/article/opinion-les-marches-de-noel-ou-la-nostalgie-en-toc-d-un-monde-qui-n-a-jamais-existe_297139)
+- [Vers une nouvelle ère au Moyen-Orient, sans interventions étrangères ?](https://www.courrierinternational.com/article/analyse-vers-une-nouvelle-ere-au-moyen-orient-sans-interventions-etrangeres_290926)
+- [Lunettes connectées, puces électroniques et détroit d’Ormuz : les informations de la nuit](https://www.courrierinternational.com/article/pendant-que-vous-dormiez-lunettes-connectees-puces-electroniques-et-detroit-d-ormuz-les-informations-de-la-nuit_297895)
+- [La trêve de Noël “globalement respectée” par la Russie et l’Ukraine](https://www.courrierinternational.com/article/geopolitique-la-treve-de-noel-globalement-respectee-par-la-russie-et-l-ukraine_297894)
+- [Les Britanniques sont mordus de fromages français, et un peu inquiets](https://www.courrierinternational.com/article/vu-du-royaume-uni-les-britanniques-sont-mordus-de-fromages-francais-et-un-peu-inquiets_296450)
+- [“Ubuntu”, “gongqing”, “popoutchik”, des mots étrangers qui nous font du bien](https://www.courrierinternational.com/article/vocabulaire-ubuntu-gongqing-popoutchik-des-mots-etrangers-qui-nous-font-du-bien_292091)
+- [“Je suis fan de Harry Potter, mais mes deux filles détestent”](https://www.courrierinternational.com/article/culture-je-suis-fan-de-harry-potter-mais-mes-deux-filles-detestent_295388)
 
 ### Les Échos（回声报）（付费墙：仅报标题）
-- [Xerox, HP, Kodak… Face aux cyberattaques dopées à l'IA, l'inattendu retour en grâce du papier - Les Echos](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNVZUQS1vc3NRRWlJTFF3cGx2TlBGcXJBZ3EyWVJBSUhEeld2ZHNZdkpnTXVobE9weF9nWmVfQUJURkY4M0I4NmpzUkNLQmxDNTBwb3dZZEFCSTVYbHM4YTNXZ0plQVRzTnVhbThPTEUwTjBOMWFZN05iV3BSRmFYekVRcmNUMlFEOEpqSXFKWjlRQXM4UEI1cFA3b1pMR3I3N1JHTjhiZkNUYjJwUHhySkV3X3FVcEdneGZIZGVhV2dfWmU0Sk12UV9UV1VjN3JBYXVFN01iRQ?oc=5)
-- [Collections : pleins feux sur l'art belge - Investir Les Echos](https://news.google.com/rss/articles/CBMiowFBVV95cUxOWERlTXZ1S0JQcEJWa1lpamFMY2ZJVVE5UzBSbHlBNExCYzJiZVUtZGFEcXNSVmFiM2VSbVJLb0p0U2g3OFl3QWUxZEZ6RGJ4U21qS24xM1EzQktXcENQWDVDNUJSd01vQlQ3bFRNeEoyaW93aUpwTkVacTUzV0tfNmdSTWJEODI4Nk1rRFloLWtoeTBYLUxCRmZxcXV3UG1ZcXU4?oc=5)
-- [Le ministère de l'Intérieur victime d'une cyberattaque sur son système téléphonique - Les Echos](https://news.google.com/rss/articles/CBMizwFBVV95cUxQWHkxbnc4V2ZVelMzMzdJTWh6dWEzdW5jMTlIZXNrSFE3N3BJeVJlc1NUV0ZTRXpUSjdZeTNDZ0EtNGxtb195ZHR6VDRMc19OZy1WV1JSQzRxZWlSTDZzNEc0c2t0ZnNyM0YydXZIUVRINUY3LU1YSk02T21icVh6WjVGR2ZfY1I3VUc5RlVFM3JBeFFSWFI4TGQyOGhoZ1BRZHRHUlBJUzl0X2pDNnlocVFwcnZ2bnlueE5QbTdPWHI5OEF6aXVFaFVtVEpWbWM?oc=5)
-- [« C'est le pilier, c'est la référence absolue, c'est la boussole » : comment Charles de Gaulle est partout, du grand écran aux meetings de la présidentielle - Les Echos](https://news.google.com/rss/articles/CBMirAJBVV95cUxNeHVpb3Etdm1DaTFZcExEUnM0UmdhLU1MZk10NTVlMll5VlIzbkhBdnZGejlPNmRpcFRoMGk1WjBYMFRZajVadlF1c3NQWGdBZE8tMlRTOU5iU0hPWEVzSkxYZDlvY29oSTdncXI1cjJMNHhXamF4LXVkV3BlVkNrbFhvcVlTUEJHOEpENndfTDhQenVxVDA1ZXpjZzA1N0ozM25lU3A0bDRaSEtoTUQ4aE5makhfTWtkemRtRlZaWEdKWWJXUzZEbHU1TFdlRlBRbTY3aTBrMXFKTDFvRkVhMG9qRUlqQmVmZVZ6Q3RpajNzeW0yckd0SC1OaUdCcEZQaEtDZG5DOU9DNE5MWFNYd2szWldudjM5T1gwUHZGZktRUlIwWFFkMTRHTWg?oc=5)
-- [Nos 10 films préférés de 2026 - Les Echos](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV0NXTlNuSEd6bmRRWmg0eVpNanNDdzBXRjZFSFUzQ0NGMmdPLTdKT0lDMGNERTJGaEU3bDhVeUdsNWR4ZGMzNkdXYzdnaWZLRmpscnoyTXZnOW96T29VWUVZTGYwRTVBUjFVUUhZSWJlZEZOdWxYNkNQRmlycFRJVU9SR016SWtIanNR?oc=5)
-- [Série : Emily, dernier billet pour Paris - Les Echos](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0RlZ2hqOFRMTFlmUDdGSDFNMnc1SjlCUm9DVmpqOGY4WFB2OVUwNEhQUFlGV0Y5MTBac1Zud0FCYUpobzFLblNxZGplWDV5QmhnN3FPSUQ4UFpJdE1rZjhxa0l2NGNJVExtRUhXNUtJakhyUEQ5bGVKcGlOblBWMXFDSTFCdjhiaGx1bHlkVkVtN0ZxOHc?oc=5)
-- [Pourquoi Amazon a abandonné ce film ? - Les Echos](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcVFWeDdkbjBFQ0FWN1JkTnRZaWhTTXBON2dUSkg0c2FtNmJxZGNhcVNHeXBGYkJ2Q3lCMUYtVjJXU2pzR000S3NJNmpZeGlCd1hZNzhFTmtxTWhIOGlPczhReVkzWTVlLU1nZmQ2MWFjdldtVF9uMUgyQ2RIXzNiYVZ2Q1ZyempYUUVxVXN1R2k5eFFveDVYWG9yV0pmSThZbHBxS0hxaHQ?oc=5)
-- [Loulu Gilberto, l'héritière de la bossa-nova - Les Echos](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMGtTVW52NUlucnNDRnVmbGtRWW82QXF1c0FQZWFqc1dKSm53NEw3ZTZyMDZ2SkRnOFVxeF9RRGF3Vk96Z2paUnhEQ0xjem5qVzNibGFrajN4RTFhX2Z2YmRUR3BTdTZidjRCdDBDUXFmdFgxMWJWM1VKd2o4bHJhaHpmMkkzUmRlSnJTUmNQcVZ4OTJvMlR6VjNzY3RQbDFtUDZz?oc=5)
-- [Quand la concurrence chinoise saigne les entreprises exportatrices allemandes - Les Echos](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRHphLW81RUozUW1zdmFaSVdUSjlDMVVoMXk2eUlQY0laWEt1RDZNbVBRTTFFLU5PeFRBQzYxVV9tTTQzaGsxZXJ2RDM2SXJ0bVlGMmFfbXlFdjduWF9iUW9PQ2xoU0lUQVRhNi1SNGlXVkhWYU1fM190LW9wRHNlTEVUMFpBQWJHcW1PY2k3MHljUTlBZFk1bmJyRlRDS3BkWHBWaUhzbE9HVGdjdU0xcUgtaHlQMVV5NXMxT0ttTQ?oc=5)
-- [IA : les 10 décisions à prendre en 2027 - Les Echos](https://news.google.com/rss/articles/CBMikwFBVV95cUxPT1ZLMnROTkhZejdkd2hWdHJVSlR4YkRjdHJ6b1VUUUtZRS1RU0Z3LWFBVjdOQlU3OFNrbTlnSUFnTldpMEp6TzI2Z2xaZW9Lb29MT2s4OUhzY1BkS1habDdsLXR6ck1XclBZVm9LNld6a2tncmdWXzJZSUEzb1c0TVpxOFBDc0NtLVBjNzFrNEc0N1U?oc=5)
-- [Femmes dirigeantes : « Le coaching se trompe de combat » - Les Echos](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMG9OSFdFZXlERi1uaE42QTM3R2lpZXg3LWJUME1fUVNKWUEwd3REaFUxZXc3NWpOQVZLNlpfRVZoTTlWNHJwWUY0ckV5WERIYVhpRVpkYjUzNEo3blpzbjdSZ0Z1SUhOSzFYVE5TY3M4VkFPWG45b1Jlel9abWpiYk5uSVppUDlfOHFQUjB3TkVjdTdvay1nUC13VmZuTHJUalVzVA?oc=5)
-- [Optique : EssilorLuxottica se renforce en Amérique du Nord - Les Echos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb1F5SGRIYnRRbjZfV2tiSm53dUJMejhEWEJQcmt4NDdGTkJFdmk1R1lmY1lRYUF6R3pUQnY0emxYODJVWEdobFRiWVZPekNxZ2RQOE9kcjUxMXA5OUpDTmxEVDR1UjBJSmo3bExvSzQwTzU4QUNxX3NEcVc5THA4YTVyaG1NWExlaFVuQVlOV05mRGJzNXFfTXo2UlBsM0ptZVV6MzRyU1hzWldrOUpDWjhkSEUxdzBy?oc=5)
-- [Astérix s'invite dans les marinières bretonnes de Dalmard Marine - Les Echos](https://news.google.com/rss/articles/CBMitwFBVV95cUxQWW5yN01Bc21jV2RvelMzZ2E1RC1xMWIzMnNZRVhIUERtZE9tUm9WMTJ5anJreHhEVjQtMmZyUkZwdjR5M1ZmMFo5Ym5lYUZvdXI4Z04yNlZWRk44M0JyRzlaQ1BRS2pnSHVaeHBlVWk0dncxeXVSZUNDVUFETkRCM0tvR2J1Tm4zRXVUWW9PVHVqbUdRLVNzb18xR050XzJOU2xGbWEtWFJURDJGbmd6SEFSX0RJYkE?oc=5)
-- [Guerre en Ukraine : une trêve de Noël déjà fragile avec la Russie - Les Echos](https://news.google.com/rss/articles/CBMirAFBVV95cUxQb29YajA0VlExNmVPQllqZkFOd255Q211RlpTMjhpNlFBRy1vdHRvSklnUkxobXhKRXlJOVlTYVJEMFpMdWZwejYzUVJCOTJhYW04aERvelExS2UzN2tpbU5Pa1FHV1VrVzJfTTFBRC1GbzlBTGl5eFJSbzZZWmZxTHdLT0xyLUVRdmpzSmViekRJOXhBUjlDdGktSndfU0xlSFIwZEo3YnJIOVpM?oc=5)
-- [535.000 euros pour les lauréats alsaciens du Loto du Patrimoine - Les Echos](https://news.google.com/rss/articles/CBMitwFBVV95cUxPVjBLcVllZ0haVWZNb214NXk3bUxGa21EQ0pZbTRma0V5YWVhSlN0dkNhWnlvSDV5VFNFNkFMWHRuWkl3a2RyYjlFWEtPMmgzdm83d1U4MUh0NWhVR3haaWxlbWwxYXQyaGtGMDVBemRVMmZkVGN4WWlnR3hxYzhoMUdPM2hnbVN2bW1uMktoMU9POXhrNkpSa3ptTnRqVG1VLUZTdlFQZG1CLUQxQVkwNXFCZ3h3OEU?oc=5)
-- [Foodservice : à Rimini, SIGEP World 2027 se renforce à l'échelle internationale - Les Echos](https://news.google.com/rss/articles/CBMiywFBVV95cUxNY29adV90RVdmT3JpSjlxMFF1ZjFSWFVZRDFaZmMwYWF1SVRlcUdrbWxvV2x2VDdGbDFHbDJBVElFTWM3Y01DejJPTDMtTXJ4eElabFNTNVlrQ3FQV1FCMlB4aDVvLVRuSjRWeElYcXY5anZXV3FFTTB3eFBNWnlkUnFtT3pDTl9YYmV1VjR6QlJpUWlhaW9MVHYxR0J5eWJaNnhfTmpKUmFQY2hCdnRQQy1PTHJMNWE2SHhCZkU5REFnZnpUcHdsQlg3RQ?oc=5)
-- [Télétravail, congés, crèches : « Les entreprises sont des laboratoires » pour soutenir la natalité - Les Echos](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNFJ2U1hQenBmcVlMOThqZF9MU3l6bkxTSERTbVVGVGJrRW03eWJJNnhkdW4xODVXbm1LVUtCMDNHSkdtLWJSUV9BNEFHaXBHY3VpaUZPZTJaUk5fZTR6cWxXX0FDWlJTSXkxVDBRYU03YVZvMm8xZS0tR2Rjdktkbm1iaXpjYUpQdm5KeU94dnU2NW0xVjN2ZE9jdFZrUUM2QlJrS3lMdFhDd2cydFM4TmprQmtzSFR4MVk1VGFZeUhSM1BJWHlRWEtPOXR3b0t1S1AyQXJJQXByQQ?oc=5)
-- [Tokenmaxxing, world models, slopaganda… plongée dans le nouveau jargon de l'IA - Les Echos](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeURib2xHREhnVG5QYmc0bldZckNHTjhEQ0lqUWktLXFpLWEyeWM3aTlTdEdQQUtYczdzUGExVDhQZ3BoTHYzWVZ4dVRVNDEtTWRHV3YyRm9tNTVJZmxWVHJlT2RJSFFzM0J6NnBHWTMweG00RG92NUk5Sm5CYy1oeWZYeFRZMUhKb3hqNUJyR0ZQOFRJeEJ0bG9EbFFqWUl0dlRDUUs5VmtQRzE0UUpDMEhYT0hNd0Joc0xEMGRGQ0J2TDBFTUlMeVdWWW1DQXJVSWJfcHhwNlZIMVpN?oc=5)
-- [Santé mentale : à Saint-Anne, Raphaël Gaillard, figure de proue de la psychiatrie moderne - Les Echos](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZE1kcjRZc0FNblRfSDZidG1acmhncWpRWGFxSEdQckJ3eURZdlkyUkZ3dzNRMUNDT3FPNTluS3VGanZicS1vVVd5akZ3S29DcnZzZjhfNkFlT0NSMHAyS3puVTlQVmhkT2otQlNrY1NSYkZVQXRmWVdjd0RQS1hucWwwU0NpRjR5MVhOTUlCWkNmTUpMZTRCd2t2dlBVVW9HUXBqbEQ4NDRfYnVnTm5LaXpEQzkwZGpwZDhzbzVqU0RBX0RCbHVIU2ZOcw?oc=5)
-- [Monoprix, Franprix... : Daniel Kretinsky s'apprête à prendre le contrôle total de Plesio - Les Echos](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTmN6ZkFDZF9aVVYwVGJXRlFFUEZyWWhjWVRBRm9LMy1QS01heHNqUUlieFhVYTA5WkxyeGtRRzlwREtGa3FydjRSQXE1Qkl6amU1bk12QWtqRWI4SGxkQUhXSVQ2blkwWV9ZSXdhMFFCaFF2XzJsUnRVaTNPV1g0R3NFNnVHYlMwRmliN212WTRGb1ZYNExIazJJZlNZSXFSWUNVTHFWOGZnM2lTaWFGWWU5V3dRV0FPaVBMMmp3NmRvaTBYYnI0MTBwRGU4dXVDYWJyenhwN3ZvNUtZSGx6aXhVOXhNdw?oc=5)
-- [Avec le Cirque Le Roux, le théâtre des Champs-Elysées entre en piste - Les Echos](https://news.google.com/rss/articles/CBMixAFBVV95cUxQY1ZTeWxSUEJETUVmTUVkdW9tLWVzVkZlWXB0dDYzNFlJZ1JMOERlUmZpRzRtQ3lLb3BwY3FZYjVMOGhMdXY1UEVaZ2tRVEJtWE0tdnhGVk9PYVZTbUdkNUswa3ZJb2NrWkYzVVhXNWFGeXJhWFZNeTlNZHJ2a2x0dUlBMTBCc1NoTHdaaGN1WUxXR2puTHAwQ1Vyc21UODV3LUg3U1VYTGFJUUdsMG4yQjMwU1Mwd0NMbDlrTHBvY0t0NEVi?oc=5)
-- [APL ou avantage fiscal : le casse-tête qui attend les parents d'étudiants en 2027 - Les Echos](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQW1jcWVzU0J3QmgyeTY5NzByQ3NmclJjcXp1OUEtZkR0NVF4cFJ4MENORUVHaTZOaU82M0JGczhQcWRjRWV2STllYWlQbkhieFptTmhIZ3BPVE9jZGFPOUlOdWgyeFAzQzF6RjF1cDFtX3JKbnR4QlVUdjBzdHRPTDBRc05EV0JlQ1BxSEhYZktyaHhBVlFNUXF6TWUyOEJlcThGU3RlR3JqYUVmOEJFOU1hRE03M25EMzB1QkwyYnU1NXQwNFo2RGIzWExWcUx5TXdoT2JOMHFocFE?oc=5)
-- [Affaire Nvidia : la société Megaspeed va être inculpée à Singapour pour détournement de puces - Les Echos](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcU5uNkhZYkw2QWljVFRsa2pqMm5lZms5bEVYekcteWg3ZXlwLTRvblN0VUtyYWhZVEtlUG1IRUQ0dUp4MWRPU1c1Y0czSFR6d0dpcjROS24xMl81M2V5R2p2R1NFMlRncnR0SnZoZ2VEQ2I3M2FaWXdPNmFGaHNRdFRvekdEb2J3bk1JUjdES3JYSGJTLXBGaU9WcVppSUtMY1FyOFdVNklVQWhnNnFaaE9GcXl3dExmVG4zVXpBTVZQZDM5YVhnMEtDS1JpVWhwbVcyaklZSWVWdTBX?oc=5)
-- [Des Balkans à New York, la folle épopée des Griottines de Fougerolles - Les Echos](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSnJWMGhsbWlEOGpXc2JDZjlEMjdjekFKLU52RnZwV2pBM3M5ZjcxdkJEdHRWS1BVTHE1Y3ZjWEVVc1c2dFFOTS1rUHRKWXF6Nmd5MGp0Q1ZKUE80WjRjU0JJY2ZZOUlFUXBlVmNXdjlDYXN0cjlBV2FXN3o5U1YwcnBJV1Biblp3Y2VKMDRoNURicmdoVk5hekR4WU9uSmozRmlGak9DaHhQN21SSlFTVURrZ0JVaGVOc1JIODRlM2dBYTAyOGZVUTlCZWVSMFpVLUE?oc=5)
-- [Air Liquide, Veolia, Soitec… A Taïwan, la ruée des industriels français vers le nouvel eldorado - Les Echos](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb2NSRUV1aWtONUxoa0xpSWFtdEE0ME04TFpDeHltbEFoU3JNcG9LVlhlNkYwLXl1d21acVRzQk9ITVctXy11Y2pyTE9maFZxWUppenU3VFQ1Zm5HQUh1S3dLUHpablZ3RjdYUUdXVy1mVnozbWRsNWFuNjZNMjFPdGRtUm1wQ0o2RDNSYS0wMGNxX2dLMzhrbktSRmRkMy1zMGRHUklnaWd2Tm9nRDhzZDlRd0JESGQ1LUVkQlRraEhrbHNySW4yS0VFS3YzSm9wd0I2YkZiWGRxZTVmMlg1WUJ1c3RqVFcyNFlaMERKWWtuckVfd0VN?oc=5)
-- [« Opération dinde de Noël XXL » : comment les candidats à la présidentielle tentent de s'inviter à table - Les Echos](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNmNpNmhVSkNUU0RmUjJiQ0M4Um94dFBuclhUcUkwdGQxeHgxM0NIZ0ZDWFEzWVVXanFnQVgxY2RXcDhRaEhTaHlGZUpFZmtSandPVlJaR3pZdkV3OWUycGhHSWdQVlVYWVUzS1N5REs4OXhDWGlGamlweDlvTWZoWkp4XzhjVVRrUU1veXJiZld2dnR5YnNjY0c0Um0yTkozWl95NS1PSHJ6eUhlUnpxbVRGRk9ka1RtQmN3TExjR2otTVp2b0VpUHRrS0Q0MnRyWDhnaHVrWjktdG9xV1R0RHlsbGRhMzJxdGc?oc=5)
-- [Les Européens ont encore réduit leur temps de travail, l'écart se creuse entre la France et l'Allemagne - Les Echos](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV3VmY2tPVUI2T0dvYVczSkd2ekJEVXJzaDhmX2ZReWZCNWFWamhEbmVtaktzZFliWFRpSFVOaTdxVElEVmhocVE1TEcyUi1ic195NnNjcUh1cGdCc0tfSjF1S0xkclI0R3VfS2xrcHBJRGRQWWRKenZqSlA1WmVSenJnRmVCVkZfa0pkQ2E1VF82d1dZY0V2elpnUmh3RS1JNXNpUmdzRUdiRzJIdGxmbHlnVGxLaE1lQ1JZaXNZZ1RWanM4QW1YQlNFdnU0ZklvVUNSdEZYc0FrV2E0U3c?oc=5)
+- [1,7 million de pauvres de plus en vingt ans : « L'Etat-providence serait-il en échec ? » - Les Echos](https://news.google.com/rss/articles/CBMiygFBVV95cUxOX195bXI2T1JEcXkzVVRKQTRBb0V4eHRYMzVFWi0ySGQ5VnV6TlRlckZQWUItZDJjUU5WNml5SEk5bHNzQVF0RGxfbV9nQ2dVNFVYOXptOVktclFuMmhtU3JueThEcXNyeUEzWl93RHlfS0lVRjNGRDd1Zmd4VWw0YzFLRVRPb1BFZEJ3OThVZVpBcUI4UG02QWd3S1pBRUswUmh5TzdvWlVlazJOREZHMW1Pa011bDBhWV9NOTlNeF9qLW5uamhVQnVR?oc=5)
+- [Budget 2027 : comment la niche fiscale des frais de scolarité a été discrètement supprimée - Les Echos](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRkdFU29aaHZIR25MOFM3SmZVU3lNVVhjVVVrRjl2emRFUmxaMDlJTkFIVnAzb3lxMUc1SFI5NUxlVGllSXJyQVN5T1VFbFJXWng5U1F6WEp6ZVJtdmVyZC1oazJ6b2NLN2lnZDk2NVZmZWhfY1gxZmZKV2lxcEd1ejlDV1pDNkx6Sy14T1JudXptVXYzVnpGVWtZbGdxN0EwOFlEdDMxTDJvb2xKYUk2N1J5S0c4bDRaZk04MFBFazkyQTZWby1jQ0pJclJJOVJDQkZ1cGVDTXM3TUZfMXQzUmw1VHFiZDBQ?oc=5)
+- [Cancer du pancréas : le révolutionnaire Rasonque pourrait être disponible dès janvier - Les Echos](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZy1CRFo3elM2WUptSnlDVEQ5a3IwOTVPNGNfeTdvZkJUQjBBREwzWGVFMHhrcExkdmFlOVY1TzROeG1jalZIZmpQMnZhT2FWaU81WXFmZ2Jnd19Td0xvS3ZNb0VHeGIyV1pVelllQmY4ZTYxSFBoR3VYbFRhMlFRR1dtWEJYWXgzTF9Xczd1bU9tbEtFeUxYWV9HLVMwYkdqZHdTTk1OSWZiTEpMQ3FWRkhWR2NJQWZQRzlMM1BLUFNzX3B5SVpIT19sS3pYZ3oySWtMMUJjTmJQUDZQQkZ1a1RtWVg?oc=5)
+- [En Inde, les applications d'astrologie devancent désormais les sites de rencontre - Les Echos](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZjJLVV9ScVJsenNraFVMTHBHV0lBb3JNbnp3Vk1xcXFtamRLZ0VyMlQ0MmpCMjRZdkxOc1RRYnE5U3JEM3lGc3lMWkVZeHZWcGxyUXhUbWs5dzVFeXZqN0cwN3NLVndscTJsWWUzd0tGcnVobUMyeVhCQmxjNHBFMzVySFVZT29GVF9IWnVJeTE0MWwza2ctMzkzSTNRd05LSWxKOEg3X2EyRzM5cndzb1Q3akZvRHBjNWFPY0ZNSDE5NmUxamJEYnd1bjAtMWNVY2RLMXZKb0NTdVZzdjZ6WjlrWQ?oc=5)
+- [Recyclage : le gouvernement renforce la filière textile - Les Echos](https://news.google.com/rss/articles/CBMixAFBVV95cUxONmRBT3pzUk0wY1RLckdYcnRmNVJqZVlZYXA1R2VGc0l2NWdOd0lydlZwNXdNSENWQkdIaTlSeXpyakdnUFAwNWwtckVLbXp4MjFxRTNjU3lETTBPbzFlb1IxLXc4bTZkaHpOWFctSTNuUHFlMkgwT1ZkUTl6aHJvRXlWRzBoR3VKYmpjd3NDa3pHOEswWnpqWVRnakJOdDVpb2ZJYUUxM2poUEVXVVdvczJONGJVdUZDaVFoWEtrZU5UZHdl?oc=5)
+- [Dua Lipa, la pop star au service de la littérature - Les Echos](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTEhyZFlGZlZwcVNZazlTb2o0T3FFTVl0QUVEd0NsejBXb1lsLWR2STF1Y21sZEZ3YmVVbEtzaExBWFFnSFdaOFFrUmdaakg0Wk1UNEhVZUpMM3NhUTFXYkN4Snk0a1A1RHlPWVRSRlZwVDB6NkozTWRFS0M2MG1Nb1B2a0dDeUNKeUxkajZxZWwyWndnSWxTR0NEWkM2OU5iZ1VmbnNUSi1KM0h5?oc=5)
+- [Une bouffée d'air pour l'Egypte : le trafic du canal de Suez en nette hausse cette année - Les Echos](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUHAxc0s4bHA4NU5MVV9sb2dNRVNDdENjZUJIcWZKekhVOGUxYXc2dTREWjVlZjFLVWlRVm5CY0NHbEVuZTdzcU5qbHNMTGxtZG1tSmVHazQ2WFEtVnlOYlI0OTlheVhBNkoxNDM0QVNtakM5UWRfTXVXeE5naTRJMFRBNkJFZGk1c0RPSFMyOW1fQkc4R0gxTl83UTU1Skd3OWFFSDdLRVJEWVNBU2RIVHVHMmtTVDJvM1VRZGpJTG9NbVl1VkxTQjYxY1pLZktZZTNFTTNQOWVNVVE?oc=5)
+- [Immobilier : pouvez-vous vous offrir une villa sur la Côte d'Azur niçoise ? - Les Echos](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNalhWdlBCV3R5TWUtaGhLTHdQYXNzbmJCQ3E0OE94aFBLSElLVUExOXFUWE01eXFnTFZmN2d3d0lKTGcyUGhCNFZOV2VzZHA0M0hsWHpNTGtzNEtpU1FzTTlJbS1iQlJ6M2EwRVNGbkVuNi1mYW9hOEM0ckhDeWd2RkhZbC1Xck1SWlM1bUxqekJBbGV5S1ZFQ2p6Z3RBMzZWTzZ3UjdaTVAzbXZoeUhuUEV4eGY5U0VkZzBIRG4zV0tldw?oc=5)
+- [En Nouvelle-Aquitaine, un pain pour valoriser la filière chanvre - Les Echos](https://news.google.com/rss/articles/CBMixAFBVV95cUxPV0piaDNILTBzVnNMcW83bGhIZVBQdFdFNWVnVHc0Y3Q2WGZPVm1MTDYzRXVOOEVvTU90ME5uUVV1dU5FTjNlTUk5NU5SdXVWU3NrSUdHUVR4X0hUMGJrcUIzU2I1MkRzTnhGTG94bG9BM3lweUpHN3BxYzRlajQ5STBlWXBYUV9kckdyVEJ0U0lKclplRXl0aTU2OEoyN1lUaGFWS2JFUmlHcEJyeDdLTmo4cHBIa0FGM0pndEV2VGNVNmYy?oc=5)
+- [Un beau livre pour raconter la restauration du retable d'Issenheim - Les Echos](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanMxZFVucllpOF8xUVdQZEx6a3lJd1ZPbmJrblAwRHBRMlZCR3NISTZYcG5uZFRyXzJIMm40bnlreHdrcGhYblduZndHWEF2d2Z2b0V0dy1mNnZ4UTBoU0V0UGJBcUI1S1BaaFdHSzdtVXhzQlJGcGJrMVQta1V0S3N6VzdINUZEOGlqVzJPR1Q1bld0OV83SmxQSmFQYlFmczZqQnNQYkVYWFhUU3JNTXVCTDZXRVh1Y19F?oc=5)
+- [Mégadream veut attirer les entreprises dans ses parcs de loisirs indoor - Les Echos](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNWJyUDdIVWF1UWJ2REpPQU1kb0FXZlJOUDdvajcxRXpsMWZlZUUycUFtZnlyZHNiX3FQVUVVUXNGYTRxNHFZdmRtYUktMGNwdVdhRUVjbF9fU1A4N1JzMHRiQjNTVGQ1LW5aNndmNFl0aTBWNFF0RzVxNUZSbFhyN3oxMnJ0VGo4ZE1sUExyZmRXOGpUSnFiVUtqNGN1OS1kQVZEWjNvSXk5OHkzd3djcUlZMmc4TzY3OHJ0NW1LYk5yajQ?oc=5)
+- [Loto du patrimoine : le sanatorium de Bergesserin décroche 195.000 euros - Les Echos](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVlZsTGNuWlZTRmp2WTFrQ3F0X21UYWFDMmtEZE02YTcta1hRNEtQcXNIY2R6THJ2UXhGRGktTFpwNjUwVV9pNFNHY1ZseDBFRXBWVG5SR0Y5SkpyVUoxSmljSERlRnNOV1l1Nl9rUDE2Wm9zMHZudjI2RXVfOWJMR1kyRHVzT3VwYUFwZnd4LVdqMjc3a3NpU1l5Zml5STFfMkRmRmctQm40SThwQjBwSnJLaERhRmRRd19LU1VOU2dUSWRNWkhCTFRlRS1aZEZSbjlZ?oc=5)
+- [Minerais critiques, produits agricoles : le Canada et le Mexique se tournent vers le Brésil, alternative à l'instabilité commerciale des Etats-Unis - Les Echos](https://news.google.com/rss/articles/CBMimgJBVV95cUxPck9SRDYwS2JiOWZablVvSDQ4MERWVDJXV1c1Y2dGQ0hlaFA2WFlkNWVDMWRZNEV0UTE3R1hNNXhNYzU1TUhER3BjdkN3X3JYa1IzdWttYTU5ZTlyWHlHVDhOMnAwS0ZvTHF4WDhPcWVyS3RwMi1faEVVVEVqVVJlaUE4T1Y1QTVmQUpORUh0bnNjZXBMNVpiQTdJTDlQWTJIVmVBRHZrS3FVN1NibS1aejZOcWhaT0w5dEd0bHUwSGoyQUVBSHNIX3I4SHV2UkRTb0FBcUxkaGVYdkhwdnhYZHpPZ3ZtakZIa0Y0R3RRVndQcHk2WndBQ0xic29YMkhjX2JleVcxZmtlMElxbC1lMW93cFdtRUZBaVE?oc=5)
+- [Antoine Foucher, celui qui sonde « ce sentiment de colère qui traverse le pays » - Les Echos](https://news.google.com/rss/articles/CBMiygFBVV95cUxQSE1ES1FLWm1ZNWIwRzNGbUlNRWdsZHU5X3N0cHVkc1l2TTVCTzZIdkNqMmZWcGxCWnVUbjNTaVA4RHFKV0MwVEU1OGZkUXZ3aWs4aXo5STZKZEhtOVUyMnNXM1FrVVdLRERIb2NGS0lXckFyMmg4cDVLOXpER3NkNHl2YzVITXZkVGN3RzBIc2hvZG9DRmNfTC1aUWNhT3pPZndHRVpVQjdWTUpmQUdQVjVlRVVBN0NPOEhZLVllalRkNXZWWjVSVE93?oc=5)
+- [« Harry Potter à l'école des sorciers » ou le charme ambigu du déjà-vu - Les Echos](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSE5xbVhvZ082TjQwc2IzclV2ODNNdXhhYzhuc1huRGx2NGxZSlZTRTRZODJQcDc0N2k5UTlpRnliOUhkb1NmN0xJdnpLallEOEhncnh3ZG90cjlkVGxveDdZS1NqdDMyNDBEU2tBVEpjT3FqdkpoaVVVUk9jcmdPblVfS3ZhVE15VVhPWFNZVDV4S0QySFJDdm9EZ1lUOG5sRS1sWmNSMDg0STgxVjBHb2ZuWHhuU1Fvc09N?oc=5)
+- [Le musée Courbet étoffe son fonds avec des pièces inédites de l'artiste - Les Echos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNGd0OHJFeEtueDdyLVdSbWExa2F0V2RLS3JsQ0RzMmFNX3E2Rl9BMk1Fc0oyek9udi1zRHBpY0YxVHpLVGVnWVdXOFN6bTV2TmhXV1Q4bWV6dm9LV1ZOaS1hVmhIVmtRelpxVFlvN2tSaFZCbDFkN1BCMkphcEVxY204cGszTHMwY195aWdKUzdvR0R3Z1JpM050ZXpTWUY4eGNONDI3eEJTMHlRWTg5clVfcjQyMTBPODFaLVNvMjI5NWltSjhJOFJlaThDeFlidmVaUQ?oc=5)
+- [Julie Kegels, cette styliste belge qui brouille les frontières entre le quotidien et l'extraordinaire - Les Echos](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNFE1aFBNelREQXpQV0RXRC1nSW9DaW1jVDYtbGx3Tnd3aFVBWjNHcks3dE1kSmxxVzFEVlN5a3dvTUdQZTBlWDFkUHlBbE02eGtXLXptX2c2UUNSTWo5VHFIbkJ6bWJWSUV0ZkNkRWVfc19jRkZqMl9Yd2xjcEI3ZlRieDRXeGU0d3d1T1VQSmItektQaTljWW5wNFlNM2ZPRHdEQ2xwVHN0NGc3ZUlDS3A4c0pyR1JrVlE4cDZIb2JaZHp2YXp3VC1waDRiVDNRU0hMd21HaTRVTENZXzg2UHZuOW1jZw?oc=5)
+- [Comment rendre les agents IA fiables : « Le réel de l'entreprise devient la ressource essentielle - Les Echos](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSG1rZ3hCb0lndFRXQ0kwd05IUTMwWFI1dVJMRnQ3eGZxX2RSYjJCU2RvSzNxbTRIVG1hRDk1c3NobkhUMjZscllRUjZZd2xVSlpZY202cGRsaXFKSzBvVXRnSGhBZ3RLdERkSl95TXJPYTJoX01CZ2VqNW9qSEFYNmNjUlNUcEJaMHkxSlA2dVkxVGJIb3ZaX3NtYktwMi1fMXNSc1FXS2pnOVJaaWQ4NTJFdnRYNDhMeUtQb01SVlpJazl4SzJsT3N4NE1yVV9CVHFIX3ZvcE1xZTBK?oc=5)
+- [Un premier Noël avec IGP pour les sapins du Morvan des Pépinières Naudet - Les Echos](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYzFiRmVQMnFxQlpid3JRQWpDRkdYOUJzTm4tRnZxZ3gzbjQ2Njh4WEtpSW5fYzBsRUJVTFJPMlpreW44ZHgyQWtvZXh1TGwyVU9DV2FCblpOQlZBUGdveDlYYnRfWWc4TlIzVUJBQ3VkblcyRkJDalhiaFBwS1FYSU56V25lb1F6TEdpbWM3WkZDUnhzOWJNZU1rZHFJY2labTE3QnF6UFNYa0F4QUNndU1jcVBwaE4wZ1dhTFZibkhkOTFZaFM0T3BWTDRKaG9CbTlQTW9qZw?oc=5)
+- [À Angers, l'aéroport accueillera en 2030 une centrale photovoltaïque de 32 hectares - Les Echos](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOamk0VWt4RHJiV2ZpVTYzbjBVVlhrNm1VUmduTmlBck53THA3NVVvbG9xa0Z5enBRUjFaRWM1ZEhfdWNCdldGVndhZlJjc1paVUZJS0FUeklDc0YxWEdIMUpCWFZmQ1VrcXVtRjY1Q1hjS3RsNlpqQWVJa1VLZm5NVWVhVFk1VzJNMDNtcEdiYUYzNVg2alUtOHZfZElPRUxpUFdWOEhpeXFqMlg3SE94ZHgwZFo4ODZKTGdmdDg5ZnFEdEFud1dEOGFVOHVGUXNSNWRPSFlmbWZndw?oc=5)
+- [Le Morbihan a perdu plus d'hôtels que le reste de la région, selon In Extenso Tourisme - Les Echos](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcjc3NVZDRGN5SHdsRVJjV0hqa2FHWFM0RWoxUklFS18wZ2E2bnluTHl0TW5ENkZyOXYyZnRqbEN0bjRnS055bzZUSzI4RGVfUDJ0VkNYZllodTltZ2EzQ2Q5ZVNsdVZ3SXU3YlFqYkg3NzRwRkR2OEpsSkRJRmN6NHg3UnVIM0NYN21aNDJqNm9lV0lFY0xuNGhZNXZ2YmxGTTJ6SHh4ZmxaZ3lqZ1ZPamZIcTJiM0R0T0xMNkktekVFVWo3ZjFidkRFeVg0Tm1wTzBZ?oc=5)
+- [Le château de Versailles ouvre une nouvelle galerie qui raconte la naissance du monde moderne - Les Echos](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPc2Ytdkw1WWhfOEN2UktQcFZ0elhIMkVGVGVubi1CRHZHOVZrQ1NMd29VSHVRUVNpbl81STdyRXhTeGh1aDVCVFlOcnpyaXZjaUZwV0xpUDQtZ2xYMXRSTGNrZUNnOGxWSmFNRzJxU0pjNm9MMG1NY0Ryc2p6NXFsMi1zRHZKTzhSOWM2V1NnZHRDVXFMcTdJUERBZXpXeFFuXzJMWDJmWWxvN2JrOHpTckhQdGVyVUhXZF9zWWVvbmJBTzBqNFRWLWdrM2dTeHo4cVp6WE9ldlBac052OTR5dWJqSFpWUQ?oc=5)
+- [« Ils commencent à être appréciés comme un produit de luxe » : les marrons glacés voyagent en première - Les Echos](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdHFoN2ZQcGxIZE5WaFhLcENzU2Q3cXcyX3lGUHp6d21kN0R4UG9WcVZHUTVLMkJJMmJXZ1hmZmxwVnZLYVBDYTNtNGFCV2loNFpRYW1aVGtNZldQUFRnQl9ZNnlsbTQ0djk0RmpuTElWZU90VEdpYV9YR2V2MFlSZXFCckFVby1qZXNlU2h1d3AzU3JqWTZDNVczbWNMRmFTN1FXeHFscldqdWs5b3pGSFJkZloyR0RPOVpQZWxvdEVNT2h3d3VZY3J5Q0VMR2xpSGdmVU5PUGMwS3Y3OXRJLUNmZ0p6aW42eEFVcmZmUVVHWVE?oc=5)
+- [Formation aux métiers de l'agriculture et de l'environnement : la Région Occitanie investit 12,4 millions d'euros dans l'AgroCampus de Rodilhan - Les Echos](https://news.google.com/rss/articles/CBMimgJBVV95cUxOeW9yRGtZYzMxbnprQzk2eDdWbkpWdDBuSVBXTEh4ZUdRdHJxUEM1cWNuVktQN2tncWVubXhvMUtlRmcwZk9ueHFHUF85d2luZE5tN2VHbmpLU3BYVzRWOUhTYlV1dEtIVTltMWFHZ1M1V09PQVQ1RktjUW5FZllPb2lmTXBENkVIUHVVTl9sUlF2cDMwcEtmNDVuZ2N2V0xpWTFUS0dwMC1VR1FJbUpyNFhuT01pZlQ1VTJybGV5Y1VKVV9hMUVSamw1OXVoUFp2TWpoN3VudXR3bS1XYnFYX1JlSmdGQmVoMFZsYkFaaV9tRi13c0taLWhScTNEMmMtbHRjM2FSQzU2dnpubEY2TDVqYzZsUmRkMUE?oc=5)
+- [« Je voulais repartir dans une nouvelle carrière qui ait du sens pour moi » : après son MBA, elle bifurque dans les énergies renouvelables - Les Echos](https://news.google.com/rss/articles/CBMivgJBVV95cUxQX1cwUWxxcDFhYTFQV2czaWxxREJySzRDVnEzdDJISDlaVEs0VE1iUW1aV181OTdxMzJ5U3djeGpWMGxDeEdveldDSW1SLWYwa1U3emNOMlBiZ0szRHh6SGpDQ3ZFTDdva0tCdENJNmQwdVJZckFvWnYwN1JnWEZkLTI2NjRXRUotdm15d1M1NmNtaXNkT2ZKcGZlVWlVdUtzTWMtUUItY2tScHFzQmhER3JkLVZzd2VpOEFDMkhGZjV6TW1xQjA5eGRSNlJCODllNi13QUVtdFBFY294VHV0dnhXX19HTEhUTW9WanBTSEdwUWUwNE42cmpGWmYyTWtSUFNQa1VoUjVaNG1pQWNEYWlscEdTaDdQT29RTm1GRjZqZ0R3czEwdVk4UjZ2RE9uaGFFV0d2bXJEb3VmSWc?oc=5)
+- [Changement d'objet social - Seine-Saint-Denis - ALP01609178 - Les Echos - Annonces légales](https://news.google.com/rss/articles/CBMingFBVV95cUxQOXNGNC1YNEZDbUsxenhzQlJyMXk4WkZLaHJLc2NoVUpId1lJVkRsRnJ6ZjVWVDlZRnQtV0FNYnNnVms2NE9pZVJIR1JDRzJVMXpseWVKcXdlc3UyR1RSWWlNejZTb05IcUVRbzlVMnFteFMtaDRTLUdMMlhMdThXME1XSFlST2dKU1d6VHIybjFHWlJTRkVJbkYzMkg0dw?oc=5)
+- [Constitution SASU - Essonne - ALP01609282 - Les Echos - Annonces légales](https://news.google.com/rss/articles/CBMingFBVV95cUxNSUtzZTdWZHBubTdwLW9Ndm9Mcng5TXQ0bFhFSGo4dW9RSko4VnNhQlZlU0JqMmN5UlgwX1dKMi1QbEFiWlVxNWFla01uMmxmbVJHRkRjdjFmSlpxVW5PTmkyN2ludUVyZ0NEVGRHbFdtTGQ2X3JGNjlYaEgxTUV0UUpMd3VtWnBwT09ia0NLRWdDZFRhMU91Z2FBbVB0Zw?oc=5)
+- [par MASTRAD (EPA:ALMAS) - Les Echos Comfi](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVJ0UlRZRnJPalVXdWFKQ2pvM3dlR3NJTFR2dmFHeVhVZDB1c2Q5MmFwNFJwdWdodmJwc0tUTGtsZzBBWDJfWEt2M1VHWUxDUTB6a0pjczZGaW1zN2I3YzJZWlU5a1hvbFZxR2dwSzRkWUJkXzk2Ml9hbldYRm5mY09vdG90dWt3WFRkZUxCZW1uVjRaaG5Sd3ZscmxWVGdyVVBKWFNmY3VTcHk4cXZlag?oc=5)
+- [- Investir Les Echos](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2ZqN1RpVU9GUFhWUzFLZ0dCTkNtYkhpNDVkZHZkbVdsRjZJXzF2Z3k0NF8xR2pYRDVwRkVWSGV0Ui1HdDdKbGxBNU5qUy1GQzRmRVdBc2VTTzZGMjFOLWcyQ1FXWjlIMDZFUjk4dUE2OVBDc08xMGlZS01wNEhFTGNjLU1WbmxwVTNEYnRB?oc=5)
+- [Transfert de siège social autre département - Bas-Rhin - ALP01601211 - Les Echos - Annonces légales](https://news.google.com/rss/articles/CBMingFBVV95cUxPRHJxVFN0Ylp5UjY5VFFoVVhubHBqRzhuVTIwYUpfMU5Xd0NzeFRGSTlhdFJZUXI0RUhQaUU3MWxJaEVzRHhHOU9xWC1LdWR1Wkp3YlhtYnBPZ01TNUJMMXBTWkFKSEpyUGV2Vy1hUlpXSlNPRzNJckd3MTZlV1dYNnlHZkptSjlaRVQzRm04a2RsUFhMbl9VajFxVHBpUQ?oc=5)
+- [Changement de régime matrimonial - Yvelines - ALP01609718 - Les Echos - Annonces légales](https://news.google.com/rss/articles/CBMingFBVV95cUxNUHRQTGtkRWIxNEJ1SDg4aXI4Rjk5WjNDNnBUSktQYjhhNFJyZmU0Q3VoWWpMM2d4bzJHMmNNa2hhSGNrdTdjRkgzTEI4VWNvb1FHU1R4ajZtczBnUi1IbzRMb3NmUXpqVWtvWm9ZOFMwN3MxdzItOHhObXZydlhPbzQwbUo3OTRQV2VfRDRJaVBsQXNlOFl3azFfdVV6Zw?oc=5)
 
 ### L'Agefi（经济与金融新闻）（付费墙：仅报标题）
-- [Droits TV de la Ligue 1: le retour de beIN Sports et le défi de la renégociation avec CVC](https://www.agefi.fr/private-equity/analyses/droits-tv-de-la-ligue-1-le-retour-de-bein-sports-et-le-defi-de-la-renegociation-avec-cvc)
-- [Les Etats-Unis et la Chine prolongent leur trêve commerciale de six mois](https://www.agefi.fr/news/economie-marches/les-etats-unis-et-la-chine-prolongent-leur-treve-commerciale-de-six-mois)
-- [Goldman Sachs acquiert des ETF thématiques de KraneShares](https://www.agefi.fr/etf/goldman-sachs-acquiert-des-etf-thematiques-de-kraneshares)
-- [Après plusieurs tentatives de cession, TDF négocie la vente de son activité historique à Vauban](https://www.agefi.fr/private-equity/actualites/apres-plusieurs-tentatives-de-cession-tdf-negocie-la-vente-de-son-activite-historique-a-vauban)
-- [Selectirente conforte les moyens financiers de ses ambitions](https://www.agefi.fr/cash-risk/actualites/selectirente-conforte-les-moyens-financiers-de-ses-ambitions)
-- [L'intelligence artificielle s'invite dans les banques centrales](https://www.agefi.fr/news/economie-marches/lintelligence-artificielle-sinvite-dans-les-banques-centrales)
-- [Cegid mène l'enquête après une cyberattaque](https://www.agefi.fr/cash-risk/actualites/cegid-mene-lenquete-apres-une-cyberattaque)
-- [EssilorLuxottica va s'emparer du groupe canadien New Look Vision](https://www.agefi.fr/news/entreprises/essilorluxottica-va-semparer-du-groupe-canadien-new-look-vision)
-- [Le FRR déverse 170 millions d'euros de sa hotte](https://www.agefi.fr/investisseurs-institutionnels/appels-offres/le-frr-deverse-170-millions-deuros-de-sa-hotte)
+- [Le secteur automobile japonais semble prêt à accélérer sa consolidation](https://www.agefi.fr/news/entreprises/le-secteur-automobile-japonais-semble-pret-a-accelerer-sa-consolidation)
 
 ### L'Opinion（舆论报）（付费墙：仅报标题）
-- [Chez Anthropic, les humains ont du mal à suivre le rythme des agents IA](https://www.lopinion.fr/international/chez-anthropic-les-humains-ont-du-mal-a-suivre-le-rythme-des-agents-ia)
-- [Comment les escroqueries en ligne sont devenues le crime le plus lucratif au monde](https://www.lopinion.fr/international/comment-les-escroqueries-en-ligne-sont-devenues-le-crime-le-plus-lucratif-au-monde)
-- [Présidentielle avancée : dépenses de campagne, vacances, procurations… les questions en suspens](https://www.lopinion.fr/politique/presidentielle-avancee-depenses-de-campagne-vacances-procurations-les-questions-en-suspens)
-- [SpaceX assume le ralentissement de Starlink en Ukraine, la polémique rebondit aux Etats-Unis](https://www.lopinion.fr/international/spacex-assume-le-ralentissement-de-starlink-en-ukraine-la-polemique-rebondit-aux-etats-unis)
-- [Inflation alimentaire : « pour les fêtes qui comptent, les consommateurs peuvent dépenser plus »](https://www.lopinion.fr/economie/inflation-alimentaire-pour-les-fetes-qui-comptent-les-consommateurs-peuvent-depenser-plus)
-- [Crépol : le parquet général se pourvoit en cassation contre la circonstance aggravante de racisme](https://www.lopinion.fr/politique/crepol-le-parquet-general-se-pourvoit-en-cassation-contre-la-circonstance-aggravante-de-racisme)
-- [Comment un informaticien de 26 ans a découvert que des puces Nvidia étaient utilisées en Chine](https://www.lopinion.fr/international/comment-un-informaticien-de-26-ans-a-decouvert-que-des-puces-nvidia-etaient-utilisees-en-chine)
-- [Le caviar d'Aquitaine, une petite filière aux œufs d'or](https://www.lopinion.fr/economie/le-caviar-daquitaine-une-petite-filiere-aux-œufs-dor)
+- [Finlande : l’engin volant abattu mercredi était « probablement » un missile tiré par la Russie](https://www.lopinion.fr/international/finlande-lengin-volant-abattu-mercredi-etait-probablement-un-missile-tire-par-moscou)
+- [Noël : lors de sa bénédiction, le pape appelle à la fin des « ténèbres » en Ukraine, à Gaza et au Soudan](https://www.lopinion.fr/international/noel-lors-de-sa-benediction-le-pape-appelle-a-la-fin-des-tenebres-en-ukraine-a-gaza-et-au-soudan)
+- [Le ministère de l’Intérieur victime de deux piratages](https://www.lopinion.fr/politique/le-ministere-de-linterieur-victime-de-deux-piratages)
+- [Trêves négociées pour Noël et le Nouvel An en Ukraine : le Kremlin n'envisage pas de cessez-le-feu plus long](https://www.lopinion.fr/international/treves-negociees-pour-noel-et-le-nouvel-an-en-ukraine-vladimir-poutine-ne-prevoit-pas-de-cessez-le-feu-plus-long)
+- [Le N°3, la nouvelle adresse champenoise de Thiénot](https://www.lopinion.fr/o2-week-end/le-n-3-la-nouvelle-adresse-champenoise-de-thienot)
 
 ### Challenges（挑战）（付费墙：仅报标题）
-- [En cas de problème, Elon Musk appelle directement Jensen Huang : dans les coulisses de la relation tumultueuse entre les patrons de SpaceX et Nvidia](https://www.challenges.fr/entreprise/tech-numerique/en-cas-de-probleme-elon-musk-appelle-directement-jensen-huang-dans-les-coulisses-de-la-relation-tumultueuse-entre-les-patrons-de-spacex-et-nvidia_647785)
-- [« Chaque seconde passe différemment » : le Japon, refuge loin de l’effervescence de la tech pour Jean-Charles Samuelian, cofondateur d’Alan](https://www.challenges.fr/entreprise/chaque-seconde-passe-differemment-le-japon-refuge-loin-de-leffervescence-de-la-tech-pour-jean-charles-samuelian-cofondateur-dalan_647696)
-- [Il était connu comme le réalisateur « le plus efficace » de Hollywood : comment Clint Eastwood a révolutionné le business du cinéma américain](https://www.challenges.fr/entreprise/culture/il-etait-connu-comme-le-realisateur-le-plus-efficace-de-hollywood-comment-clint-eastwood-a-revolutionne-le-business-du-cinema-americain_647788)
-- [« Noël c’est un peu comme la rentrée scolaire, on a envie de montrer qu’on est comme les autres » : la forte mobilisation des associations lors des fêtes](https://www.challenges.fr/economie/noel-cest-un-peu-comme-la-rentree-scolaire-on-a-envie-de-montrer-quon-est-comme-les-autres-la-forte-mobilisation-des-associations-lors-des-fetes_647786)
-- [Des séries pour baby-boomers nostalgiques pour moins de 3 dollars par mois : ces nouvelles plateformes de streaming qui font de l’ombre à Netflix](https://www.challenges.fr/entreprise/tech-numerique/des-series-pour-baby-boomers-nostalgiques-pour-moins-de-3-dollars-par-mois-ces-nouvelles-plateformes-de-streaming-qui-font-de-lombre-a-netflix_647784)
-- [« SpaceX ne sera jamais un rival » : pourquoi les opérateurs télécoms doutent des ambitions d’Elon Musk dans la téléphonie mobile](https://www.challenges.fr/entreprise/telecoms/spacex-ne-sera-jamais-un-rival-pourquoi-les-operateurs-telecoms-doutent-des-ambitions-delon-musk-dans-la-telephonie-mobile_647670)
-- [« Si on libère toute sa capacité, le démarrage s’apparente à un coup de poing » : les secrets techniques de la McMurtry Spéirling capable de rouler à l’envers](https://www.challenges.fr/automobile/si-on-libere-toute-sa-capacite-le-demarrage-sapparente-a-un-coup-de-poing-les-secrets-techniques-de-la-mcmurtry-speirling-capable-de-rouler-a-lenvers_647757)
+- [« Ce que nous servons est allemand à 90 % » : à Berlin, le chef triplement étoilé qui bouscule les codes de la gastronomie](https://www.challenges.fr/monde/ce-que-nous-servons-est-allemand-a-90-a-berlin-le-chef-triplement-etoile-qui-bouscule-les-codes-de-la-gastronomie_647681)
+- [« Retour pour un meilleur futur » : François Hollande publie une vidéo de vœux aux allures de clip de campagne présidentielle](https://www.challenges.fr/politique/retour-pour-un-meilleur-futur-francois-hollande-publie-une-video-de-voeux-aux-allures-de-clip-de-campagne-presidentielle_647792)
+- [« Je suis moins dans l’émotion, davantage dans la raison » : comment le vélo aide Emmanuel Marill, dirigeant d’OpenAI EMEA, à prendre ses décisions](https://www.challenges.fr/entreprise/tech-numerique/je-suis-moins-dans-lemotion-davantage-dans-la-raison-comment-le-velo-aide-emmanuel-marill-dirigeant-dopenai-emea-a-prendre-ses-decisions_647699)
+- [Restriction des exportations de puces : dans le sillon du scandale Nvidia, Donald Trump n’utilisera pas son « veto de poche »](https://www.challenges.fr/entreprise/tech-numerique/restriction-des-exportations-de-puces-dans-le-sillon-du-scandale-nvidia-donald-trump-nutilisera-pas-son-veto-de-poche_647791)
+- [Quatorze enfants, quatre mères et une obsession nataliste : Elon Musk ou la démesure jusque dans sa vie privée](https://www.challenges.fr/monde/quatorze-enfants-quatre-meres-et-une-obsession-nataliste-elon-musk-ou-la-demesure-jusque-dans-sa-vie-privee_647669)
+- [Dix finalistes dont un Français mais un seul gagnant : découvrez le patron de l’année selon The Economist](https://www.challenges.fr/entreprise/dix-finalistes-dont-un-francais-mais-un-seul-gagnant-decouvrez-le-patron-de-lannee-selon-the-economist_647789)
+- [De la Star Academy à La Petite Maison dans la prairie, comment les industries du divertissement font de la nostalgie un business](https://www.challenges.fr/entreprise/culture/de-la-star-academy-a-la-petite-maison-dans-la-prairie-comment-les-industries-du-divertissement-font-de-la-nostalgie-un-business_647376)
 
 ### BFM Business（BFM商业新闻）
-- **标题**：["Un message un peu désastreux": des éleveurs remontés contre la publicité du loup d'Intermarché](https://www.bfmtv.com/economie/entreprises/agriculture/un-message-un-peu-desastreux-des-eleveurs-remontes-contre-la-publicite-du-loup-d-intermarche_AV-202612240529.html)
-  - **记者名**：未署名 | 2026-12-24T20:34:05+00:00
-  - **摘要**：Des nombeux éleveurs se sont insurgés après la sortie du deuxième spot publicitaire d'Intermarché du "Mal aimé", ce loup qui a appris à manger végétarien. Le président de la Chambre d'agriculture de Haute-Loire Yannick Fialip a dénoncé cette publicité, qui véhicule un faux message aux Français.
-- **标题**：[Entreprises, commerçants: l'interview en intégralité de Thierry Marx, ancien président de l'UMIH](https://www.bfmtv.com/economie/entreprises/video-entreprises-commercants-l-interview-en-integralite-de-thierry-marx-ancien-president-de-l-umih_VN-202612240513.html)
-  - **记者名**：未署名 | 2026-12-24T20:02:23+00:00
-  - **摘要**：Thierry Marx, ancien président de l'UMIH et chef cuisinier français, était l'invité de BFMTV ce jeudi 24 décembre
-- **标题**：["Il y a beaucoup trop de charges qui pèsent sur les entreprises", déclare Thierry Marx, ancien président de l'UMIH](https://www.bfmtv.com/economie/entreprises/video-il-y-a-beaucoup-trop-de-charges-qui-pesent-sur-les-entreprises-declare-thierry-marx-ancien-president-de-l-umih_VN-202612240510.html)
-  - **记者名**：未署名 | 2026-12-24T19:51:57+00:00
-  - **摘要**：Thierry Marx, chef cuisinier français, ancien président de l'UMIH, était l'invité de BFMTV ce jeudi 24 décembre
-- **标题**：[Jean Ponce, cofondateur et PDG de Enhance Lab – 24/12](https://www.bfmtv.com/economie/replay-emissions/tech-and-co/jean-ponce-cofondateur-et-pdg-de-enhance-lab-24-12_EN-202612240499.html)
-  - **记者名**：未署名 | 2026-12-24T19:14:40+00:00
-  - **摘要**：Jean Ponce, cofondateur et PDG de Enhance Lab, était l'invité de François Sorel dans Tech & Co, la quotidienne, ce jeudi 24 décembre. Il s'est penché sur ses recherches dans l'amélioration de la qualité des images, et sur l'activité d'Enhance Lab dans ce domaine, sur BFM Business. Retrouvez l'émiss…
-- **标题**：[Le BHV Marais et le BHV Parly 2 fermeront définitivement le 27 décembre](https://www.bfmtv.com/economie/le-bhv-marais-et-le-bhv-parly-2-fermeront-definitivement-le-27-decembre_AD-202612240496.html)
-  - **记者名**：未署名 | 2026-12-24T19:10:09+00:00
-  - **摘要**：Après 170 ans d’existence, le BHV, emblématique grand magasin parisien, s'apprêtait à être placé en liquidation judiciaire, faute d'offre de reprise en mesure de remplir toutes les conditions nécessaires à sa survie.
-- **标题**：[Scaleway muscle son offre pour imposer son cloud](https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-scaleway-muscle-son-offre-pour-imposer-son-cloud_VN-202612240538.html)
-  - **记者名**：未署名 | 2026-12-24T19:00:00+00:00
-  - **摘要**：Aude Durand, directrice générale déléguée du groupe Iliad (maison mère de Free), était l'invitée de François Sorel dans Tech & Co, la quotidienne, ce jeudi 24 décembre. Elle s'est penchée sur l'intérêt de l'événement AI Pulse, la position de l'Europe dans la course à l'IA, et l'offre de Scaleway su…
-- **标题**：[Jean Ponce (Enhance Lab) : Enhance Lab, l'IA pour améliorer la qualité des images - 24/12](https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-jean-ponce-enhance-lab-enhance-lab-l-ia-pour-ameliorer-la-qualite-des-images-24-12_VN-202612240494.html)
-  - **记者名**：未署名 | 2026-12-24T18:59:22+00:00
-  - **摘要**：Jean Ponce, cofondateur et PDG de Enhance Lab, était l'invité de François Sorel dans Tech & Co, la quotidienne, ce jeudi 24 décembre. Il s'est penché sur ses recherches dans l'amélioration de la qualité des images, et sur l'activité d'Enhance Lab dans ce domaine, sur BFM Business. Retrouvez l'émiss…
-- **标题**：[Aude Durand, directrice générale déléguée du groupe Iliad (maison mère de Free) – 24/12](https://www.bfmtv.com/economie/replay-emissions/tech-and-co/aude-durand-directrice-generale-deleguee-du-groupe-iliad-maison-mere-de-free-24-12_EN-202612240475.html)
-  - **记者名**：未署名 | 2026-12-24T18:32:19+00:00
-  - **摘要**：Aude Durand, directrice générale déléguée du groupe Iliad (maison mère de Free), était l'invitée de François Sorel dans Tech & Co, la quotidienne, ce jeudi 24 décembre. Elle s'est penchée sur l'intérêt de l'événement AI Pulse, la position de l'Europe dans la course à l'IA, et l'offre de Scaleway su…
-- **标题**：[Aude Durand (Iliad) : Scaleway muscle son offre pour imposer son cloud - 24/12](https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-aude-durand-iliad-scaleway-muscle-son-offre-pour-imposer-son-cloud-24-12_VN-202612240476.html)
-  - **记者名**：未署名 | 2026-12-24T18:28:12+00:00
-  - **摘要**：Aude Durand, directrice générale déléguée du groupe Iliad (maison mère de Free), était l'invitée de François Sorel dans Tech & Co, la quotidienne, ce jeudi 24 décembre. Elle s'est penchée sur l'intérêt de l'événement AI Pulse, la position de l'Europe dans la course à l'IA, et l'offre de Scaleway su…
-- **标题**：[Émission du 24 décembre 2026](https://www.bfmtv.com/economie/replay-emissions/la-grande-interview-bfm-la-tribune/video-emission-du-24-decembre-2026_VN-202612240486.html)
-  - **记者名**：未署名 | 2026-12-24T18:00:00+00:00
-  - **摘要**：Revoir en intégralité l’émission du 24 décembre 2026 de « Le Grand Débat BFM La Tribune » sur BFM BUSINESS.
-- **标题**：[Toujours dans l'attente de F-35 américains, la Belgique transfère dix de ses avions de chasse F-16 vieillissants à l'Ukraine afin qu'elle "dispose des moyens nécessaires pour se protéger"](https://www.bfmtv.com/economie/entreprises/defense/toujours-dans-l-attente-de-f-35-americains-la-belgique-transfere-dix-de-ses-avions-de-chasse-f-16-vieillissants-a-l-ukraine-afin-qu-elle-dispose-des-moyens-necessaires-pour-se-proteger_AD-202612240451.html)
-  - **记者名**：未署名 | 2026-12-24T17:18:09+00:00
-  - **摘要**：Sur les dix appareils, six sont transférés en état de vol, et les quatre autres sont destinés à être démontés afin de récupérer les pièces utilisables.
-- **标题**：[Vers un retrait de la cote de l'ex-Casino au printemps prochain: après un report de quelques jours, Plesio annonce la signature de l'accord sur sa restructuration financière](https://www.bfmtv.com/economie/entreprises/la-dette-de-l-ex-casino-va-etre-reduite-de-plus-d-un-milliard-d-euros-apres-un-report-de-quelques-jours-plesio-annonce-la-signature-de-l-accord-sur-sa-restructuration-financiere_AD-202612240430.html)
-  - **记者名**：未署名 | 2026-12-24T16:38:13+00:00
-  - **摘要**：Plesio (ex-Casino) a annoncé jeudi la signature de l'accord définitif du renforcement de sa structure financière et de modification des plans de sauvegarde adoptés le 26 février 2024 ainsi que l'acquisition de plus de 90% de son capital par FRH.
-- **标题**：[Livraison, transport de personnes, service à domicile... À partir de 2027, les plateformes prélèveront directement les cotisations sociales des micro-entrepreneurs pour le compte de l'Urssaf](https://www.bfmtv.com/economie/entreprises/livraison-transport-de-personnes-service-a-domicile-a-partir-de-2027-les-plateformes-preleveront-directement-les-cotisations-sociales-des-micro-entrepreneurs-pour-le-compte-de-l-urssaf_AD-202612240426.html)
-  - **记者名**：未署名 | 2026-12-24T16:29:34+00:00
-  - **摘要**：Les plateformes numériques devront prélever à partir du 1er janvier les cotisations sociales dues par les micro-entrepreneurs directement sur les sommes qu'elles leur versent, selon un décret qui précise aussi plusieurs mesures issues de la loi "fraude" du mois de juin.
-- **标题**：[Il est disponible en Allemagne et en Italie... mais pas en France: Emmanuel Macron annonce enfin un accord pour un "accès accéléré" au nouveau traitement Rasonque contre le cancer du pancréas](https://www.bfmtv.com/economie/entreprises/il-est-disponible-en-allemagne-et-en-italie-mais-pas-en-france-emmanuel-macron-annonce-enfin-un-accord-pour-un-acces-accelere-au-nouveau-traitement-rasonque-contre-le-cancer-du-pancreas_AD-202612240418.html)
-  - **记者名**：未署名 | 2026-12-24T16:10:56+00:00
-  - **摘要**：Le président de la République Emmanuel Macron vient d'annoncer, ce jeudi 24 décembre, un accord trouvé avec le laboratoire Revolution Medicines pour "un accès accéléré" en France au Rasonque, ce nouveau traitement prometteur contre le cancer du pancréas.
-- **标题**：["Notre pays dispose d'une expertise considérable": la Turquie affirme que les États-Unis envisagent de construire des navires de guerre dans ses chantiers navals](https://www.bfmtv.com/economie/entreprises/defense/notre-pays-dispose-d-une-expertise-considerable-la-turquie-affirme-que-les-etats-unis-envisagent-de-construire-des-navires-de-guerre-dans-ses-chantiers-navals_AD-202612240402.html)
-  - **记者名**：未署名 | 2026-12-24T15:01:44+00:00
-  - **摘要**：Les États-Unis envisagent de construire des navires de guerre dans les chantiers navals turcs, a indiqué jeudi le ministère turc de la Défense, nouvelle étape du rapprochement stratégique bilatéral entre ces deux alliés de l'Otan.
-- **标题**：[Ils seront complètement bannis en 2033: les avions les plus bruyants vont être progressivement interdits à l'aéroport Paris-Charles-de-Gaulle à partir de 2030](https://www.bfmtv.com/economie/entreprises/transports/ils-seront-completement-bannis-en-2033-les-avions-les-plus-bruyants-vont-etre-progressivement-interdits-a-l-aeroport-paris-charles-de-gaulle-a-partir-de-2030_AD-202612240393.html)
-  - **记者名**：未署名 | 2026-12-24T14:23:15+00:00
-  - **摘要**：À partir du 1er janvier 2030, les compagnies aériennes ne pourront plus effectuer avec ces avions que 75% du nombre de mouvements réalisés pendant une période de référence. Ce plafond sera abaissé à 50% en 2031, puis à 25% en 2032, avant leur interdiction complète le 1er janvier 2033.
-- **标题**：[C’est l’une des dernières étapes avant d’envoyer un astronaute chinois sur la Lune d'ici 2030: Pékin reprogramme le lancement de sa sonde Chang’e-7 pour l'année prochaine](https://www.bfmtv.com/economie/entreprises/industries/c-est-l-une-des-dernieres-etapes-avant-d-envoyer-un-astronaute-chinois-sur-la-lune-d-ici-2030-pekin-reprogramme-le-lancement-de-sa-sonde-chang-e-7-pour-l-annee-prochaine_AD-202612240325.html)
-  - **记者名**：未署名 | 2026-12-24T11:45:40+00:00
-  - **摘要**：Pékin a reprogrammé à 2027 le lancement de Chang'e-7, une sonde destinée à explorer le pôle Sud lunaire, dans le cadre de son ambition d'envoyer des astronautes sur la Lune d'ici 2030. La mission Chang'e-7 doit explorer le pôle Sud du satellite naturel de la Terre.
-- **标题**：[Émission du 24 décembre 2026](https://www.bfmtv.com/economie/replay-emissions/bfm-entreprise/video-emission-du-24-decembre-2026_VN-202612240326.html)
-  - **记者名**：未署名 | 2026-12-24T11:30:00+00:00
-  - **摘要**：Chaque jour, « BFM Entreprise », présentée par Sandrine Gandoin, vient en aide aux professionnels.
-- **标题**：[Faute d'accord sur les prix, des produits Danone, Magnum, Mondelez et Kronenbourg ne seront bientôt plus disponibles dans les rayons d'Intermarché](https://www.bfmtv.com/economie/video-faute-d-accord-sur-les-prix-des-produits-danone-magnum-mondelez-et-kronenbourg-ne-seront-bientot-plus-disponibles-dans-les-rayons-d-intermarche_VN-202612240317.html)
-  - **记者名**：未署名 | 2026-12-24T11:28:49+00:00
-  - **摘要**：Sont concernés les produits des quatre grandes multinationales avec lesquelles traite la centrale d'achat européenne d'Intermarché et Netto, nommée Everest, qui oeuvre également pour Auchan et Casino.
-- **标题**：[Émission du 24 décembre 2026](https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-emission-du-24-decembre-2026_VN-202612240323.html)
-  - **记者名**：未署名 | 2026-12-24T11:00:00+00:00
-  - **摘要**：Ce jeudi 24 décembre, Antoine Larigaudrie a reçu Olivier Janoray, avocat associé à la Cour chez Duroc Partner, Morgan Aubrun, directeur commercial et marketing du groupe Elvest, et Nicolas Chwat, directeur de CC ART, dans l'émission Tout pour investir sur BFM Business.
-- **标题**：[L’Inde et l’Europe ont été devancées: le Bangladesh choisit la Chine afin de renforcer son armée avec 20 avions de chasse, pour un montant de 2,3 milliards de dollars](https://www.bfmtv.com/economie/entreprises/defense/l-inde-et-l-europe-ont-ete-devancees-le-bangladesh-choisit-la-chine-afin-de-renforcer-son-armee-avec-20-avions-de-chasse-pour-un-montant-de-2-3-milliards-de-dollars_AV-202612240287.html)
-  - **记者名**：未署名 | 2026-12-24T10:51:41+00:00
-  - **摘要**：Dacca a signé un contrat estimé à 2,3 milliards de dollars avec Pékin pour l’acquisition de 20 avions de combat multirôles J-10CE. Cet accord, qui s’inscrit dans la modernisation d’une flotte aérienne vieillissante, illustre également le rapprochement stratégique entre le Bangladesh et la Chine.
-- **标题**：[Le constructeur automobile Stellantis, confronté à une chute de ses ventes, va fermer son site de Rennes pendant tout le mois de février](https://www.bfmtv.com/economie/video-le-constructeur-automobile-stellantis-confronte-a-une-chute-de-ses-ventes-va-fermer-son-site-de-rennes-pendant-tout-le-mois-de-fevrier_VN-202612240274.html)
-  - **记者名**：未署名 | 2026-12-24T10:38:02+00:00
-  - **摘要**：Le constructeur automobile Stellantis, confronté à une chute de ses ventes, va fermer son site de Rennes La Janais tout le mois de février, après l'avoir déjà arrêté du 15 décembre au 18 janvier, a indiqué mardi le syndicat CFDT dans un communiqué. L'usine, où est assemblé le SUV Citroën C5 Aircros…
-- **标题**：[L'intégrale de Tout pour investir du jeudi 24 décembre](https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/l-integrale-de-tout-pour-investir-du-jeudi-24-decembre_EN-202612240262.html)
-  - **记者名**：未署名 | 2026-12-24T10:36:22+00:00
-  - **摘要**：Ce jeudi 24 décembre, Antoine Larigaudrie a reçu Olivier Janoray, avocat associé à la Cour chez Duroc Partner, Morgan Aubrun, directeur commercial et marketing du groupe Elvest, et Nicolas Chwat, directeur de CC ART, dans l'émission Tout pour investir sur BFM Business. Retrouvez l'émission du lundi…
-- **标题**：[Le coffre-fort : Nicolas Chwat - Vins, commencer une collection ptrimoniale - 24/12](https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-le-coffre-fort-nicolas-chwat-vins-commencer-une-collection-ptrimoniale-24-12_VN-202612240281.html)
-  - **记者名**：未署名 | 2026-12-24T10:35:53+00:00
-  - **摘要**：Ce jeudi 24 décembre, Antoine Larigaudrie vous présente le coffre fort dans son émission Tout pour investir sur BFM Business. Retrouvez l'émission du lundi au vendredi et réécoutez la en podcast.
-- **标题**：[Le coffre-fort : Nicolas Chwat - Vins, commencer une collection ptrimoniale - 24/12](https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/le-coffre-fort-nicolas-chwat-vins-commencer-une-collection-ptrimoniale-24-12_EN-202612240261.html)
-  - **记者名**：未署名 | 2026-12-24T10:34:34+00:00
-  - **摘要**：Ce jeudi 24 décembre, Antoine Larigaudrie vous présente le coffre fort dans son émission Tout pour investir sur BFM Business. Retrouvez l'émission du lundi au vendredi et réécoutez la en podcast.
-- **标题**：[Le placement à suivre : Morgan Aubrun - Private Equity, fonds evergreen vs fonds fermés - 24/12](https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/le-placement-a-suivre-morgan-aubrun-private-equity-fonds-evergreen-vs-fonds-fermes-24-12_EN-202612240252.html)
-  - **记者名**：未署名 | 2026-12-24T10:22:22+00:00
-  - **摘要**：Ce jeudi 24 décembre, Antoine Larigaudrie vous présente le placement à suivre dans l'émission Tout pour investir sur BFM Business. Retrouvez l'émission du lundi au vendredi et réécoutez la en podcast.
-- **标题**：[Le placement à suivre : Morgan Aubrun - Private Equity, fonds evergreen vs fonds fermés - 24/12](https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-le-placement-a-suivre-morgan-aubrun-private-equity-fonds-evergreen-vs-fonds-fermes-24-12_VN-202612240278.html)
-  - **记者名**：未署名 | 2026-12-24T10:22:13+00:00
-  - **摘要**：Ce jeudi 24 décembre, Antoine Larigaudrie vous présente le placement à suivre dans l'émission Tout pour investir sur BFM Business. Retrouvez l'émission du lundi au vendredi et réécoutez la en podcast.
-- **标题**：[La boîte à outils : Olivier Janoray - Budget 2027, les évolutions pour votre patrimoine - 24/12](https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/la-boite-a-outils-olivier-janoray-budget-2027-les-evolutions-pour-votre-patrimoine-24-12_EN-202612240249.html)
-  - **记者名**：未署名 | 2026-12-24T10:17:22+00:00
-  - **摘要**：Ce jeudi 24 décembre, Antoine Larigaudrie vous présente la boîte à outils dans son émission Tout pour investir sur BFM Business. Retrouvez l'émission du lundi au vendredi et réécoutez la en podcast.
-- **标题**：[La boîte à outils : Olivier Janoray - Budget 2027, les évolutions pour votre patrimoine - 24/12](https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-la-boite-a-outils-olivier-janoray-budget-2027-les-evolutions-pour-votre-patrimoine-24-12_VN-202612240267.html)
-  - **记者名**：未署名 | 2026-12-24T10:17:22+00:00
-  - **摘要**：Ce jeudi 24 décembre, Antoine Larigaudrie vous présente la boîte à outils dans son émission Tout pour investir sur BFM Business. Retrouvez l'émission du lundi au vendredi et réécoutez la en podcast.
-- **标题**：[En moins d'un an, ils auront augmenté de 15, 45, voire même 50%: le gouvernement va (encore) augmenter différents forfaits à la charge des personnes malades à l'hôpital](https://www.bfmtv.com/economie/economie-social/en-moins-d-un-an-ils-auront-augmente-de-15-45-voire-meme-50-le-gouvernement-va-encore-augmenter-differents-forfaits-a-la-charge-des-personnes-malades-a-l-hopital_AD-202612240236.html)
-  - **记者名**：未署名 | 2026-12-24T09:39:05+00:00
-  - **摘要**：Déjà revus à la hausse en mars, les forfaits facturés aux malades en cas d'hospitalisation ou de passage aux urgences devraient augmenter à partir du 1er février, ce qui indigne syndicats et associations qui dénoncent un transfert toujours plus important vers les patients et les complémentaires.
+- **标题**：[2027 : Quel évènement va boulverser l'économie ?](https://www.bfmtv.com/economie/replay-emissions/c-est-votre-argent/video-2027-quel-evenement-va-boulverser-l-economie_VN-202612250300.html)
+  - **记者名**：未署名 | 2026-12-25T20:00:00+00:00
+  - **摘要**：Chaque week-end, offrez un coach à votre portefeuille, C'est Votre Argent : Marc Fiorentino vous donne les clés pour investir. Acheter ou Vendre ? Actions ou Immobilier ? Spécialiste des marchés financiers, il vous parle cash pour vous aider à faire vos choix en matière de patrimoine.
+- **标题**：[Argentine: Javier Milei prédit une "fin inévitable" de l’inflation et défend son bilan économique à dix mois des élections présidentielles de 2027](https://www.bfmtv.com/economie/international/argentine-javier-milei-predit-une-fin-inevitable-de-l-inflation-et-defend-son-bilan-economique-a-dix-mois-des-elections-presidentielles-de-2027_AD-202612250275.html)
+  - **记者名**：未署名 | 2026-12-25T19:18:47+00:00
+  - **摘要**：Dans son message de Noël, le président argentin a salué le recul de l’inflation, passée de 211% à environ 32% en rythme annuel depuis son arrivée au pouvoir. Mais malgré les progrès affichés, la hausse des prix reste supérieure aux prévisions du gouvernement, tandis que le chômage augmente et que l…
+- **标题**：[Plus d’un million de cadeaux à revendre sur leboncoin chaque année: les sites de petites annonces submergés après les fêtes, et 2026 ne devrait pas faire exception](https://www.bfmtv.com/economie/consommation/plus-d-un-million-de-cadeaux-a-revendre-sur-leboncoin-chaque-annee-les-sites-de-petites-annonces-submerges-apres-les-fetes-et-2026-ne-devrait-pas-faire-exception_AV-202612250266.html)
+  - **记者名**：未署名 | 2026-12-25T18:52:02+00:00
+  - **摘要**：À peine les cadeaux déballés, certains trouvent déjà preneur sur les plateformes de seconde main. Une pratique désormais bien installée chez les Français, qui profitent des fêtes pour faire du tri et récupérer un peu d’argent. Mais derrière la revente des cadeaux, les motivations évoluent, entre co…
+- **标题**：[Le pays avait été exclu il y a 7 ans: la Turquie serait prête à céder ses S-400 russes à l’Indonésie pour retrouver le programme F-35 américain](https://www.bfmtv.com/economie/entreprises/defense/le-pays-avait-ete-exclu-il-y-a-7-ans-la-turquie-serait-prete-a-ceder-ses-s-400-russes-a-l-indonesie-pour-retrouver-le-programme-f-35-americain_AN-202612250238.html)
+  - **记者名**：未署名 | 2026-12-25T16:15:03+00:00
+  - **摘要**：Sept ans après son exclusion du programme F-35, la Turquie serait sur le point de transférer ses systèmes russes S-400 à l’Indonésie. Une opération qui pourrait ouvrir la voie à son retour dans le programme américain.
+- **标题**：[Émission du 25 décembre 2026](https://www.bfmtv.com/economie/replay-emissions/la-france-a-tout-pour-reussir/video-emission-du-25-decembre-2026_VN-202612250221.html)
+  - **记者名**：未署名 | 2026-12-25T14:30:00+00:00
+  - **摘要**：Chaque vendredi l’économie positive, avec La France a tout pour réussir, Jérôme Tichit vous propose une sélection des réussites de l’économie française mises en avant sur BFM Business : levées de fonds, indicateurs macro-économiques, attractivité, politique RSE…
+- **标题**：[Après les nouvelles restrictions américaines sur les exportations de puces, la Chine prédit un "chaos" et promet de riposter](https://www.bfmtv.com/economie/international/apres-les-nouvelles-restrictions-americaines-sur-les-exportations-de-puces-la-chine-predit-un-chaos-et-promet-de-riposter_AD-202612250220.html)
+  - **记者名**：未署名 | 2026-12-25T14:20:00+00:00
+  - **摘要**：Pékin met en garde Washington contre de "graves bouleversements" dans les chaînes mondiales d’approvisionnement si Donald Trump promulgue la nouvelle loi limitant les exportations de semi-conducteurs vers la Chine. Adopté à une large majorité au Congrès, le texte pourrait également affecter les ent…
+- **标题**：[Il n’avait pas vu de touristes depuis le début de la guerre civile: l’aéroport international de Tripoli rouvre aux vols commerciaux après plus de dix ans de fermeture](https://www.bfmtv.com/economie/entreprises/transports/il-n-avait-pas-vu-de-touristes-depuis-le-debut-de-la-guerre-civile-l-aeroport-international-de-tripoli-rouvre-aux-vols-commerciaux-apres-plus-de-dix-ans-de-fermeture_AD-202612250208.html)
+  - **记者名**：未署名 | 2026-12-25T13:26:16+00:00
+  - **摘要**：Fermé depuis 2014 en raison de la guerre civile, l'aéroport international de Tripoli a rouvert son terminal 1 aux vols commerciaux. Les autorités libyennes ambitionnent de relancer le secteur aérien grâce à un partenariat d'investissement avec le Qatar et la Turquie.
+- **标题**：["Ils sont en train d'essayer de nous voler notre gastronomie": les producteurs français réclament des surtaxes contre les États-Unis après la loi de Donald Trump sur les appellations protégées](https://www.bfmtv.com/economie/entreprises/agriculture/ils-sont-en-train-d-essayer-de-nous-voler-notre-gastronomie-les-producteurs-francais-reclament-des-surtaxes-contre-les-etats-unis-apres-la-loi-de-donald-trump-sur-les-appellations-protegees_AD-202612250195.html)
+  - **记者名**：未署名 | 2026-12-25T12:46:45+00:00
+  - **摘要**：La nouvelle loi agricole américaine, qui défend l'utilisation de 53 dénominations alimentaires par les producteurs américains, suscite la colère de la filière laitière française. Son président, Yohann Barbe, accuse Washington de menacer le patrimoine gastronomique français et appelle Bruxelles à ri…
+- **标题**：[Émission du 25 décembre 2026](https://www.bfmtv.com/economie/replay-emissions/air-et-defense/video-emission-du-25-decembre-2026_VN-202612250206.html)
+  - **记者名**：未署名 | 2026-12-25T12:30:00+00:00
+  - **摘要**：Air&Défense, c’est l’émission qui décrypte les grands enjeux industriels de L'aéronautique, du spatial et de la défense...trois secteurs au coeur des stratégies économiques mondiales. Réarmement, souveraineté, innovation… comment conserver une supériorité technologique et garantir la sécurité de to…
+- **标题**：["Nous partageons avec la Chine des intérêts, des amis et des ennemis communs": l'Iran affirme avoir facilité le passage de navires chinois dans le détroit d'Ormuz malgré le blocus américain](https://www.bfmtv.com/economie/international/nous-partageons-avec-la-chine-des-interets-des-amis-et-des-ennemis-communs-l-iran-affirme-avoir-facilite-le-passage-de-navires-chinois-dans-le-detroit-d-ormuz-malgre-le-blocus-americain_AD-202612250188.html)
+  - **记者名**：未署名 | 2026-12-25T12:08:19+00:00
+  - **摘要**：Le président du Parlement iranien, Mohammad Bagher Ghalibaf, affirme que l'Iran a pris des mesures spéciales pour permettre à plusieurs navires chinois de franchir en toute sécurité le détroit d'Ormuz, malgré le blocus naval imposé par Washington.
+- **标题**：[Plus d'un tiers des Français veulent utiliser cet argent pour payer leurs factures: la revente des cadeaux de Noël démarre, sur fond de pouvoir d’achat en berne](https://www.bfmtv.com/economie/consommation/plus-d-un-tiers-des-francais-veulent-utiliser-cet-argent-pour-payer-leurs-factures-la-revente-des-cadeaux-de-noel-demarre-sur-fond-de-pouvoir-d-achat-en-berne_AD-202612250182.html)
+  - **记者名**：未署名 | 2026-12-25T11:46:21+00:00
+  - **摘要**：Une boîte de Lego dans son emballage, des parfums de grandes marques sous blister: sur les plateformes de revente en ligne, les annonces de cadeaux de Noël ont commencé à fleurir, une pratique qui se banalise par temps de pouvoir d’achat morose.
+- **标题**：[Ils ont dépassé les prévisions des économistes: le déficit commercial et la croissance des importations battent des records en Thaïlande, qui investit beaucoup dans l'IA](https://www.bfmtv.com/economie/international/ils-ont-depasse-les-previsions-des-economistes-le-deficit-commercial-et-la-croissance-des-importations-battent-des-records-en-thailande-qui-investit-beaucoup-dans-l-ia_AV-202612250143.html)
+  - **记者名**：未署名 | 2026-12-25T09:32:24+00:00
+  - **摘要**：Le déficit commercial de la Thaïlande a atteint un niveau record pour le deuxième mois consécutif et les importations ont progressé à un rythme sans précédent, soulignant l'ampleur du boom mondial des investissements dans l'intelligence artificielle qui redéfinit les flux commerciaux du pays.
+- **标题**：["Il y a une banalisation des pratiques de la seconde main", note Maurane Nait Mazi, juriste et experte seconde main](https://www.bfmtv.com/economie/video-il-y-a-une-banalisation-des-pratiques-de-la-seconde-main-note-maurane-nait-mazi-juriste-et-experte-seconde-main_VN-202612250131.html)
+  - **记者名**：未署名 | 2026-12-25T08:46:41+00:00
+  - **摘要**：En France, 32% des consommateurs envisagaient d'offrir un cadeau de seconde main cette année, un record en Europe. Un phénomène qui dépasse désormais le seul argument du pouvoir d'achat.
+- **标题**：[Les Français sont plus décomplexés que leurs voisins européens: la seconde main s'impose désormais parmi les cadeaux de Noël (même si certains ont encore peur d'être perçus comme radins)](https://www.bfmtv.com/economie/consommation/les-francais-sont-plus-decomplexes-que-leurs-voisins-europeens-la-seconde-main-s-impose-desormais-parmi-les-cadeaux-de-noel-meme-si-certains-ont-encore-peur-d-etre-percus-comme-radins_AD-202612250128.html)
+  - **记者名**：未署名 | 2026-12-25T08:36:53+00:00
+  - **摘要**：En France, 32% des consommateurs envisagent d'offrir un cadeau de seconde main cette année, un record en Europe. Un phénomène qui dépasse désormais le seul argument du pouvoir d'achat.
+- **标题**：[Il "servira de base à la production en série": premier vol pour le nouveau prototype d'avion de chasse turc Kaan](https://www.bfmtv.com/economie/entreprises/defense/il-servira-de-base-a-la-production-en-serie-premier-vol-pour-le-nouveau-prototype-d-avion-de-chasse-turc-kaan_AD-202612250114.html)
+  - **记者名**：未署名 | 2026-12-25T07:52:54+00:00
+  - **摘要**：Un nouveau prototype de l'avion de chasse turc de cinquième génération Kaan, déjà riche d'un contrat à l'exportation, a effectué son premier vol à Ankara, a confirmé jeudi 24 décembre le président turc en diffusant les premières images de l'appareil.
+- **标题**：[Quel bilan pour le marché de Noël de Strasbourg?](https://www.bfmtv.com/economie/video-quel-bilan-pour-le-marche-de-noel-de-strasbourg_VN-202612250109.html)
+  - **记者名**：未署名 | 2026-12-25T07:39:47+00:00
+  - **摘要**：Se promener entre les chalets et savourer les spécialités alsaciennes: Bienvenue à Strasbourg, capitale française de Noël. Ici, la magie des fêtes opère chaque année. Mais derrière les traditions, une autre réalité s'invite: celle des prix !
+- **标题**：[Les investissements s'effondrent et pèsent sur sa croissance: la Chine s'engage à accélérer ses dépenses budgétaires en 2027 pour soutenir l'économie](https://www.bfmtv.com/economie/international/les-investissements-s-effondrent-et-pesent-sur-sa-croissance-la-chine-s-engage-a-accelerer-ses-depenses-budgetaires-en-2027-pour-soutenir-l-economie_AN-202612250094.html)
+  - **记者名**：未署名 | 2026-12-25T07:24:23+00:00
+  - **摘要**：La Chine va accélérer les dépenses publiques en 2027 afin de renforcer l’efficacité de sa politique budgétaire, a déclaré le ministère des Finances, après que la lenteur des décaissements a fait des finances publiques un frein majeur à la croissance économique cette année.
+- **标题**：["C'est un projet de loi qui peut provoquer beaucoup de problèmes mais je vais le promulguer": Donald Trump n'opposera pas son veto à la loi de restriction des exportations de puces américaines](https://www.bfmtv.com/economie/international/c-est-un-projet-de-loi-qui-peut-provoquer-beaucoup-de-problemes-mais-je-vais-le-promulguer-donald-trump-n-opposera-pas-son-veto-a-la-loi-de-restriction-des-exportations-de-puces-americaines_AD-202612250058.html)
+  - **记者名**：未署名 | 2026-12-25T06:05:13+00:00
+  - **摘要**：Donald Trump n'opposera pas son veto présidentiel à la loi phare adoptée par le Congrès pour restreindre les exportations de puces américaines, a-t-il annoncé jeudi 24 décembre, malgré ses réserves sur le texte qui risque d'entraîner une riposte de Pékin.
+- **标题**：[Plus de 77 milliards d'euros sont consacrés à la défense: le Japon adopte le plus important budget initial jamais présenté](https://www.bfmtv.com/economie/entreprises/defense/plus-de-77-milliards-d-euros-sont-consacres-a-la-defense-le-japon-adopte-le-plus-important-budget-initial-jamais-presente_AD-202612250035.html)
+  - **记者名**：未署名 | 2026-12-25T05:28:50+00:00
+  - **摘要**：Le gouvernement japonais a approuvé ce vendredi 25 décembre le budget pour 2027 de 151.700 milliards de yens (plus de 875 milliards d'euros), marqué par des dépenses militaires sans précédent, dans un contexte de tensions régionales croissantes.
+- **标题**：[Certains fans sont prêts à la boycotter: la nouvelle série Harry Potter pourrait rapporter jusqu'à 50 millions de dollars par saison à J.K. Rowling, critiquée pour son militantisme transphobe](https://www.bfmtv.com/economie/economie-social/certains-fans-sont-prets-a-la-boycotter-la-nouvelle-serie-harry-potter-pourrait-rapporter-jusqu-a-50-millions-de-dollars-par-saison-a-j-k-rowling-critiquee-pour-son-militantisme-transphobe_AV-202612250026.html)
+  - **记者名**：未署名 | 2026-12-25T05:04:22+00:00
+  - **摘要**：La nouvelle adaptation de la saga Harry Potter arrive ce vendredi sur HBO Max. Une opération à gros budget pour Warner Bros, mais aussi une nouvelle source de revenus pour J.K. Rowling, dont les gains tirés de son univers magique atteignent 2,7 milliards de dollars depuis 1997, selon Forbes.
 
 ### Paris Match（巴黎竞赛画报）
-- **标题**：[Loulou, sa mère et son chien devant le sapin : la photo souvenir de Line Renaud pour le réveillon de Noël](https://www.parismatch.com/loulou-sa-mere-son-chien-devant-sapin-photo-souvenir-line-renaud-pour-reveillon-noel-5bPYQrSgELSrGF9ccckgS7)
-  - **记者名**：Paris Match | 2026-12-24T17:35:22+00:00
-  - **摘要**：À quelques heures du réveillon de Noël, la chanteuse française de 98 ans Line Renaud s'est replongée dans ses souvenirs en dévoilant une photo d'il y a presque trente ans sur son compte Instagram.
-- **标题**：[Surprise à Dubaï : Cédric Doumbé éteint Jake Paul par KO](https://www.parismatch.com/surprise-dubai-cedric-doumbe-eteint-jake-paul-par-ko-6AMb1t9fNe8MkJmHaaREBK)
-  - **记者名**：Paris Match | 2026-12-24T23:14:31+00:00
-  - **摘要**：D'un crochet du gauche fulgurant, l'ancien champion de kickboxing Cédric Doumbé a renvoyé l'influenceur boxeur Jake Paul à ses chères études, jeudi à Dubaï.
-- **标题**：[Le père Noël, portrait d'un inconnu si illustre](https://www.parismatch.com/pere-noel-portrait-dun-inconnu-si-illustre-4ubNMmVH75fyRIbiZk35IO)
-  - **记者名**：Paris Match | 2026-12-24T17:00:18+00:00
-  - **摘要**：Tout le monde le reconnaît sans jamais l’avoir vu. Mais qui êtes-vous, monsieur Noël ? Avant de devenir une icône planétaire, le bonhomme a connu une biographie mouvementée, faite de miracles chrétiens, de folklore et de coups de génie publicitaires....
-- **标题**：[Qui était la très influente Amalia van Solms, dont le prénom a inspiré celui de la princesse Catharina-Amalia des Pays-Bas ?](https://www.parismatch.com/qui-etait-tres-influente-amalia-van-solms-dont-prenom-inspire-celui-princesse-catharina-amalia-pays-bas-7fnHDG5oG8jqiMVJaovtT6)
-  - **记者名**：Paris Match | 2026-12-24T17:35:46+00:00
-  - **摘要**：WHO’S WHO ROYAL – Lors de la révélation du double prénom de Catharina-Amalia, première fille du prince héritier Willem-Alexander et de la princesse Maxima, la presse a souligné que le second faisait référence à Amalia van Solms. Qui était cette comtesse allemande, devenue princesse d’Orange ?
-- **标题**：[Robe Rouje, sac croco Barbie et tailleur McCartney : les 5 meilleurs looks de Charlotte Casiraghi en 2026](https://www.parismatch.com/robe-rouje-sac-croco-barbie-tailleur-mccartney-5-meilleurs-looks-charlotte-casiraghi-en-2026-19SGDbFbkKGp1ktolzLYtl)
-  - **记者名**：Paris Match | 2026-12-24T15:00:15+00:00
-  - **摘要**：Elle reste peut-être une fidèle de Chanel, mais il arrive de voir Charlotte Casiraghi dans des tenues d'autres marques. En 2026, la Monégasque s'est notamment essayée aux créations de la marque parisienne Rouje, ou encore aux pièces vegan Stella McCartney.
-- **标题**：[Meryl Streep et Forest Whitaker rendent des hommages poignants à Clint Eastwood](https://www.parismatch.com/meryl-streep-forest-whitaker-rendent-hommages-poignants-clint-eastwood-6lkIZLSvPfpe8pTjpPOO76)
-  - **记者名**：Paris Match | 2026-12-24T15:54:34+00:00
-  - **摘要**：La mort de Clint Eastwood, à 96 ans, continue de provoquer une émotion planétaire. Deux de ses acteurs et pas des moindres, se souviennent du réalisateur : Forest Whitaker et Meryl Streep.
-- **标题**：[Le portail des amendes ANTAI piraté, plus de 2,7 millions de contraventions françaises divulguées](https://www.parismatch.com/portail-amendes-antai-pirate-plus-27-millions-contraventions-francaises-divulguees-7mIOifNJcFILCBiuCWIIPW)
-  - **记者名**：Paris Match | 2026-12-24T16:24:58+00:00
-  - **摘要**：De nombreuses données personnelles de citoyens français ont été exposées en ligne après une cyberattaque, dont des historiques de paiement et des coordonnées bancaires.
-- **标题**：[Thaïlande : l'hommage grandiose à la reine mère Sirikit](https://www.parismatch.com/thailande-lhommage-grandiose-reine-mere-sirikit-1ihpxAH8SfFXkMf1McPib5)
-  - **记者名**：Paris Match | 2026-12-24T15:37:54+00:00
-  - **摘要**：Stéphane Bern a assisté aux funérailles majestueuses de la reine mère Sirikit.
-- **标题**：[« Ma tribu d’amour » : Ingrid Chauvin dévoile son Noël entourée de son fils, son mari et ses beaux-enfants au Cap Ferret](https://www.parismatch.com/ma-tribu-damour-ingrid-chauvin-devoile-son-noel-entouree-son-fils-son-mari-ses-beaux-enfants-cap-ferret-6ZSU9viWl19txjyGQAXPsF)
-  - **记者名**：Paris Match | 2026-12-24T12:45:23+00:00
-  - **摘要**：Changement de décor pour Ingrid Chauvin et les siens. L’actrice a emmené toute sa petite famille passer les fêtes de fin d’année dans une sublime maison en bois. Et les festivités ont déjà commencé comme le montrent quelques images dévoilées sur ses réseaux sociaux.
-- **标题**：[Dans l’intimité de leur maison anglaise, Meghan Markle partage une rare vidéo avec Lilibet profitant des vacances de Noël](https://www.parismatch.com/dans-lintimite-leur-maison-anglaise-meghan-markle-partage-rare-video-avec-lilibet-profitant-vacances-noel-4VvbIBOQmwI8f53PBGS1uG)
-  - **记者名**：Paris Match | 2026-12-24T11:17:11+00:00
-  - **摘要**：À quelques heures du réveillon de Noël, Meghan Markle profite de cette période propice aux retrouvailles familiales pour partager un tendre souvenir avec sa fille Lilibet sur les réseaux sociaux. La duchesse de Sussex a dévoilé quelques instants de leur intimité dans leur demeure des Cotswolds.
+- **标题**：[« J’aime les films historiques déconnants » : Christian Clavier, l'exception culturelle](https://www.parismatch.com/jaime-films-historiques-deconnants-christian-clavier-lexception-culturelle-7ioE95rdpKJJQ2JqOY5YUg)
+  - **记者名**：Paris Match | 2026-12-25T19:30:25+00:00
+  - **摘要**：Dans « Avis de tempête », le comédien incarne un André Malraux irascible. Rencontre.
+- **标题**：[« On était tous prêts à donner nos vies pour sauver l’autre » : Téléphone, les quatre cents coups du rock français](https://www.parismatch.com/on-etait-tous-prets-donner-nos-vies-pour-sauver-lautre-telephone-quatre-cents-coups-rock-francais-3xp3sUniE9nTbAuaWQoGTX)
+  - **记者名**：Paris Match | 2026-12-25T16:35:24+00:00
+  - **摘要**：Ils ont électrisé la France. Cinquante ans après leur premier concert, en 1976, leurs tubes sont toujours d’actualité. Dans notre hors-série, nous retraçons l’histoire passionnante et passionnée qui rêvaient d’un autre monde.
+- **标题**：[Pour Noël, Wembanyama joue les pères fouettards et prend sa revanche sur les Knicks](https://www.parismatch.com/pour-noel-wembanyama-joue-peres-fouettards-prend-sa-revanche-sur-knicks-29MmS5vQtf1nSoTseISaHv)
+  - **记者名**：Paris Match | 2026-12-25T20:08:56+00:00
+  - **摘要**：Victor Wembanyama tient sa revanche. Le pivot français a mené les Spurs de San Antonio à la victoire face aux champions en titre, les Knicks de New York (93-91), ce vendredi 25 décembre.
+- **标题**：[« La vidéo est bien réelle » : filmé séparant une bagarre de rue, Teddy Riner répond aux sceptiques et passe un message politique](https://www.parismatch.com/video-est-bien-reelle-filme-separant-bagarre-rue-teddy-riner-repond-aux-sceptiques-passe-message-politique-74pNvzVaT4y9WUFZzgvXTn)
+  - **记者名**：Paris Match | 2026-12-25T16:41:35+00:00
+  - **摘要**：Teddy Riner a réagi ce vendredi 25 décembre à une vidéo devenue virale sur les réseaux sociaux, le montrant en train de s’interposer dans une bagarre.
+- **标题**：[« J’aurai l’honneur de m’en emparer » : Cuba, le péché Capitole de Donald Trump ?](https://www.parismatch.com/jaurai-lhonneur-men-emparer-cuba-peche-capitole-donald-trump-4REkZYptUk5iDl3Y7ww67M)
+  - **记者名**：Paris Match | 2026-12-25T16:34:13+00:00
+  - **摘要**：Pour Donald Trump, la tentation est grande d’attaquer Cuba et de la cueillir comme un fruit trop mûr. Mais l’histoire enseigne que l’Amérique n’a pas grand-chose à gagner — et beaucoup à perdre — lorsqu’elle se pique de conquête militaire sur une île qu’elle domine déjà économiquement.
+- **标题**：[Dans les coulisses d’Orly, comment l’aéroport se prépare à affronter la neige](https://www.parismatch.com/dans-coulisses-dorly-comment-laeroport-se-prepare-affronter-neige-7n1zWYAmuHsj3hU4JQk6Z2)
+  - **记者名**：Paris Match | 2026-12-25T16:00:15+00:00
+  - **摘要**：À la nuit tombée, un étrange ballet de machines s’organise sur les pistes d’Orly. Aux commandes, des informaticiens, des employés de bureau ou encore un architecte. Paris Match a embarqué avec ces volontaires qui attendent les premiers flocons de pied ferme.
+- **标题**：[Charlotte, Savannah, Georgina, Mia, Isla… réunies à la messe de Noël, les jeunes filles de la monarchie britannique prêtes à prendre la relève](https://www.parismatch.com/charlotte-savannah-georgina-mia-isla-reunies-messe-noel-jeunes-filles-monarchie-britannique-pretes-prendre-releve-2aTgEafru3sq2wmQpJvl2z)
+  - **记者名**：Paris Match | 2026-12-25T14:20:19+00:00
+  - **摘要**：EN IMAGES – La messe de Noël à Sandringham est l’occasion pour toute la famille royale britannique de se réunir et pour le public de voir à quel point les enfants de la monarchie grandissent vite.
+- **标题**：[« Nos parents regardent nos projets. Et ils sont très critiques ! » : Constance et Guillaume Labbé, double jeu](https://www.parismatch.com/nos-parents-regardent-nos-projets-ils-sont-tres-critiques-constance-guillaume-labbe-double-jeu-2g5eAPEWDMITLHRXCr3g9u)
+  - **记者名**：Paris Match | 2026-12-25T13:50:56+00:00
+  - **摘要**：Le frère et la sœur ne partagent pas seulement un patronyme mais aussi une même passion pour le métier d’acteur.
+- **标题**：[Carla Bruni, Zendaya, Céline Dion... Le Top 6 des looks « wahou » qui ont marqué l'année 2026](https://www.parismatch.com/carla-bruni-zendaya-celine-dion-top-6-looks-wahou-qui-ont-marque-lannee-2026-01fczCJR0D0p24ybnsR0lg)
+  - **记者名**：Paris Match | 2026-12-25T06:00:14+00:00
+  - **摘要**：EN IMAGES - L'année touche à sa fin et sonne l'heure des rétrospectives. Riche en tapis rouges et évènements mondains, ces douze derniers mois n'ont pas déçu côté fashion. Voici notre Top 6 des looks les plus audacieux de 2026.
+- **标题**：[Cyril Féraud, Ophélie Meunier, Cyril Hanouna… ces animateurs télés ont marqué 2026](https://www.parismatch.com/cyril-feraud-ophelie-meunier-cyril-hanouna-animateurs-teles-ont-marque-2026-7KWe6uEnBDxuRqFMTFqCN7)
+  - **记者名**：Paris Match | 2026-12-25T08:00:24+00:00
+  - **摘要**：Jeux, talks, matinales, sport… Malgré un petit écran de moins en moins regardé, des animateurs ont su créer l’événement cette année. « Paris Match » dresse le palmarès de ceux qui ont marqué l’année télé.
+- **标题**：[Aurélie Casse : « Au JT, il faut être la version parfaite de soi. Mais moi, je ne connais toujours pas la mienne»](https://www.parismatch.com/aurelie-casse-jt-il-faut-etre-version-parfaite-soi-mais-moi-je-ne-connais-toujours-pas-mienne-6oHoQPatYsCxSELflg9dKB)
+  - **记者名**：Paris Match | 2026-12-25T05:30:26+00:00
+  - **摘要**：Une heure et quart. C’est, selon elle, le temps nécessaire pour apprendre à connaître quelqu’un au cours d’un entretien. C’est donc aussi le nom qu’elle avait choisi pour son blog, créé en 2009, sur lequel elle interviewait des artistes. « À l’époque, raconte-t-elle, je ne connaissais personne, mai…
 
 ### La Provence（普罗旺斯报）（付费墙：仅报标题）
-- ["Bassines" : feu vert au remplissage à Sainte-Soline, "passage en force" selon les opposants - La Provence](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQk9XX1JreWlrQXFobUNHVVVydXk3QnRDU2d3NzdtOTBqYk9tZWZzVU5uMy1LcTVuSjZOd0NDQ1NsYVlQcU83UWtnMEpySVBjbGllRzMzTndZRlFoQzZjQ0libmVCaUN6OHgwbE1BclhiNUdCRzdSclRvUUJnR3hVU2RTUTRpMlNhZ3A0UGFRTl91Ym5KTmRVX0pLZnF0ZlB5V1Rnb0x5aE5zaURMQy1ZZVltUVVoMlpOSVg5Z042X052WVZIcENTSzZYSVlRU3NoN1pWaVB4OXF2ckJ5VWlTRE8wcFY?oc=5)
-- [Nouvelles lois : titres-restaurant, légitime défense des policiers, fin du "devoir conjugal"... ce qui change pour vous - La Provence](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdlBZTmw1Zi1HUTBJaGtCZU5rQURyNzJ3bHd6TE1UTnUxVVpfOHkzaEVFNEd2STZzVjNXT3NMWm40eTVzOXBLY3dkVkVhT2xJblg5NjA2ZGo5RFZEWmhlUi1OWDlmSmFad2Zmdy14MWh2bmV6UDlIQlh0bUZ6TGlqS241UkllcTFXN3hTNTRRRS0tMDVfWWlUNzdhak16S1pkcWx3YUJVcENUVWtoS21sMWZ3eUcyd21UMEJhaDU1ZGtLQTluSUZYcnR5VGJEVTlVWEg2Zno3VHBiZVE4RDk3YzNtRy1rY0owVGhEYkl6cGI4bER4MVZhRWNfdDU?oc=5)
-- ["Des familles sont prises à la gorge" : les Restos du Cœur constatent une précarité grandissante à Sisteron - La Provence](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZjY5YzVFWFdiREI1dTJmOFpKTmUtV3ZxSFg3WnFyNEtTODdpVldoMmdlT28tVGtkZVRIOU9fVWl3V2syWmV2NXZqSkp4bE5NSkZsb1AtRFVPWVRKRmdHZjFQV0tNMlpQb3ZTeThWeHJPZzZmQjlqZ0ZMY3l4SUdDdlgtRDhIR3NRQ2h6RWdYOHhjU0M2bF85MGVQNzVKc1h4ZHk3eGtFM0RuTzdyVXNERktyT1JFd1h5cmNINFRuRTd2SHpMT0pyQko3OG1hbEFIbHhUQWZtMXRHRzkzejFTMXhYakhzTllKOFBMbWwtYXBGNXY1T0tN?oc=5)
-- [À la place de "Casse-Noisette", trop russe, un ballet 100 % ukrainien pour Noël à Kiev - La Provence](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV1M0M0tWaDZxNnFsWTExTHdPaXBHa3gwRG04d0Z1NElsRWdCeXZuRG9qdFRmdEJ3a05hUURtdDB5cVJuQ2ZTNWMyVV9zdVFYTnBVREk2UnRqN0RnY05lZGxrZDFhSGF2SXBiVkhsT0J4dVdSSFpva2V3VG56NnVNaDZXLXBEYzhOajhEcXQtcjEwM0xWcnlEQ3pkb19XYW5VTzZuLVZfMkpIV0otRDhMZ21MVmZ4LTMyUkJZbWlpN0JoUUJCNkVDWXpKaXRsRjlNRTV0RW9uQVRiVFg5Qnc?oc=5)
-- [Droits TV de la Ligue 1 : l'OM et trois autres clubs demandent qu'aucun contrat soit signé avec BeIN Sports - La Provence](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPendxQ3M0clB0RnJWZ2VhaVY1T0d6LURrMDJaSDRyZVlGWklzTHltM0RLa1p0Mmt6Q1dfWEFoeEI2OUFyY1VBLUw0dFVUSWRWMjE2QXg2VG85NV92ZWtKVENDLWsxVklvNGNrSlFwVE43RndiTTJqYzZXb1BOeUVwWERzMElJV1lnNEFVcHYzMDJBUG1kQVhaazVjd05Cb1VPazFPSl9jbG1uRVl5VGxzRkxReWppMHlhVzJUV0Jad0FwVXFacGVVRjdxZzE3MkVOSWdhNVNzNDNmQjNBOEFPNkk1eUtRa05kWDlUSkU3bU9PQQ?oc=5)
-- [De l’UFF à l’épicerie Le Colibri en passant par le foyer Nostre Oustau, les bénévoles sur le pont pour Noël à Gardanne - La Provence](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQWdxYndWZTNCT1F0TlZJMlQtMEJESEhEbWNUOEM4Y0lNdkwzNDJjcER2N2ZoeHpyZlB3a0JGOTJ6RmE3SGJVVG1aTms2WmlBaFowTE1XQlRVWVRDTVUyUERONUVQcGktSEtocUFnVnFUN0VSVmVham94QThMR0c4Y0N1R25IY1RLVncwWTk0d0dpV1cxTl9ZSFR5ckJZZmo3SjEtd1JuV19mWjVoaTI1M295MFhMZ2p3NGI5Q3drU2I5V01kZUhzbmJtUzlpWENrOFdUVURMbkJBUldxd3Vrcy1YX2FwS1FqRjh6akRlZXJUZ05OLS0wTVJIZXlIaHh5YXQyQnNWVFI?oc=5)
-- [Avignon : gare aux faux policiers qui dépouillent des personnes âgées à domicile, cinq plaintes déposées - La Provence](https://news.google.com/rss/articles/CBMihAJBVV95cUxQdUg3TkwxWmUwQ1Jrelp5UWpDbk5SRVN2dzdOSjBkY2lEdEE2RkZKWTZidDlKcWVJdFJiT0EyeEtGTEFvMGJsMko0c3ZkLVRQX3l0Y0xqU0w0NG9pb21IVzRPWFFJQktlTzFBRHVxMDYtY0JUODNPTlFuVG5ldGU5ajJBenhCdFh3MUphRmxLend1T2Nkd3FRRURTQXg1eWRiclVJSk83MzZ5SHRUMGRZV2k4QUVTNnhsNmJPdEFHRFVUbmpiLTNpWXlnYmQ3eWxwcjItNWtBQmptYnFTc0hOOWkzR1YtQ3FZT0I0dE8yT1hKSUNzV1JXV0VPSk1qNnFtYUxWUQ?oc=5)
-- [- La Provence](https://news.google.com/rss/articles/CBMizgJBVV95cUxOTWxUNnF2Q3lxR3VyMS1kanlzOFo1TkNjNFdPRWF0NGlhVGlNb29EMHpZYklzemxpS0gyOXIzaFhxLUhRUjVveHVZalU0QUJfWjJycGcwcHVSYVQwQmVXdGhRSzBjSGZFZ25Fd1U2RFF1aFFEd0Y3aXYwbGdGUzFjU2dYd2JLUXAzc0J5ckdvZGNYOFFpdS1lcE04VjhETEJDSGpqa05ZdUFIRzNybTRiV0J3blZveEdkTlVrUzRPS0VYZC1UYkpLa1NYaWRRMGVjYW5TQUtURWE5Y1RsZzMyVmlxSE5md3dvSnA5OVVvcnI4eDg5UDNBWkVhc3E1S0ZqSFhNLWczdVN1SGpXWGtteVdmZUxBc1B1OEVMQ2ZlZFF4MkdQYmVOQUNTOU0tTm8ydlNSQjNKWDZJR0tfUTRSMmNpQjRNTXZ1ZnpmaXN3?oc=5)
-- [Maubec : à la découverte des santons centenaires de la crèche de l'église - La Provence](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT3BXSVpCMUFEd1hDMVNDeGN6RUZwZXpqbVZnMm1SLVFCaDhZLWFIMlBwS2dyUWFaS182WnZlTDUxaVM0MGVfU2JHcDJobHpnb0VDVlhDOUZsbGJIRzF0MVlpdWJVRkQ5cUpqRzV1Z1FHeXkxMmxhbHhKTjhxWXJ4MnVXWmZ3dTlBXzR4bF9CNUZjZTdiZTkwWWtsWWlyYnJZb1ctazU3VWd6NjZPVGlIT2tZU05xRnhHN2xDMVdoWkN2ZWpMVE1ObU9mY0hXWHhlbnFF?oc=5)
-- [Noël 2026 : faut-il déclarer aux impôts l'argent reçu cette année ? - La Provence](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN2dHdDlicDM3bEJzSXdRTko4QXZVM3pZbk1ocllXU3pNdThudklZT1ZjY2xmOEdZQmVpN0FPdncxS0h3S09TbG8yZ3ZqQVl3YndxaUQ5RUN6VlA3aE9wMF9qYXVxS3QydlRVY0hvUEFVT1JiQlhlX1ZyeEZ3NEd6SE1FOWNPdDBZTEcwNkQ3akxHYWEzRy0xMjE5VlRjTU43YUUwSjlsMFdFWHRjZW5GR3NLY2lmNWxWcFJmeVNXaVo?oc=5)
-- [Jardins illuminés et balcons décorés : la magie de Noël récompensée dans les villages de Mézel et Châteauredon - La Provence](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPemdscF9fVGprbVJkLUh3d2E5a2VTNmR4T2w2YnpJRmJEMS1GaXNobDBHbmF1VDdVd2FlY2tUNDhOVXpCU2RlemlDeFZ3d29nZmUyeG16RVQtT2RmVG1oU1pjdjExZ2RrZ2gxNVNTT1pSWThVeEZyWVI3MmUxWGJHelkzeUJHZWNSZF9JSmYyZWdNem9JTUY5Ym42cjZMS0FZeHZ1Z0lwcU5LSFVJX3Y5anNXSEtkVnFvQWdMdFRnV1JzeWk2WEhFcDl2dEVySF8yaDJ6eHNEbUJkSlFBTnI0M1dCUS1fbUV6eVcwNG9Bb2tOZ05oWXBQdA?oc=5)
-- ["Harry Potter à l'école des sorciers" : la série prévue sur une dizaine d’années, la deuxième saison pas avant 2028 - La Provence](https://news.google.com/rss/articles/CBMiigJBVV95cUxPcXhPWFFjeFlBb3drTGZLY1dKblBxYUFUSzZyUkItZE5xa3hCSzBLalRZd19xZmJiTUc0WVFtVHFzRFJKSElkeHpMRURRYlZVLUNQWWxHcUd0aDlUdGt1RE9mazlNbURkQ242aUs4Y1hpYjhocHNlSmpUSlhJNmotLUYxaUJYT0lLNGNYMVhMNUFtdm1YZkppd2NKbFJmQVlQeHJ0U3NXQ1J1UURUT3pZS1ozb1dtTmtsNTBLb3dKR1hTZUgwZXNjN2pGM1VOUHN5dHg4aXdDVlJyejctZlZhQm9VN0Zad2FSRXJXVkU1VGRVWHY5UFFjOXE1Q05haGxYTm5CYUVyUkREdw?oc=5)
-- [L'heure des investigations après l'effondrement d'une partie d'un bâtiment sur le chantier du cinéma Cézanne à Aix - La Provence](https://news.google.com/rss/articles/CBMikAJBVV95cUxPeVV2ZlRCcXhjVWxWTlVNWDFBdVc5aUtxZ0owNlNVZkNmYnV3ajlmaWgybWRpQVFTa1M5ckNfTVFJLVg4Z3AtTDhoajE5bGI3R1pURzNTYVVYdGFJYUw0OFdFYUNZdVFoLTA4OWYwSHR0UEt5VkJMQUcwWVBjc0wyM3V5bzU3bWZTRG50YkVpZl9KSDlDN3FRaGRxZjZwcGRzLUJZNnhRd2R6SFg3SVBzQ09DQ2Z1ZU1qcmdLR0VyVVBaZm81VFROaWdmbm9QX3k3UllEcXVZRDFkbXlmT1pDdW5OZEd4NmxoWTJ4LXRPTnBQMkJzTk1CaXJrTWJGWGljRDdtYXZtdE54T19hcFh6LQ?oc=5)
-- [Manosque : Que faire dans la cité de Giono après Noël ? Les festivités continuent et la magie de Noël aussi - La Provence](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaEZmT2UyVEdWa2dnZkp4N19xYkhsRGtDV0tqQ3EwWFFkNHU0ZkdJbnY2czl2c1EwbnMwRkdlN1JXck50a25YWW5Hb3ByQnVuc2luT24yV0hSbTI2WFV0VzlWaFE5a2dVVktoMi1QRWtmd05ZTGFvclRYNjBMQTgwMjNCcHNGVDl2LXJ4VWp0T0hrNF9pT0Myd0R3TURMSEt5Vy1GSnVDcTQ5blVqX01UM09LMTBEbUlZMFNTSm9aUGJpa2d5S0RWeE1CRjZpMXJNWmVUT0hCRFUtOXIxeGJyQ3UwQ2JkMFY2NXNQUXh0Z25Yd3R2SFVhX0Z5TmZRQQ?oc=5)
-- [Marseille : Domnin Rauscher nommé directeur général des services de la Ville - La Provence](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTnEzdDdrVDBNbHY1cnZrcnhCb1NKclJsRWN0dVZqZkYxR3B0Yi12MlloU0ZyM2FCNEFQWGJacjZhR3NfSXhQMVlkYlRMTHp2R19WclhaRWZ2Q2lPYlIxelZWaHoxdWpFcXktMmxCaWc0ejd6SmYxd09WS2VORVhYVHFaMXRlb2tzV3czX0V4S3NtV3N1QlQ1ekxUWXo1YXAtc0Y1S3YwbGMtMkpjeV9hUGE2ZjZQcnNXQUY5cmxpak9XNDl0eFhWaXhrYV9KOEV2eHc?oc=5)
-- [Avignon : la 159e promotion des policiers adjoints officiellement installée, des agents de la BAC décorés - La Provence](https://news.google.com/rss/articles/CBMihgJBVV95cUxNME4wVngycjlQQnVSWEhrUTJZeG9BcUE0TV9jenNRZDYxQ2JoZHFaSk5EUUNsLUkxMnFRdjhLanp3TGc2Sy0xeHFhS0VpVkVPTHJveWtOOVZiRjR5WHVMcWgyNnEtWmNfa2xhRi1CSk5KUWt0WUgxZDdoay1tUjBGREMxWHR0NUNpY1l5OVhRUlB3U3doT29yVV9tYWRGLXZ1WnV4cVlWeGk4M3JfdEdVV2ZqaG81VHBqbmwzYVZYOGhjTEd4aGUtclNXNTAzUWVLZE9COEdXZ19YUWJLVzdhRDlkb1VYb0tTOWxPS0g1QWNHcDZwcWZXSTRwSC1yN1lqT2Z0ak5R?oc=5)
-- [Le Relais Petite Enfance (RPE) La Ribambelle de Pélissanne a proposé un moment festif et culturel - La Provence](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVW8ta3VhQ1Z3NG13WHJqeGk0eG1Pc1VjOVJZQzZtTy1uN0hDT0RNSmhfOW5QbWh5eEFYYVV3UVlPMlIwSHg0Q044SE00UlZPUHlieTZCd1UyY212aXlCUHRHdFdMSDdFSUh2T2I1MS10UEgyd3AtM3U4YnJ1VG14NU5XWXRFOHR3SENNUkxnT0ktWEdST1FFWVYxZnotYXJlTzVxeWlQR1V3Z3FnbzRZWmlrV0YxQmkxVXNkODd4d0UxVk9aM3dHeHc2MWVXZmlBVTQ3R1Nnd2ZwcHVINnBPX1ZOUQ?oc=5)
-- [Monteux : un repas des seniors riche en surprises pour les participants - La Provence](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjgwSzFhR1J5elJQYzg4X2tYVGRSRFhFMmJFeEs1cVVxaldUb1BMTThublJvRExOaDlWNGRScGdjYnZmY3NESlBleXJOU0VKRVMyS0l5c1d6c04zVHhVTmxKRW45UnBodkVmNVdkZzJQYTIxZ2RHWURLNWZOTExueEVLQTgyeTdycmNRNHNXZ2RUc0w2ZHpQNFh1QWhVQUtucHRiWkNlUTZDX0dCeVk3LUJyRm5OeWVvYzVER2JCX0Q3azJOVmVERw?oc=5)
-- [Un homme agresse deux personnes dans son hall d'immeuble près de Nancy, une victime tuée - La Provence](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMWVkaUlLd25lem9nbjRXajVpVXRhSGhEMlY4TWU3MWVWZ2dxdnFjdkItcDdnSjZhbnNZckNWdlhBY3BNenctTEc2UUl1eERhc0d4cDE3c29XNkpvWERjRFYwYllWeEt0aUtCYUFCOFVmZjM5aGdkT1Fwdml6cWNQbTFndWVnUFExS1Vaa29aU2tmTGVrN3pFbHA1VkVFR3pGMjJicXA4Ul9YODlZZ3JCSFlaLUFTeDJfUVBqUWZuWDRLYnZfWHpuM1ZBMWRZU1dLc2cxT3lQRFRhTGpXR1pqUGJFTl9fY0RtRnk4UVd3?oc=5)
-- [Maillane : un commerçant de la ville offre des gants aux jeunes gardiens de but du Stade Maillanais - La Provence](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMDduQ0hfRi1Id2ZBWWFZVjNwWXVid0ZXWDR4RkZkdzUtYmNfNFNacnZzRXV3SXVJeXF4SFN0WE1IUkZjQWNHOFc3NnJNWmt6Ml9zbzlBTnRjR3MtdmMxNHFKZHl1RFh5SlVnazd2MjhNYWh1WHplclZ6ZmVNTk9tYlFCUnBUc2Fob0J0c25Ra1hmOG1GcU5BOU1zZGpoYkk2Z29aX3ZzQXE5b2xQYzk1T2Jxb2xIVXF5ZndCYTNKNHRvaDZXR09SeVFiZk4zcnhXN3Y4WlhaUlJmNGttME1aM210UnR6ckVON3N3Ug?oc=5)
-- [Pernes Valeurs Parc : six nouveaux ambassadeurs du savoir-faire et de l'excellence du Ventoux - La Provence](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaU9ZOWJJNHQyU0tITFQtbXdDemhacXBxSkY3aS1YQ05CM1dReHAzUVpFT2dDTDZRUlhpZ2RLWk4xTFl0d18yNFdtV0lYRUJ4c3VOQjRMSDNZVHd3NUhxUGVFd0MzMk5jR0VaZ0F1NkRVQml0VG9OOWdkWGE1LWV0MVBudkF6QWtLeGhkMVBUbzNYWWRiMEduM3dmSExiWHRPS0hRQ1ZIcEdvNld5RW5DNHhJQXZQb0F3Rnh4ZElCMzRZOHV0b3AybFNmbnRxNHR2VkNpZlE3YU5Xa1U?oc=5)
-- ["Sans interruption" : Zelensky propose de prolonger la trêve de Noël en Ukraine jusqu'à janvier pour une paix durable - La Provence](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQkdxVF9KaXFIb04yZUNwa3VYXzRuMHVUS2h1UW9PZTNxVVNfOUV1LUo3dUhoekNpR2pzUDBpSTNHbGlROVNUanVFaFVUUFI4VFFQY0ZKVlBYeDdKeUVKUG1BaUt0TkJTeVJkNVdNOEFMam0tcUJkX3VUQ3FRdmJvaDJpWlF5LUcxY2QyaEI2dXNlZkwtNFlrS0tiNHpaOWFGT2xGVWZzMjNiZmZmNWJseEZKRXFxakc2SkpuS3pWMWNqUjU1LWxhZEdHdkJhMnctcExZVVJDam9YN3dPWEMxNWdqYjRjdFRMaGNRTjhodVpsdTc5?oc=5)
-- [Un Noël solidaire à Fuveau grâce au partenariat entre le Secours populaire et le collège Font d'Aurumy - La Provence](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWDhBNW9jM2JlczRTbHoxS0luVWVpbzRzaEVFQk9CeXEyRjJrbngwQ1pfaEJ2Ty1jZzd2TnFUWlczXzM1TFJ6ZTlGenRPS1BZTHFnNFBmb3ptMFpMb2x2YUZ3ZHZabFIyMGplRlRISU9ieExCUl9BMU9Zb0xvemgtcHZaVGp4ZWRjUWJSTTZDYm5sSzF0ZVpWYTRTQlZaQkpjMUxSTHdpQ1lLeFVzcVNoek9FR2Q3aFlScGVWeEt4dC1XU0RZYkZyWXpTWVpjNmZqd1J6Ui1Kd1RGZkVvdlVBeVFtSE5fRFNDMEVpUGV2bDVhTlI3?oc=5)
-- [Incapable de choisir un nouveau chef, l'ONU nomme Catherine Pollard secrétaire générale par intérim - La Provence](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSFJhZl9TTi1EX0RVZjhTbF9zcmZJQi1xYkcxdGhnTVVqMTJKMnlPSThfeHNyS1k2aWV2TjZ3X1ZJVTZPczBsazZRd011YlYwX3R4WTNhZUtuQVlMSGFZcjFqc25LM1NaNEE2TFFvUTBvQ0t1RTZKeENsVWY2eTN4SkhjYzNrNGpsbm1zQmlxZWpFYTFDRW5kMENyVmt3MURiWXJWdnNFUkQyeGN4WHBqbXRmWFc0LVN1blN1Qms4TGhrRmdWbnNEWkJCSE1rclhYWXdqX3YtYWswcVU0aVJMMnBXWQ?oc=5)
-- [Un système de messagerie du ministère de l'Intérieur visé par une cyberattaque - La Provence](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaDE0VzlSbVRRTTJGU2JleS0wSjIwNktrTmstR0pjNjdHN19UZWpFcE5wTTZEQnBtM0FMM1lhaFNzV0RVVGtqbjhpMzl6eDFaYVlZenRCXzlmMG13M1NsV3ltc0VRc2VGYmxuM1Y5SW1tRmRmNDNDUUVrcWxmOWltM1pvZUFxMkJMdWZkTU1vYlVKX2NkR0FnZ0VKeUl4WmYzNEJnV3ZuVjJRUDlBaUdTc2RYbXUyMFhwSTZWWFF6OU5aektndXJWdmQ3QmNvMlZqTktUVU1SSVZCUQ?oc=5)
-- [Chine-Etats-Unis : la trêve prolongée, mais Pékin menace sur les puces - La Provence](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOTVnSURyTEFXeU92SUpGVW4ydnBPTFQ5aXJIZGQ3TFNJQWRzU2tLVFg3UUNwZVVtWVM4a1I1b2hrUUkzYUFSSm5LcjVGc2stdTNLdW9weGszbjFyaG9jSkxrQjJ3UlM2OG1oQ3ZEUWwtMk01VkJxbTRkYlBhTVo2TDlQU19pQ1RBUTNwR1UtVWhnUkpyelhnclZzekw0SWo2UmI1QWhkNXZXY2kydGlxQ2JJaTJfLWw5NFl4WlZ4VGNDbkZRTFZsMm11OGY1MEg4YzM4?oc=5)
-- [À Bethléem, une fresque représente la Vierge Marie coiffée d'un keffieh palestinien - La Provence](https://news.google.com/rss/articles/CBMi3wFBVV95cUxON0NXdG9aYmg3OHZHR3hxTGppUmtza09hSVZpU0I3Mzl1R1JqR0dYbXhCTlRxUG5TVDF0ZWx6cFhNZExVdVhibFIwWTdWb2VUYnJPZTg2RnZPZW1XSDR3bTAzNmh6TmFJRUJSSURzUGpEVjdXUTRWaWVnMW1jZ1FidXhoRmppZG04R0lfR2ZyQlo2T1BiUkRua0UzbUI1SjRRYjVGd3hUXzBvRVNPSTZraldSQzF1YzR4UlBRMzMyOWZpckktTDRhOTIxM0NmZENiTXNjelFjR1B6RUhFU19F?oc=5)
+- [Noël ensanglanté à Villejuif : un homme tué et un autre gravement blessé dans une fusillade en pleine rue ce vendredi - La Provence](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYThXQ01tVi02dFhuQ1V6NmNtSzJCcG9QenNOM0QyY3RINXlVZGVad2VmcnkyVF9sM294eXlzZFRRTFMwdVJ6YkNyNU45aTJQRERXU2x4dmRPNmpyc3BKNzVMek43aWZqVTI2QzgtSmFFNHJyQWMwUXhobUd5VmM3NXNicWdUX2tYc1FSRmlVTklmWnZIb1F5bGE5WXFLdnNmQktkd3pNanhWaDhwVG9rNGhSUVluWUpoOWFTSmwxakw4elZSNWxDeXFSUWFabUhockpiNlRhTUtGRWVla2Jr?oc=5)
+- ["Retour vers le futur" : François Hollande utilise l'IA pour un clip de campagne choc et relance les rumeurs de 2027 - La Provence](https://news.google.com/rss/articles/CBMigAJBVV95cUxPSC1td3QyU0JzTkd5T1BDMms4RjQ0eW9Pc0xtVHQ4cEN0Z1dyRmpiYWtzRmRDSWdSY01feXVXWVVoZ3BKX3NqMzB0TC1XTGdlVXFzM2NzNmUwV19DeDdUVzRfVHdsTUhneGxFbEhNV2RYQkxKSmlFVV9XUlNJZ003ZU1pamFYcy1zcnk1QVc0dUVLNXRnNVF0eDJoVHhVT0I1RFVRX1JQeTZuM2VZZ1ZPTzJuanR4WXlsM09pYlI3MExnMHBZMnVnaExXc2R6bzVSLXFrVHVLa2U1OHRtRDhTb2Jib2FEZ3hxT2YwRTR4c1A4UW96Ui1SQWdOWUtWNnRM?oc=5)
+- ["Les ténèbres nous enveloppent encore" : le pape Léon XIV lance un cri d'alarme pour Gaza, le Soudan et l'Ukraine à Noël - La Provence](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVHF3TG00TkJwVkFqMVd4VTE3NDk3Y1Z2OVp6aFRWZlB5Rlp4Wl9GVFVhWUtCc0FINWtCYlVfaVdVeWR0Z2tRNFU2ZklWMnVxYkxMNXMwbV9zM2pmeXJjdTlxQ0RWcWRzdFp5YTBFc2lLNXMxVnVoZFFHaHlzSmNKLUZhYi1WMXFJMG5sWlBGVUdBSEM5WjdqN0hka2M5Z1Z3SGhnbHNEdHduVDgwUDZSWHBYTHZBaDlzSGFBYXctS1dDZGRJS3M4TEs2eXdsdjJrU0RHU2tWeGNNekF2NnhzUUVtOHd3eDNWZ3gtUDJBUWJVVXY3N0xUMA?oc=5)
+- ["Un immense gâchis" : le BHV Marais ferme définitivement ses portes, la liquidation judiciaire prononcée après des années de difficultés - La Provence](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSUt4V1VfTFNHYjhMZTlIOE5Rajk3aF9tcWk1cEZveDFhdnVjUVdCZVR1Y19nb0xfS0xwUmRQRXBKSEF3ZGpKRlNUWjdpam5Mak43ZVpHWUVXNWFHaFpNRWptQ1RSNXpGaFFiTVFCRnJxRmpmYXJsTjlDWE1pZVRsNGNURERabzRtV2V0ZVN5ekNUeEpKZWFnT2x5aGRSRzgwbVF4Q0F6UXlneDRMSzNFRVJWdDNDZUJWVkxHTmRKMm44ZmllMFhjVnJnMEdxU1JCRUZ3X25xZEN3RkFFUUFCNUV2ZVVoVnRpUUVqN0s3SHhEOWprOW1MdjFhejJrUQ?oc=5)
+- [VIDÉO. Le judoka Dayyan Boulemtafes et son cadet sauvent la vie de deux frères piégés par une avalanche en Savoie - La Provence](https://news.google.com/rss/articles/CBMigwJBVV95cUxPSlR4U0QzVVlMSWVELW1VWVZobHo3SmZ4c2lVS3RnbV80a0tqb094Yk15WmprTFUwTHJaR2pKdVZ4cG8zZThqZ0l1blVFaDZSU21JRDJOSlJYVzkxYm1WUkR3eWt4bnlKbHljTmFIdC00NHhLWVRZeTAtNUhsb2dPRnFxX0VNRnB0MDZDUm1xRWJnSC0waVdIUnNnWmM0aGVlVUZRYVFfSlFBeWgyN3hhbGNlS0dINW1GVVM3cXlHblZzU0Y0TExIQ3g0bjRSd2pEcUhZUE9vMmJrcERLeVBjMHNIdTBhd1RocEZKUnVxVmVPaDBkWEdSWWZLY3FHNElLUlE0?oc=5)
+- ["On se faisait des poupées avec des bouts de bois" : à Digne-les-Bains, des femmes ravivent les souvenirs de Noël - La Provence](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNY0V5VjBHdklxQnhzYjJJblREZThtLWFRU2d2VUFCRDAzd0RHM2Yzd0lJUk1GUENWbXJJckkxMS12S01wSGxCQnZfeW4xZjgwbThyUFV2dlo5OTgzLVdKVGxLRERZbFM4YmdnQ1lmLVR4TWZtLUhkWmpBWlNSSGRmNmxBUTdDR0thZmVMTFYtbF95Q2MtMnFsUXZydDU4X29ITkxJemhfOGRnV0VtOTZUTEN6Z2NpR1BsaHdNWks0QXNIZTJkaDhudEFibzltRXMtTURucDBxeG00dm1QWTlndFZIdVFyeXRiWVpBSHVlc2YtSkkydDJB?oc=5)
+- [Vie privée en danger : les lunettes connectées de Meta interdites aux Pays-Bas, un coup dur pour le géant américain - La Provence](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdG1LR2hkUUFiTDdpX2lHdHhuVjFiSmZ6S3lOYkhCa3lXSjVtdE5jQjJHYUotQzdtcTVKMW12NnMwajVjck9IM19qd0ptS0ZocDJFa1Qtb3JYSHdPMjlaNDluLU1aNHNtbFRTYmVhWGdzVXRheTNZQ2EyUlpzeXgwYWw5X1RlbzE3TURON2tLbFZzMUJhdXl1a0pqT3FSM2R2RkpiRndXbExMVVlnenVHQmtnRFdsdWhiVzRlVE8tckN5UkNlSEplbVJaTmFuS1JmbUR4Sg?oc=5)
+- [Eyguières : portrait du projectionniste du Grenier de l'Alcazar - La Provence](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTnJjMjVWRnFtZnpJbFd1S25KTUlmTTJCZUs0X25oajh0WExoZjBybzg3eVNXUmtPRHpDU280MTRtMDlmMHgxbkFmakVtek4xeVp6czh1ekd1OEJ3djhBR1hrSTcxUUFLYVl3YmVkenU5dW5femtmNTNCakt6ajlrTWVXNUlfVEtTVFhoNkxwX0R2UWZFamNjaVRmVlJtQXpubXVjVGgtMjNRbEI2TXIwcExJeTUzZk9nRmNIUWhiYUZ2VWM?oc=5)
+- ["C'est mon meilleur collègue" : à Orange, la vie secrète de Thana, chienne policière qui traque drogue et argent - La Provence](https://news.google.com/rss/articles/CBMigwJBVV95cUxOVXVZbnN6LXlfSG1mQ3B6cm56R0JYSjAyd1dXLTZxNks4RXUzZFZpZl9XaldMbGd5VkRwZHhtT3pHbnJXdzFCNjNnU2JieHF1R3c1YzNJcV9NOHllbGhKM085MHNUVEZrSFpLSkp1VkdjVzIyUHdlVkh0YzAzdm12SGs1Nm1zamoyd0MzZTg2WnhmdzVYLWlJOHhjR045aHZJNkZPV0pqeVE3emd2Nm9LWWp2bTlSUVR3b2J5LUptcXQ0R1d0WkFHQUtweGpIRnJnYktCbmxDMkZreTVqM3VwT3E5dHVacTI1Ym15RjJmemlicXFzX1hEWE9peEZ6NFdFdExz?oc=5)
+- [Cavaillon : le Secours cavare a distribué 800 colis de Noël au plus de 70 ans - La Provence](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNEM0U3ZMQ0VYeFVBUkxzaGh6dlRXZ1V1cGl5UlFzM18xeEdJMzlSSDdVakVQeDlMLUZqR2picE80YktoUzBndDl0WmpVdTM5R0hWaXJtbXpTczg1cGJYNzQwa082a09ibFYtdXN0cGRRT3ppeFFzNVBnaUJlcUNYa3lLYmpSWjJrR0JMS3JhUDdlalFOSVVrcy1rWnZwLW4xbW9fX1gwcjUydURpX2Z3b0dVc1hNRXR5NWVxczVBdVc2RTNCeFJWMVQ1X0RyU19q?oc=5)
+- [Ces collégiens vendent des viennoiseries pour venir en aide aux animaux du refuge des Isnards à Digne-les-Bains - La Provence](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVU9hN09VNjdQVVl6Wlc1SHJzU0tvU1F1TnZkRU5lU2s0Zl9pT01rV1hTV2hxakhJaE1sbmY2WkFnT1BSQ0FuSXRiZWRUWmU3dk5ROWVHSXVtSW9zZ1p4S2lia1pFQ3A0bkhNTnRXNzZvb21vWEMxSmNIMDkwR1pHWnhZZWZwMU1jX0FyWHg3V3pWdnF4U180aHlMT2ZZZTBxZ3BwX2hRc3d1ZmNOUy1tQkF6eUNXSjVvaE9oVTRubUZBdml3RzNiYzROM1hpSFN6QnA5VWZTSW1JMUF0NkxQZEthSTk5aENpLUMwVDFEUTVtd0pVazBEVENn?oc=5)
+- [Pourquoi certains chrétiens fêtent-ils Noël le 7 janvier alors que la majorité le célèbrent le 25 décembre ? - La Provence](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2NYZjZRY2JodHA3WXh2dlNEblRfY3RfWVZ2dFFBbTFIcFhjOEZpc3JMQlhyZUtFSW9ucDNKUkpsWWVRRmVmbEhtVHFJZWZEa0NtXzl6TVdxQUZOa0kwWk1GQlFPdWZ2bHIxektYalFDYjV5UFI0ckJoMTkxaGNCSnZuSWVQb2RzbEp5OHRJcG1udi13VndFNXlZVmF2bWUxTmFRWnEwTThyaks0el9ZQ2pIOEN0WW1QME8yaUpQZmtvVmFuTzBvZXVyV0pvem5EbWVPeg?oc=5)
+- [Descendu du ciel en hélicoptère : le Père Noël a créé la surprise à la Légion étrangère d'Aubagne pour les enfants - La Provence](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbFRKdjFaUVRxWExzN040QmhCU2tJa0xmalVLejJkdk1VTjlQekJuTXdXTjdlVWdjTkpCclctajdBYXVkNXlEcHFza0FTSjlwd3BKcHFlOFVnM3hIaWFHdFZsM3RfbktubHZKclk3Q1NUQ1VnXzJSUWZEQWhaQVgyVXdxenZMN01QdzhadXR5Qmh1R3VCOU9LeHhQZkRFOG1zaE4tN2tUUDhPUzVFQ1NoQ3BXUHhEY0hDUXNySnBnVU50TFcxN0lkdHhWX19lT3FqS2lCdnhyaW8zdw?oc=5)
+- [En Ubaye, les veillées enchantées redonnent de la voix aux chapelles pendant les fêtes - La Provence](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb2lFcUVDeVUwU3ZLcDJEUzNfazF3YTl3WTdDd1NwT29fbG5HckdrQzVULTRtRGFlc1hLeHdnRzhDNnZfY3JUZTd1Vmx0LXJFN3c1aGFqQUVZNjctczluRm0xTXZWeTdTUWdxbnFpWXA3NW5rZ1VJXzlmTWVwRjJPX0tyZWlNSUdyNnE3WXc1RWppZzlnZEVUUUpDNmlKLXZpcEY4aFZPbUtNUUFxSzZKXzNiaFJSdFBPZEc1T0J1OTQzRGpPUEVmckxteGNWdVRudjVSR204TWVWSEh4dmlRZGlaX1JjSmc?oc=5)
+- [Saint-Saturnin-lès-Apt : la crèche provençale entre religion, région et tradition - La Provence](https://news.google.com/rss/articles/CBMi2wFBVV95cUxORGl1X2VpZ2NkSk5xdkR1Y296Q2w3Zk1nYU1QU3hjVHUxY282V1ZkS3V6anktZlJfU2dkRWF4RXZXVkF3YjB6ZDA2MjRCdHktRzdBS2dkcWVTUGd1OWZuNTBpMEh5eHlaODhVZGFTX2hPMEtFYnJPQ3FxbTlTb3M2eDZKb0g0bGJ4dm5fWnk2aTYtU0RyMGZjNGlOWnZzX0lPcEJxRFFQQTkzZE9lNjlmZ2swTE00UWpGR2xtV09WWTg4MFMtcnh3by1NcjU2WW9RQzZhcUt2YTZlR1k?oc=5)
+- [Au Brusquet, il donne vie à une incroyable crèche provençale de 200 santons dont les trésors le mènent jusqu'en Italie - La Provence](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNUFESjNBaTZuT0cyREljMGNzaW5PRnJKWXpSTmlyVEJCNTF2S3A3STVhWFVMOTRBMU9LajNZSXJBWW9STDFRaEpxLVZacWZ6RFhzV0Y5TDRPc240VlpHRmtWYTZBTUVHNHNSbUtWR1VZenZJN0lsbHM2TWo4UXNPaUNQNVhwVmdJYjBVd0dYa2JFaEFLVEdUNlBHUDZDaF80YlBoSkIxUHBOdEZmZm8xRF9BdmF5WUJPMEFBMEs3bGJsVVpzenVXektKbWVfaUlwbEEwUUZkZkJZV3VGWGZVQVgxdkVQQQ?oc=5)
+- ["Visage tuméfié et ensanglanté" : un chauffeur de bus poignardé et dépouillé à la gare Saint-Charles de Marseille - La Provence](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMGFBY25QUkhPaVJ2clduQmJXOFVHbTZxV1hsZFp5MmJKLWpENEVMNkNCdVYycDJaUERYZi16eVNCM3M0eUZaY1RvR3NONS1mRGs3VnVhTkF6QjJBZnk5TWVIaVIxZWdvRktBY2RMUHNoOFVFU3NHVTRNQTdYaHQteUFLSk1vRklXamFSMWlscUJwbEJjTVNNQkI5OW1uTjNHNjEteE5janVjZWlKbFdWTlBXeUNYcWZ6LWU3akJoY0EySkVqV0RKQ3lWQjNLUWFpbnF1d29DZ0pjeDh3M0ZvNGRFYVkxNmM?oc=5)
+- [Estampes du Japon, Egypte ancienne, photographie... Les Intégrales des Carrières des Lumières propose une dernière soirée de projections monumentales pour clôturer l'année 2026 en beauté - La Provence](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQjkxY1JqNDU5WG9UaDJXUzVjUUxGU1dyOW1PMi1sVGRIeGNwTkd5ZlRYQ0Zmb2VtQnM2QTRCbzdQR2JyN0JHRVI1VWFzbVVMVEtkQjB6TGQzTHRIcm5kdUVzWUVXV1JseGV4d2ozMDF4ZEYxd0FySzFVNkgycUV3SEhiTndHZkFETmFjb2FoSkRra3hzZ0ZUaURXNXhRWEVfWkduZ2ZiYmVVcGNfYUxIOEdndTZib3l3Y0hTVV81MnU4b3VMV3F4b3BPcnl4d2JhdkhmVmtFTHdhWktxS2xKR1Bmby1HRWR1eGJvcXlwaWZHdTl2ZWloVFVB?oc=5)
+- [Beaumes-de-Venise : l’école de vélo de l’ACB s’agrandit et poursuit sur sa lancée - La Provence](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS1JyWHdFTFo3VGdRM0luMEs3a2FNTG8zRWR5WGFvSTFNNHdVUUQ3R1o3Z2dqaGNCMEpnekNtVmQtRENMbXF1cjg1a2M1VGNYMk12emxvY09LRVZnT2doNDRGX3ZsUjNmeDYwZHBkbHpEbnphVVp2azM2dEc0T3FweEptTEdmTXAzajZoXzFrc0p2UVhJLUNBWEpQNHQxRWVIaGkxbHl1NjJtSTF4SFdiRGZqenFpZHU5aXNMUEVEWWlpRFBvRHZxT3dsa2RVd2VMRkp6T3FqSHFnZzc0eWs0?oc=5)
+- [Vaison-la-Romaine : de Britten à Rutter, un voyage musical lumineux proposé par le Chœur européen de Provence - La Provence](https://news.google.com/rss/articles/CBMiggJBVV95cUxNZm4wNjhGV29oQTZ2SWd5VDBwNFB3N29IMVBVMndiS2xiUjlBcXpVcnpibDZVQTJPdWVFLWNuVFBUY1RMdWNLTU9jSGZ1Z2VnR1lOcG1YWVhPR095WjlNUVBjMnVBM2pKWk5GajlpdVhUR2RJWVVESTVIb2xwSVc2SThxTVEtQ2ZMNTNkbGtRZUp4N25hcTBFVmxuLWs1V3dqNUxDOUFSaGVPVGgxamlzWnJZZWQwdHV2ZlhodnlVNllMc3E3c0Y0T3hyQW5Pb3hFQzZMamJ4Q2RYTy15Tkx6WTBHRVNWNDdRYk1hY2V6UWxySEREYXBZcTd2NXk3dWhtWWc?oc=5)
+- ["Effroyable agression au marteau" : Véronique Bruno est décédée à Saint-Savournin, le drame s'alourdit - La Provence](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNkJNUTQySzIzWlEyTjFhZlE2S0VMSmNDYVVnQ1owTENfRWtlQ3BRZkRlMlZNV0dmZU10aEIwOGZiMXg3dTE1a3F2dU56ZXF0Y1NSdWpHOGNLV3BqUUlfNlFkQjhPME5LZUlqTlJETnN5Z1hjb1RwMGtidWVqVVMzR2hTelo1OEJRTldoTjljcmE5U2tkckZGSWs1V0JXTk05WHZYQjNNSGtYUmdEc3V3b0xsZzJKdHVwdS12dFoyTm1VRklzQUFMaA?oc=5)
+- [Pélissanne : Aux Roucas, Axel Martin fait le pari des œufs locaux - La Provence](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWUZ0QjREMDBnZVIwMG0zbkVaeDdTZFJRRTVqN0NIQzdhZ1I1enZpbUxTOVV4OEd4X3BGOHhRX1pLdm40X1VaQ2dkbnloSUgtc0tOLThSemY2R0FxSDNHOGxQTWl0QVVwVjlFQWNBV21rNXBTSnd4Z0ZuZzcxT1dMUlo3YVVnbWpNSWRlaWtPMF9NQzVBbU4xbldfZy03MzRiWTdib1ByTjNJRjZOd3Y4Tm9OMHBiMU1RTkpfMEJlSTA1RjQ?oc=5)
+- [Inondations dans les Bouches-du-Rhône : la liste des neuf communes en état de catastrophe naturelle - La Provence](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUGlMaUpOS3Y1cmJhUHBQVGJ5eExSc0t3aXc5Y2x1dmdRNm00MnBYTklkOGJ6cjM2VHBHQlA1YVhBeVRKeXBsQ2dndC1rVXo4VTliakhBRkc2dngzQWtpNmJMY3Qwampic0YzdnZsemdFLXZBUmxyNGpyTkpsQk9Zc2JSckVnT1hmbnk1RFJic21kTHZCcEMtbXJxVE5JejhNNHVMQnUwUHpoTXZrZU5RVFh1ZFhDMFBNRlF2M21MaGZFOEZ5Nk10THVLY2t2a29LSEJXT2ptd2h2NElRd3BnVjRpRnlhR1VjeEJzYkx4SWRfZw?oc=5)
+- ["500 voix pour Johnny" à Aix-en-Provence : l'incroyable défi de ces choristes amateurs de la région Paca pour un hommage unique - La Provence](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV0NxXzdSbVZTd29Ea2d0V2JIN3BDZWtKVk9ldUl0dEk5Q3hhdUgtQU1LZnZJWWgtTEN5Y0JvaURUQlhUWWdjdTNscXZobXZTZmMtZXA5MFJDVm1fVVR1d1VhcGVPQTVOTU1TeWNPSzVMUFlPMmt1LUhOTVJRcHAwNEIxbXBvUFNxSko0VjdTMm9hcEw1bnZtSm1aYUQ3WGp2ZF82SERoNkRFM2MwUlpaVklJZGpGYW1LaklEYmVQM2dadjA?oc=5)
+- [Cyberattaque sur amendes.gouv.fr : le paiement en ligne suspendu, 2,7 millions de contraventions menacées ? - La Provence](https://news.google.com/rss/articles/CBMigAJBVV95cUxNaGdiSGRtcTN1a2I3dGpuaGlNYlMteU43b3ViTk5USEdfbTZSZnAxVXpSd092XzBkWEc4WDBqcGNSN2pfaUlmX0Z3LU1xUEp4dXd2azJIby1yblRIR0xNdHNiWjc1amx5TFhtMU00ZWc2bXdQV3g4bmtOcWs5UF84bDVnNFQzaDJFMXltT1h1aTNBOE56UGNXbkdtMHdEVWZmNjBmaWlIQWZVbld3dFhud08zUHFMeXoxeWlEQW1rQ19JVnRLUGp6dFNpbEtOYmEtbG1TNGd3dkJwRThQM0NyYmF3VV9yM2ZiYzloc3VIYXRBd3FtVXcxcjhEbl9BeUxI?oc=5)
+- [À Orange, un couple de retraités, 1 000 santons et une crèche géante posée dans un salon - La Provence](https://news.google.com/rss/articles/CBMi6AFBVV95cUxORzdubmNCZHQ3ZExBVkhGa1dNUExfUHcya1huSXhfODRzbWlwOG1FRno5SGs2MU9Wb3lfaFcxR2N4NU42UEc1T00yZmRUN0pTZVJ4YkNIMXE2bFZ4eEVzcW5uc0dmTzFrMUwwaFBFd3JfNEEyVkxpUC1NM2ZNeVlNdGthcV9VdlMzaWNnWWhaTDU2VTVxQWc2WElfOUw1QVQySTUxdUtzUS1LTzA5c2Y2V0JPY0ZFUHBieldVMFc3eTM1eGx4aHhzeUNITm9hQWFtNHNBYTJnR0xQRGhyZ3JJVFQzOXBDVGZt?oc=5)
+- [À Montclar, la patinoire est un excellent complément à l'activité ski de la station - La Provence](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbmptSjMxMG9scjkwU0VGYm93bkdhYTlSellqQkt6Y2x0UDhac2tJbDM1WTA3U3VTai1jOWZfRkhLMlNjcVZtYXFmX2VfekVDRmFFSFREX2V3dDhGczJUOWc5a2pfa0FGUWlfSUlYLXFJNHFRWG9DUzg3TW9lSEdpcE1NT252d2pZcjc3MDN1R0x5cms2N1R2alRqUkFsNENqZGE0M3NFT1hsZmM2WXgwTkRmNWIzdTd1enFVRmw4WEhXU1g5NjlzbWRzdExVaG4tVk1OU0lXNA?oc=5)
+- ["3 556 violations" : la Russie accuse l'Ukraine d'avoir brisé la trêve de Noël, une situation tendue en plein conflit. - La Provence](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDlwdzZIaEFiTFJnbVdqOWs5X1N3bkxnT1RHWUVjdF9HRWdlUnVvdy1Ib1BHcV9YU3NNRnNHNm9oYThqMTlSZm1ZdWpRQ0Mtc2NwdjVNb1FCQUhiYzUyLS1VRkRvSWhycjVmM2hWVW5tZUhETXZNWjVZNFQ3VGtpcWd5cGlhMmxxWnEwWWtvRURka2VtUmY5cE9IcTlvMVoyZmNRcWFCS1I5LVJ6T08ta2ZSWEpkOHV1d3FQNXI2SXh6S3FBOEpkeWtBaHh6cmlQekZLYWpPT2dhRU94bDFlQktVX3I4SHlv?oc=5)
+- ["Payer les factures" : la revente des cadeaux de Noël explose, un signe inquiétant du pouvoir d’achat en berne - La Provence](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQTZ5ZlB4eEs0WXNwZHIzbGNDWDNrOFpiRDFkZUhZMnprNlpfN00xWjNjVXpLR2Rqc1NwTmNjcWdPMXdLaHV5b2RTU0ZlN04wREk5cFFDZU1Lak5mM2VRTnh5ZUFtWmE0dzdodENqcFF6dTB5XzRMdmFfVS14MUlpaW9oaWJIUFo5dmt0VUtpc2N5eEhWRzNKeEFrR3BvNGVOejNHX0NVUTRVU0doNURmcFNLbVJxbThmbHlhTUg1OUlrNjhDakpFMmdWa3pXS09rdlNudHZkVnlaM0VIMDFLTTlHc0tSNHhYOXA2dnN3MkpKZlRfNTNF?oc=5)
+- [Dons d'argent, cadeaux : ce qui change pour vos impôts en 2027 et comment optimiser la transmission à vos proches - La Provence](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZDd1OUhVUEkzVEE0aWVCZ3JsNndJYTFHUk00eElDU3Vfb29QRGp5OElQd2NrUVlRVU1nT2doS0dQM3VnZHhhazduQVJYcDVzck41Z0g4aGw5TGszaThjYU9UOGFRSkpwWEc1OEdIel94am5VZklfOUZLSW9MWUhZbFNLZGxwdzQ0Sm4tVEtQX0pvMlAwM0VCV19JQTF1R0JqLVdyM1BTYWNiX3p3LTJSSUQ0dFliRzVBaFlQUUVmb1VEWjJVTmpSSUF2ZjlWdjRnc3NhQmZWWWxRYzd4aFdtSnZtWjNueTNXTmd4cExoWExUQnUzTjNTU3hGazlVZw?oc=5)
+- ["Aux environs de Martigues", un tableau du peintre André Derain bientôt restauré pour le musée Ziem - La Provence](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX20xUVl1WGdpS21MazBQNHdvdkFyOWhHdlBqQlRUSzYzejFiNFlaVV9UMldzUWVYOWYwa2dyQUxCNVFCQVpTbFNuYjZDZjVoeUJBYWRwYWdSa1lldXF3MDUxNlJkakxQeVdHaFJyN2tIYlpzN1JlcWNZNG4yX1JWTlRSX1puQXJlYnpscXEzbWVGa0phSDQyalZjUWpGcDducWJ5OXAxcnREeWtNTERkRzRSTVl5R3RzTDdOdlNnemhsUzlKWU8xc2xOQk5FdXU3TGxBVjhVQmFySXZxSGoydHR5VWM2NGJfa0dJ?oc=5)
+- [Fin d'année en Provence : des crèches aux dinosaures, des sorties insolites et féeriques pour toute la famille - La Provence](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWVFWQ0lHakF5aUplcWVWWVFPMmg2b2lUcnNCU0lNejlndWFhdmdJZVFVSVd5eWpremk3eDNmandSaFM3anZNOGVGM3U0bDJRYjEwVE1ZU0h2NHdhLVV4WThjMXFIUjNpejgxdVE3dzA5TExBYnJnYWVNa0ptUW1yUjlkZXBQWlJiQWw1QlhGb3FFYmJlRGVtRE9ZUjRTSmRmQVZVYkV6cWRHczRIMy1qcGhIWXBVbk1MeHB4amV4MTl3TWZSMEpNaA?oc=5)
+- [Arles : la police renforce sa vigilance autour des commerces durant les fêtes avec un plan anti hold-up - La Provence](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdjg3cnVvZXZDYTZxRmk0VW83TFZKb3ExM3hZcTdqRVFWaHc0ZXFJQ3RNemE0cGh2eXhaZEo3R18ydmtxWWZGS3doci03UFBWMF9ONUM2dmNYNlVLZDRRd2VBM2w2OS1QMkdmcDU2bnBkLWFzZVdmajdDQXVaZWxFVzlCSlZqdzlhYzUxazlnaF9IY3JtYkdMVWNhZEducW80aENqNDhZQVl0Y3RPNVp0cmM5VlZvWXJwdUVXNHN6dUtPVjU1VkRJVVMxV0hpOG42V0ZlNWJwSEhCeHRnVDdIRGpCUmV6ZnJRZUpOTU00NmYzQkk?oc=5)
+- [Le roi Charles III appelle à ne pas laisser l'IA "éclipser" notre humanité - La Provence](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObXFWRUxnOVZ1ZU5wekRqeFJfOHRGOVUxczlSRzVhQ0M0LURfaDU1eWg3a0N1LU5vU21UT0IybHpDdWFiSndrOEVFb1YxVDNWd09sLTBkSWJfOTNNTkM1SlRzaDlqd29vanFSQ3VBcHBaeXMtNURjWmhYYVg0dHVLbmV6LWhkV21EUE81TjRrZWRkOFQxalZlTGc2STJwbFRHcmw2M2xRWVFZQVZVMnltejRIUUQzQTFoV1lNejNjOHVIdU5mdFB0bUNCbUdzX0VldkE?oc=5)
+- [En Irak, des déplacés retrouvent le village natal de Saddam Hussein après un long exil - La Provence](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc01IcFB5OGh2ZXpmenhMSHZReXB0UTVtcnp1aXY3ckl3cWVzVmVqcWl2elJjUTMycEJuQkwyQmJubV9Rc3NuZzdoU3NUQzFZaUszT2MwLVVwQTB6R3ZmLXhLbVNzeFJ5ZVdZRUw1eHNaRG54aEhfbVpuOU1NSkNpYzhpUmdUTW9HWmEwREREME9ra0JfXzlGdjRlenNfMzRIRXpvb3dQTjZnWm9Yd0ppeG5UTzlMblZINFk0MlpEUnhoTjFJYWxSbHJWR1diUzFDVENna0N3WHREd3BzTVRuTjF3?oc=5)
+- [Le groupe artistique de Barbentane présente sa pastorale en provençal ces 26 et 27 décembre - La Provence](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVTNxeG5aSzMtNi0zaEVGT0FkUXhhV1l6aWtkSHFtcjBoRFJMZnoyd3ptOVdFaXlPQldZeTczcmxibk9MeUVXSmNsaV83SGRYSHFTdkxXNXc5QTJNSkcwYm1KV3NNNkpKVHlGNWUwYTJFcWVSX3JmMl9LcDdETjJLN2RVN0FlbGxON0pjdXVOeEtsSWFHLU9IQVlwWjE1b1M0RTJSMTd3UzRlMXdxWFYyS21RQ2ZheER4UmJ0QXZuLVBDN1NPa3pYcDc4RkdsSmM?oc=5)
+- [Au Pic du Midi, une "respiration hors du temps" au service de la science - La Provence](https://news.google.com/rss/articles/CBMizwFBVV95cUxOSzg3UmRTejRZVlRaekZNVXZpeE9yYmE5WG1uOVBUQlU2WlBCdWdZd0JOR1Z2T3pEN2hobUlEWmM1aHlxXzZPenROOE43VDR2UlJyY2NsdXQ2cnhRbGMxUTVzQjJOM1RiWlc4alRxb29mU0VzMzBTM01GemRFWHg0bDk5Y1ktYW1PYTkwOGdiWmo3VzM1dVNwX21tSFh6VXNzejBQSlRVeUpsV1lCZnp2ZVVRTUxGeE1QaG56Z29FNWNJVXNsVE9URGNHU1gxREk?oc=5)
+- [L'ex-Première ministre Sheikh Hasina rentrera au Bangladesh par la frontière terrestre lundi, dit son parti - La Provence](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTmVvakpHVENPWlE1Rmdma2xhbElnTER1VUJrajFaTk9DVGp1aXVqdXYxaW1uTlVPaG10V3RqTG8xc1RWenBibmJiUlJZTnp6UmRRQmlzcEE0SWowR1VQWXczMExOODBNVnpORV8taUI0b0VCX1BxcDk4M3RVSHotMTROelhTNDNUUVNjUERKRUVWcl9PaC03Qzk0SFhES1lnZENGY2JucHZjZm40bkh1Q3I2VnVnZEdySm5Cd3lncTVqT0tLUkRyRXFZOEZseGtSaHoxRTd6SW53VEdvb3hsT1diSG1yVllDVnZtRi12ZjIyd3hkU205WXNmVjJTUEE?oc=5)
+- [AOP : les Etats-Unis accusés de "voler" la France aux "mille fromages", appel à "surtaxer" les produits américains - La Provence](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQkk3RVRaR3VKajk0WWtLOWR5V1JFQlhScW50aUo2QVlOTXJ0YVBYdmJaWXNrd2VSSFp6ZHBGbnRTa1I2dmUyWVhJVWNpMWFEZjhQLW1LT0FEdEE2dkRSWmsxTVY0VUw3cTM4TWxwVnNXaHVxT1BCUTdCWG9oY2JzU09qVkZxUEpLbnAzcmVGUmdHeDVia3lGbkxuRy12RmxVN2V5MGNFa2NlcUYyd1htQ2JsaW1kV1hsdEphTWhkSVVHNm1nRkxlOTRiV3VRM2V3Y3I1TVJEeDZHcWtfWlpVMnFyc19ZelJQUm84QURwVWhSak84U0lIQXVJRks?oc=5)
+- [Loup d'Intermarché : "Ce retour est difficile à accepter", pour les éleveurs qui dénoncent une "réalité brutale" - La Provence](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbU9FM1NVcDh4OTV1Qlp1N1NSVU9aQmVTbkE0Uk1LNTNsZFgxZkwxUkdOYnNrMUo3VUUtU1Vpank2OExldUhxVFExajFGMnVGc3dMZlM3X3JCNDBnN0dQS09Hclh0UXctOVptNTZIWUN4UlE1Wi1MV2llQy1kQlktNjdaUzlHdHgxcXZfWVFzZDhIT2xLYno5OE0wVHJNNE5Vd1Awby16TThyQThKZjhQd3BRdXozeW91TXB5NW1ROTgzVlNwa1lseExtY0NJcHQ1NTJxYUl2bW5aNWYzX192T01fQlhyZllhYzIyRkdBX29IeEE?oc=5)
+- [« J'ai l'oreille absolue » : à 18 ans, Tom originaire de Cassis, autiste Asperger, est un virtuose du piano qui va vous épater sur France 2 - La Provence](https://news.google.com/rss/articles/CBMigwJBVV95cUxPdjJMTnphSnRXaVl4aTRzSmc4S19SUGtZakttNERYdmJGWU1mUkFWVW1XcmJjUlE4eE5ncFI0RG9jOHlVTWthS2wyVlpVNFBVWlk0QlB6dFVHcTVnZUlyNThoVDhTY2N4T1BtVTloeFowazdNTFpMT2hRSFFvM0VzdjlZVjBSNXdvTTk4R3EwaTBlY3c4bzZMSjJnNUg2Vk8wdXJxRG1YZ3NPMno2SVUxOFRHUDlOaWtiZ25sOGQtRGNvMXkyWmVpczdmX1dzLWRVN2RHMjE2d2NnSjJXOGYzc0ZaRTRxYzVjREkzNEI4V2l3WHROR2dJcTJFQlFLY2pXdVVj?oc=5)
+- [Les ateliers créatifs de Noël ont fait briller les yeux des enfants à La Ciotat - La Provence](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLU5KcUpoajRKaEZGQWZfdEhzRWpWdnJHSzJCS2pndXY2NFdHc1FYVm1RM2I3MHFqOXpmdHFnYXFiSDhmbDVWMEVMd3JJeEltcWNoclNNOW52NlRrRkxYVzhtS05JOVI2cXNhZzJWZkhTRGUyVkJWYmlMUDRFbjNkUjAxXzlpaTBVRWdMSWRHZEVhY29YakdJWE13UWUybEc3LS0yeDk0a29xMFlDMmo2VzUxVVA5emg1c2VFVEtQVmM1YmYtbmRKY29Ga2tWX1RXcnBnTw?oc=5)
+- [Spectacle en provençal et troupeau de moutons : revivez en images la descente des bergers qui a marqué le réveillon de Noël à Allauch - La Provence](https://news.google.com/rss/articles/CBMijgJBVV95cUxNc0NEcHpxNnFHdlBlUGR4NnpDWGFUNVM1QkNuY3djT0VsWTRyTHhNWTNqNE9iUnctSTJ1eXRnc3l6aDNjbjhpdmlpbUJlM2RYSWhyekNHYzd0d2N3ZE81TFNXVVZhNkMwR0Y5Qmd6RkZIYkZidXg3dlFQandDV0ZkamJNbnp1UUJJWkI0OGFtU29hMXFGRFlGbUhfN2pabE81SFNQc3RicV9BQjRWUnd6c1hRclBfb0hyZzktdnlabnViQVVnVlBJTGEyUlFYMFZfZnRqdHlFb3BwX0gxTFgtbGY2RmVEQ2w2cEFWVnQ1WHJiaTNpaEpJcGlSSDBVdE9lVndFUDlGVG1rZEl2UGc?oc=5)
+- [Le pape prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël - La Provence](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVEJVQWpKZnphU05NdmRka1p1YTF4SDdLU3JtYTU0b1lQcFZNVEtXRGtjWW02d3VaVFJXWl9BMnoyNjJlaklQcDU3NFVJd0w4UVNCS3JNUkpQZlZ5UF9sanJTbEQzTF81WHduX0VNZl96ZVREMTkwOTltdXNwTllGT1huX3NZSG5XSkFNUHhzYnpKMG5oY3FZTS1qRWp5bHhNN0lJOVhnMFFRMnlUVnpnWHE5aG9zbHI2NmZj?oc=5)
+- [Ukraine et Russie dénoncent des violations à l’approche de la fin de la trêve de Noël - La Provence](https://news.google.com/rss/articles/CBMixgFBVV95cUxOd2VwcVBIRzlUN05MMncwMUt6NkR1TE9xbjFFNHFCZ09rRG9MRUdscHFHelJzYnF2djNXNUZ0YThJZEdyZTNSSWZQWnpUV1ZJNGs3c0ltVXVVQ0ZULWQwaU1LVGFrbDhuTjhfY0FNVE9EUDZ3TXUzN1ViSVp4ajBsNG9NTTQtQ2phNDZjWTVTa21IcTRfQ0xEcnJaOGozeVk4dHJQbHRhLUNxbW1DUFNTSkxCOUMzU3JaYkEwVjg4LW4wWWtVNlE?oc=5)
+- [Neige, vent et inondations continuent de perturber le Noël des Américains - La Provence](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNekE2VC02M1QtRl90TlVaWElYd1k1aTlzdl9QRG5wVDVaWDBxTHFOR0IzS2tUMzNxRk43SXVRN1NhQW5SdUxLSUlzU3htTFQwVlVvVDlLRjh6V3hXdnNjRVN2ZmpKVGhoc0hwX1htcjUxRmxPSHE5dmdQMW4tRklwN3JWOC1GUkJRM05LY19QVTJmQ3AzYzg4OVhJZnNxMzJUU2xJbGNER3ExN2dDQ1g4NHRJbEo1b1FTaXdXQ283eWZMeE5ISUdKLUI3R2kycnZsSTY0?oc=5)
+- ["Tout ça pour des Pokémon" : Théo Griezmann, collectionneur et frère du joueur, porte plainte pour menaces de mort - La Provence](https://news.google.com/rss/articles/CBMijgJBVV95cUxNMnR3YVhOdUpjQ3RvWlVacWVDX3JSVVkyZjh5T0xPbUlsRllpTGJwbmdhREFIdW9sRlRyRy11M3Jrc25qLTVUVXVObmNmRExfQUhRaUh2cTNUOVVnM0dxT0JoYnRpV0tmaEJVVGc4SmFQSFlsaklhbVZCai1DVUtFMExCMDB5eDhlQ2JfQVlzMjg0QTIxU3NwOXpEZ2RMamtnaHRXRHdGSzhGSE9qVEJOLVBEd1lwbFdJUFlNMDBfYmhUQmpQRzVWXzBQM3UtVVloeUhvRlNfZ3Q1a2l1ZXJCYlNBaHJ3a3NWRDB1YS15R3lRRVU0LV9pbS1zWGdocjU3bkd4T2Nmc1BNZHVadkE?oc=5)
 - [Yémen : les Houthis s'emparent d'un sommet surplombant la ville clé de Taëz - La Provence](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjZaeHY0cEdrcWpWRmxfcDU5S2hfcW14RzlsSTBpaTNpY3ZNdk9mOGZBQjU4TGtqVnpkeEpNZmdkelJLWGoyZlhvRk9xRVBMSDJfSTNqZnVTUDNtZkNhTHF4YUZ1ZTJoZnVtNGdzbm00bGNEY0Jza3NzbjN0TXQydDhYdzd3RHU0dnZ6aEJGd2R0S0ZoSWRKQkdfanBzci1lZncyNk5KaWNudVNmUUdSUXZjS0xJUjV4M3hmUllsWDY0SndvTVR4eEV0d3RiYTBmWGc?oc=5)
-- [Repas de fin d’année : comment éviter la « crise de foie » ? - La Provence](https://news.google.com/rss/articles/CBMirAFBVV95cUxNNDZsVlVSUzlvUmR1dG00YlBqeWFjQm5TcWlEX2lVdFE5ZVFxemZuSjRNbUFyMU9GUzJwYl85TkRtQXlLODUyc3Vya1BjU1FMcm1iMExRcmFaeF9LcVBOZ09DUGJpUW9Nck5GalQ5cUc2dFFJdTQ1aXJPckxDZGpmVmNxMXFlMWJZbGg3clptQTVpd2xiUkJoQm1JdTc3b0lFSHluQkFnZUMxdXh3?oc=5)
-- [Lycées: face aux blocages, ces familles qui quittent à regret le public pour le privé - La Provence](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTjZxMFp5UGNfWVY4VVRsVTJRbG1PTlR2Q3JrQ2RDczNtaGxQeUJKcXNpU2R2ZTdrWDgxekhKUzlaRGdHaE1JSlgyXzNjRmJqdTBrYVlyQjZ2d3JFRjduZVFHczBhYXVwWGhCYTFNejIxZGttcWRrRlZWN1oyVlNTeVlIQ0t0NjBYUEJELTBKNnBTb3YtY092NWl1Rmg2OUIwU0lGSE50MXpTYXEybnVZeHg1bllpVUhQZ2JuZjNMUHd2ZUg0VVVsVGtJMXVoQzRMeGFST3ljNXRIX1NDcHAxYnpB?oc=5)
-- [Le bilan de la coulée de boue dans les Andes au Pérou s'alourdit à 61 morts - La Provence](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaktXRDUwSk8wUXo1WEctb0RIYUJkdmZ6bTk0SC0xUUVzSUJLb2pUdm1Xd09HVDlkbEsxcmlBcnFFZjQwRE02UUVsVTZQTXg0WFA3MGx3MDg0YjRVOUxQbGNBQXFvOEdwaTgxQ3luSk9BSjAxOC1ha3pNRno4SEVGaF96TVBWYjF6aTFYZnlwRFROQ0IxRm9hdkNsUVl6MG5ESDVxYUlVeGZYYzA5enZ4ZFpWNmpZamMzNzI1RzF4Y1Fsa1k5UzM5TkVDaGJZTUM1SlpGWGRB?oc=5)
+- [Trump n'opposera pas son veto à la loi de restriction des exportations de puces - La Provence](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZGRWYVpwNHZmV1JWWlVBeDNmOXMxWmdyOWw1NGNYbFl1UzI2aE1KNFpibXhmblQ4WEpwZUdOSG8ycXlxNTJqR2dmRFktaHVRQnRGMXNTUktPTjdTTkkycnBhTXIxdGI0NFc1dzdlcFE4U3ZXaldDdEVuVlFYMEE0TVFPNjZJazJfN1pDYndLckV3dHp6R1RyM0NJQzk3WHFWQ2hDZ1A3WUxob3REU3lNWDMtaUhxRHh3M0JxSnNmMkQzdThUdDVIajRUWHY1c3FyaFRBTF94T19YZnc?oc=5)
+- [Kiev frappée par des missiles russes dès la fin de la trêve de Noël - La Provence](https://news.google.com/rss/articles/CBMizAFBVV95cUxQSWpJalhnZ2lRdFhXb3J4ekZPdTRGLTc2Ri1iZFNkS0JjTmlwYTdMRmdzOFA5VEtfR3lVYXAxYUw4TWo4NTBjMFg4Y1p2UWtLZGFtY2pUXzVUZUNNSjNPOXdXOGFmYnJSV29kWXVWNGY1cmZmM2pvYWx3WVpwWU9WQnBIeVVpV3JZM25kM19LSmQyUjFKNUU5UEt6bHlZTGNnT19IRFJlYUhXajl2emRZM2hocVo5LWFpSnZvVXItcVFFS2RiLTFMY1pvOFI?oc=5)
+- [Une crèche monumentale à Marignane composée de santons grandeur nature - La Provence](https://news.google.com/rss/articles/CBMijgJBVV95cUxOMUp0U2ZOTVpVVnBrRkxud05YOTBCZFBseTBPU3pGcXZiM0lTcURxY2tQX1lhV1hWU1FMVEFIUksxdnJGOW5PUnJUcVdVaFVJV1kzcThjTXBLOG5DZ2M4cnNpelZweS10MGd4MEVMUGFPelUwUlY5NjJGZVlrM0Q3QWpTSW53VmZYdUswS1BNWmpncWNRcjJKRWFCTzh0bUNFRXpTYmVlVXdNSW5ya3JrT0Y1SDAzX0VfVldLRjhBUUZYTnJrXzBCRG94OWJXTG9yRVI3RnlYSlc1dmpWSzZSNVFmQlM0eS1hdm9fdlpiVFJrYUgxb2JtdmV3UVZ5Wk1Sd18xeXk5NExUY2gzanc?oc=5)
 
 ### L'Insoumission（不屈法国官方媒体）
-- **标题**：[Mais où cherchent-ils à nous emmener ? Retour sur la répression du 19 décembre - L'insoumission](https://news.google.com/rss/articles/CBMib0FVX3lxTE5VVjZIdE41cTRESmpqcE9hT0RSaG9aajB2cDBGVy1GSEo5NC1ueDhwbm14OEp0aDR2dTRDNkEyN0NMV3R1VS01bUNSNG9vVE5kdVB2b0wySE14c0JUMHdueTROY2dkcGN5TzlXcGgzMA?oc=5)
-  - **记者名**：未署名 | 2026-12-24T16:43:53+00:00
-  - **摘要**：Mais où cherchent-ils à nous emmener ? Retour sur la répression du 19 décembre L'insoumission
+- *自上次运行以来无新更新*
 
 ### Le Média（媒体）
-- **标题**：[Et si le véritable chantage, c’était de nous imposer Noël en famille ?](https://www.lemediatv.fr/emissions/2026/et-si-le-veritable-chantage-cetait-de-nous-imposer-noel-en-famille-XePRPDFDSo6k8Tgtyjm7sA)
-  - **记者名**：未署名 | 2026-12-24T09:56:09+00:00
-  - **摘要**：Tonton lâche une remarque raciste entre deux huîtres. Vous lui répondez et c’est vous qui gâchez le réveillon. À partir de la polémique autour des propos de Mathilde Panot, qui ont tant choqué Marine Le Pen, Marion Lopez déconstruit le mythe
+- *自上次运行以来无新更新*
 
 ### Libération（解放报）（付费墙：仅报标题）
-- [Quand vous leur parlez de santé, les IA diagnostiquent ce que vous voulez entendre, quitte à vous mettre en danger](https://www.liberation.fr/societe/sante/quand-vous-leur-parlez-de-sante-les-ia-diagnostiquent-ce-que-vous-voulez-entendre-20261224_N5UZXTATYZC2DIYHWXEAB7ST7M/)
-- [Infanticide à Pantin : l’une des jumelles défenestrée est morte, la garde à vue de l’ex-compagnon de leur mère prolongée](https://www.liberation.fr/societe/police-justice/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-20261223_KBM4HJKLHZHAFIR6WWRDSYMPIY/)
-- [Cyberattaque : un système de messagerie du ministère de l’Intérieur ciblé](https://www.liberation.fr/societe/police-justice/cyberattaque-un-systeme-de-messagerie-du-ministere-de-linterieur-cible-20261224_ZDGGT6ZFV5HK3CQIPZ6GMEUHPA/)
-- [Derrière ces vidéos racistes sur de prétendues menaces sur Noël, vues des millions de fois, un vaste réseau de désinformation](https://www.liberation.fr/checknews/derriere-ces-videos-racistes-sur-de-pretendues-menaces-sur-noel-vues-des-millions-de-fois-un-vaste-reseau-de-desinformation-20261224_3BZLWMNHJFAEHDU5NB2F7SY44U/)
-- [En Allemagne, un ancien criminel devient chef de cabinet au ministère de la Justice du Land de Saxe-Anhalt](https://www.liberation.fr/international/europe/en-allemagne-un-ancien-criminel-devient-chef-de-cabinet-au-ministere-de-la-justice-du-land-de-saxe-anhalt-20261224_UDCN6HGU2BEQ5JOXXOJ5A6YD3M/)
-- [Début d’une trêve de Noël fragile entre l’Ukraine et la Russie, des violations évoquées de part et d’autre](https://www.liberation.fr/international/europe/debut-de-la-treve-de-noel-entre-la-russie-et-lukraine-apres-une-journee-de-frappes-russes-massives-20261224_MWPUINECAVA27JENYCY3CQD6T4/)
-- [Après Maricarmen Abiscal à Madrid, l’expulsion d’une nonagénaire à Athènes émeut la Grèce](https://www.liberation.fr/international/europe/apres-maricarmen-abiscal-a-madrid-lexpulsion-dune-nonagenaire-a-athenes-emeut-la-grece-20261224_KJOTJENNAJAIBJBINEWEQPNYMI/)
-- [Cancer du pancréas : après la plainte de Valérie Paecht, Emmanuel Macron annonce un accord avec le laboratoire du Rasonque](https://www.liberation.fr/societe/sante/cancer-du-pancreas-apres-la-plainte-de-valerie-paecht-lexecutif-accentue-sa-pression-sur-le-laboratoire-du-rasonque-20261224_ILXMGW2II5A5FK4TSI5NTQ2LMU/)
-- [Présidentielle 2027 : après l’attaque raciste de Lisieux, la gauche pointe les dangers de l’extrême droite](https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/)
-- [Au moins 30 personnes tués par des «hommes armés» non identifiés dans l’est du Burkina Faso](https://www.liberation.fr/international/afrique/au-moins-30-personnes-tues-par-des-hommes-armes-non-identifies-dans-lest-du-burkina-faso-20261224_4437QCFNW5BP7JA5LR7ZPDNLII/)
-- [En Ukraine, sans électricité mais en famille : «La Russie n’a pas réussi à tuer l’esprit de Noël»](https://www.liberation.fr/international/europe/en-ukraine-sans-electricite-mais-en-famille-la-russie-na-pas-reussi-a-tuer-lesprit-de-noel-20261224_JIMKQB23OVHV5LRXJ5ZLUM3EHQ/)
-- [Jouets de Noël : la Chine monopolise toujours le marché français](https://www.liberation.fr/economie/jouets-de-noel-la-chine-monopolise-toujours-le-marche-francais-20261224_LV7HURODMNB6RO5PUBGFECHOSU/)
-- [Infanticide à Pantin : «S’en prendre aux enfants pour atteindre la mère, une forme de violence qui va créer chez elle une détresse immense»](https://www.liberation.fr/societe/infanticide-a-pantin-sen-prendre-aux-enfants-pour-atteindre-la-mere-une-forme-de-violence-qui-va-creer-chez-elle-une-detresse-immense-20261224_BM53T3LGBFCBLIEPH3XKRDNOSU/)
+- [Espèces protégées et ventes sous le manteau : dans les coulisses de Terraristika, plus grande foire mondiale de reptiles et amphibien](https://www.liberation.fr/environnement/animaux/especes-protegees-et-ventes-sous-le-manteau-dans-les-coulisses-de-terraristika-plus-grande-foire-mondiale-de-reptiles-et-amphibien-20261225_IKDVJYXMGJG2JIY3HJKTN2XWYA/)
+- [Trafic d’espèces sauvages : vénal et viral](https://www.liberation.fr/idees-et-debats/editorial/trafic-despeces-sauvages-venal-et-viral-20261225_GCM4MEU235BN7AN5IKUG46E3LQ/)
+- [Athlétisme : mort à 28 ans du sprinteur sud-africain Clarence Munyai](https://www.liberation.fr/sports/athletisme-mort-a-28-ans-du-sprinteur-sud-africain-clarence-munyai-20261225_AN3J6ASRMBCVJBPIJKMGTJPKUM/)
+- [El Niño au Pérou : un nouveau bilan de 73 morts dans la coulée de boue à San Gabán](https://www.liberation.fr/international/amerique/el-nino-au-perou-54-morts-dans-une-nouvelle-coulee-de-boue-dans-les-andes-20261223_DDQ3MABEV5D4PBO3CCRQKBNBLM/)
+- [Val-de-Marne : une fusillade à Villejuif fait un mort et un blessé en pleine rue](https://www.liberation.fr/societe/police-justice/val-de-marne-une-fusillade-a-villejuif-fait-un-mort-et-un-blesse-en-pleine-rue-20261225_KNCKYSC72FBOVC7DOQQDTGSZZA/)
+- [Cancer du pancréas : «Je suis la plus heureuse du monde», le combat victorieux de Valérie Paecht pour l’accès au Rasonque](https://www.liberation.fr/societe/sante/cancer-du-pancreas-lacces-au-rasonque-cest-le-plus-cadeau-de-noel-que-jai-pu-recevoir-se-rejouit-valerie-paecht-20261225_JN6NAU3BAJBQDB4LYKIXDIJDYQ/)
+- [L’engin volant abattu en Finlande est «probablement» un missile russe chargé d’explosifs, selon Helsinki](https://www.liberation.fr/international/europe/lengin-volant-abattu-en-finlande-est-probablement-un-missile-de-croisiere-russe-charge-dexplosifs-selon-helsinki-20261225_KDXJ4R5BQZGZ5BGJPQ65TYNKBY/)
+- [Epidémies de grippe et de Covid : oui au vaccin et aux arrêts de travail](https://www.liberation.fr/societe/sante/epidemies-de-grippe-et-de-covid-oui-au-vaccin-et-aux-arrets-de-travail-20261225_AREYSKIIYZHXPPOPKBCSOIHZQA/)
+- [Quotas de HLM : Vincent Jeanbrun, père Noël des villes hors la loi](https://www.liberation.fr/societe/logement/quotas-de-hlm-vincent-jeanbrun-pere-noel-des-villes-hors-la-loi-20261225_V4VTS7R44BEWBN44FIKQCRYT6U/)
+- [Jusqu’à 30 °C à Tel-Aviv : Israël affiche des records de chaleur pour fin décembre](https://www.liberation.fr/environnement/climat/jusqua-30-c-a-tel-aviv-israel-affiche-des-records-de-chaleur-pour-fin-decembre-20261225_52S45754DJAWFO3MUNMZZJP42M/)
+- [François Sureau, écrivain et avocat : «Nous vivons dans l’Ehpad des idées politiques»](https://www.liberation.fr/idees-et-debats/francois-sureau-ecrivain-et-avocat-nous-vivons-dans-lehpad-des-idees-politiques-20261225_WMSJYRF7FBHOXGB2JQVAZ5ZDOM/)
+- [Deux personnes meurent noyées à Ploemeur, près de Lorient, la veille de Noël](https://www.liberation.fr/societe/deux-personnes-meurent-noyees-a-ploemeur-pres-de-lorient-20261225_GGJ7TFAAXNCQ3E7H4KJIWL6VXE/)
+- [Le fleuve Paraguay atteint un niveau record à Asunción du fait des pluies liées à El Niño, le bilan humain s’alourdit](https://www.liberation.fr/international/amerique/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino-20261225_2A2QZJGKXZAPZA5LTDYJTLZPBM/)
+- [«Ce sera un nouveau tournant pour le pays» : en Serbie, une présidentielle cruciale pour le mouvement étudiant](https://www.liberation.fr/international/europe/ce-sera-un-nouveau-tournant-pour-le-pays-en-serbie-une-presidentielle-cruciale-pour-le-mouvement-etudiant-20261225_BKL33FELJZCYRHOLJJYTXRLRVM/)
+- [Mort de la cinéaste hongroise Márta Mészáros, conteuse de destins féminins sous l’ère soviétique](https://www.liberation.fr/culture/cinema/mort-de-la-cineaste-hongroise-marta-meszaros-conteuse-de-destins-feminins-sous-lere-sovietique-20261225_W3ONFKUL3NCIDB5V4R6UFHJ5HU/)
+- [RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa](https://www.liberation.fr/international/afrique/rdc-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa-20261225_VZCHWXDA3FDJZCFC26HGEX2J7I/)
+- [François-Henri Désérable, auteur : fin palet](https://www.liberation.fr/portraits/francois-henri-deserable-auteur-fin-palet-20261225_N4G2ZAOXS5EETD24ZVOXOOOYVQ/)
+- [Présidentielle 2027 : François Hollande publie une vidéo de vœux aux allures de clip de campagne](https://www.liberation.fr/politique/presidentielle-2027-francois-hollande-publie-une-video-de-voeux-aux-allures-de-clip-de-campagne-20261225_E3NSIVMDC5HOVAQ5VEEKOYGC54/)
+- [Cadeaux de Noël : la revente démarre, sur fond de pouvoir d’achat en berne](https://www.liberation.fr/economie/cadeaux-de-noel-la-revente-demarre-sur-fond-de-pouvoir-dachat-en-berne-20261225_EB22QX6BJNDEHBO5TQZEB6BIGM/)
+- [A Colombey-les-Deux-Eglises, la maison du général de Gaulle au cœur d’une querelle d’héritage : «Le but, c’est d’éviter qu’elle tombe entre de mauvaises mains»](https://www.liberation.fr/politique/a-colombey-les-deux-eglises-la-maison-du-general-de-gaulle-au-coeur-dune-querelle-dheritage-le-but-cest-deviter-quelle-tombe-entre-de-mauvaises-mains-20261225_VCZ2CTHQDZEUZA6JCE2MOHBH24/)
+- [Appellations d’origine protégées : les Etats-Unis accusés de «voler» la France aux «mille fromages»](https://www.liberation.fr/environnement/agriculture/appellations-dorigine-protegees-les-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-20261225_IRLAND5K3JHWBGYPJUFHVWDD5E/)
+- [«On s’est tous retrouvés sous l’eau» : une vague hors norme emporte 17 personnes à Anglet](https://www.liberation.fr/societe/on-sest-tous-retrouves-sous-leau-une-vague-hors-norme-emporte-17-personnes-a-anglet-20261225_TKIUAZEKJJFMDJUWNBWLGLNTOU/)
+- [L’Ukraine et la Russie dénoncent des violations à l’approche de la fin de la trêve de Noël](https://www.liberation.fr/international/europe/lukraine-et-la-russie-denoncent-des-violations-a-lapproche-de-la-fin-de-la-treve-de-noel-20261225_ENORLMV5GVGDRFUEG4I4CFRNUU/)
+- [Réveillon de Noël dans un Ehpad du Val-d’Oise : «La nuit, tu es seule avec toi-même, s’il y a un problème»](https://www.liberation.fr/economie/reveillon-du-noel-dans-un-ephad-du-val-doise-la-nuit-tu-es-seule-avec-toi-meme-sil-y-a-un-probleme-20261225_ZVI4EFBVOVHWVKAGBT5NUOQZ6I/)
+- [Japon : le principal portail numérique gouvernemental visé par une cyberattaque](https://www.liberation.fr/economie/economie-numerique/japon-le-principal-portail-numerique-gouvernemental-vise-par-une-cyberattaque-20261225_FTTQD5WBCBDRHH2ECE6ERWKLGA/)
+- [Non Tibo InShape, caresser un tigre, même pour la bonne cause, n’est pas un geste anodin](https://www.liberation.fr/lifestyle/hightech/non-tibo-inshape-caresser-un-tigre-meme-pour-la-bonne-cause-nest-pas-un-geste-anodin-20261225_S6CWGPLDOZELLASDCUTQE6KX7Q/)
+- [Chutes d’Orbán et de Nétanyahou, guerre d’Ormuz, remontada de Lula… Ce qui a marqué l’année 2026 dans le monde](https://www.liberation.fr/plus/numeros-speciaux/chutes-dorban-et-de-netanyahou-guerre-dormuz-remontada-de-lula-ce-qui-a-marque-lannee-2026-dans-le-monde-20261225_CM6ON7N36VGJ5OQNVTPSUHMOGQ/)
+- [«Je n’ai pas à vous obéir comme ça» : à Saint-Denis, de vifs échanges entre Bally Bagayoko et des élues lors d’un conseil municipal](https://www.liberation.fr/politique/je-nai-pas-a-vous-obeir-comme-ca-a-saint-denis-de-vifs-echanges-entre-bally-bagayoko-et-des-elues-lors-dun-conseil-municipal-20261225_IQLIEIOEYNGFNMKESXN4LEH47A/)
+- [Epidémie de bronchiolite : cet hiver, des tout-petits mieux immunisés mais des hôpitaux encore éprouvés](https://www.liberation.fr/societe/sante/epidemie-de-bronchiolite-cet-hiver-des-tout-petits-mieux-immunises-mais-des-hopitaux-encore-eprouves-20261225_O6QOKJMES5ACHLCE5MO3VFMS7M/)
+- [Pour les Chagossiens déplacés à Maurice, un droit de visite en attendant le droit au retour : «Tout ce qu’on demande, c’est retourner où nos ancêtres sont nés»](https://www.liberation.fr/international/afrique/pour-les-chagossiens-deplaces-a-maurice-un-droit-de-visite-en-attendant-le-droit-au-retour-tout-ce-quon-demande-cest-retourner-ou-nos-ancetres-sont-nes-20261225_TGRE6IFZTVDATH7FLA7IOLJPBM/)
+- [Suspicion de cyberattaque contre le site de télépaiement des amendes, l’accès à la plateforme suspendu](https://www.liberation.fr/economie/economie-numerique/suspicion-de-cyberattaque-contre-le-site-de-telepaiement-des-amendes-lacces-a-la-plateforme-suspendu-20261225_OAML32H5AJAGDP7QOMLC6HROD4/)
+- [«Harry Potter» : HBO sort la com et remise la critique au placard pour une série très enfantine promise au succès](https://www.liberation.fr/culture/series/harry-potter-la-serie-avec-hbo-max-une-com-magique-et-la-critique-au-placard-20261225_GATZSMBMVVC5PIZHCL2TAUSWWI/)
+- [«On est obligés de trouver des palliatifs» : après les blocages des lycées, des élèves se tournent vers le soutien scolaire pour combler le retard](https://www.liberation.fr/societe/education/on-est-obliges-de-trouver-des-palliatifs-apres-les-blocages-des-lycees-des-eleves-se-tournent-vers-le-soutien-scolaire-pour-combler-le-retard-20261225_VA6VGE5XWNGYTOBX5T7NCBBS5I/)
 - [«Pourquoi le monsieur a voulu nous écraser ?» Après une agression raciste contre trois enfants à Lisieux, la famille se confie à «Libération»](https://www.liberation.fr/societe/pourquoi-le-monsieur-a-voulu-nous-ecraser-apres-une-agression-raciste-contre-trois-enfants-a-lisieux-la-famille-se-confie-a-liberation-20261223_4HFVZ4UUIFELLDVJUKWG3K3G6Q/)
-- [Identité de «Marcel» révélée : l’enseignant porte plainte pour menaces de mort](https://www.liberation.fr/societe/education/identite-de-marcel-revelee-lenseignant-porte-plainte-pour-menaces-de-mort-20261224_3TVMQIZS6BDXPFEU63E3QX7ZHQ/)
-- [Au moins 27 morts dans un attentat-suicide au Pakistan](https://www.liberation.fr/international/asie-pacifique/au-moins-27-morts-dans-un-attentat-suicide-au-pakistan-20261224_E53EMFBAQVHWPDWK55BC5JWWJE/)
-- [SpaceX reconnait avoir limité les capacités de Starlink en Ukraine et mis en danger les civils face aux attaques russes](https://www.liberation.fr/international/spacex-reconnait-avoir-limite-les-capacites-de-starlink-en-ukraine-et-mis-en-danger-les-civils-face-aux-attaques-russes-20261224_OLYFSYSFYJHC5EGQIWHV7KZC6I/)
-- [Loi SRU : le ministère du Logement a demandé aux préfets de limiter les sanctions](https://www.liberation.fr/societe/logement/loi-sru-le-ministere-du-logement-a-demande-aux-prefets-de-limiter-les-sanctions-20261224_L5CWHRCGRJGHTO7C5HMPDPJQVA/)
-- [Feu vert au remplissage des bassines à Sainte-Soline, un arrêt «démocratiquement lamentable» selon les opposants](https://www.liberation.fr/environnement/agriculture/feu-vert-au-remplissage-des-bassines-a-sainte-soline-un-arret-democratiquement-lamentable-selon-les-opposants-20261224_2AJOMP4HPVCXPCXHMJSLXWDEGE/)
-- [El Niño au Pérou : 61 morts dans une nouvelle coulée de boue dans les Andes](https://www.liberation.fr/international/amerique/el-nino-au-perou-54-morts-dans-une-nouvelle-coulee-de-boue-dans-les-andes-20261223_DDQ3MABEV5D4PBO3CCRQKBNBLM/)
-- [«Papa chanteur, papa violeur» : des activistes Femen font irruption sur scène pendant un concert de Jean-Luc Lahaye à Paris](https://www.liberation.fr/culture/musique/papa-chanteur-papa-violeur-des-activistes-femen-font-irruption-sur-scene-pendant-un-concert-de-jean-luc-lahaye-a-paris-20261224_MT2B54IDJVBW7PXMULUYF5Q6SE/)
-- [Gens du voyage : après la mobilisation dans le Morbihan, le jeune Denzel passera bien Noël en famille](https://www.liberation.fr/societe/gens-du-voyage-apres-la-mobilisation-dans-le-morbihan-le-jeune-denzel-passera-bien-noel-en-famille-20261224_ORZP7GK6RRAOVPA653LJTEALN4/)
-- [«Il y en a qui sont capables de croire qu’il est vegan» : des éleveurs d’Auvergne-Rhône-Alpes en croisade contre le loup d’Intermarché](https://www.liberation.fr/environnement/animaux/il-y-en-a-qui-sont-capables-de-croire-quil-est-vegan-des-eleveurs-dauvergne-rhone-alpes-en-croisade-contre-le-loup-dintermarche-20261224_IKFFLG6TIBCMJCYZHQ2AGCVV4M/)
-- [Piratage de la Commission de la carte de presse : le suspect de 19 ans placé sous contrôle judiciaire et convoqué devant la justice en février 2027](https://www.liberation.fr/societe/un-suspect-interpelle-pour-la-cyberattaque-visant-la-commission-de-la-carte-de-presse-20261223_XIQPAQCUYZF7FJRRF64VDT3VJE/)
-- [«Je n’en peux plus de ces minorités» : trois associations portent plainte contre Cyril Hanouna pour transphobie](https://www.liberation.fr/societe/je-nen-peux-plus-de-ces-minorites-trois-associations-portent-plainte-contre-cyril-hanouna-pour-transphobie-20261224_3KOPD4XIVBAFHJTV2QKRYN5H6U/)
-- [Polynésie française : la tempête Zita ralentit mais conserve son intensité](https://www.liberation.fr/environnement/depression-zita-en-polynesie-francaise-plusieurs-iles-en-vigilance-rouge-des-centaines-devacuations-et-des-sites-touristiques-fermes-20261223_2TVRCAFSTFDWXJCY2GXMTWPPRM/)
-- [Foie gras, raisins secs, chocolats... Comment éviter le drame pour nos animaux de compagnie à Noël](https://www.liberation.fr/environnement/animaux/foie-gras-raisins-secs-chocolats-comment-eviter-le-drame-pour-nos-animaux-de-compagnie-a-noel-20261224_N4QSP73QNJHDBFCN4IARDZIF6Q/)
-- [«Novo», le magazine culturel en 120 visages](https://www.liberation.fr/culture/livres/novo-le-magazine-culturel-en-120-visages-20261224_5ZWKFSRMQBCO3HURJSZN7KA3YQ/)
-- [Ils préfèrent faire Noël entre amis : «Cette année, on se préserve»](https://www.liberation.fr/lifestyle/intimites/ils-preferent-faire-noel-entre-amis-cette-annee-on-se-preserve-20261224_DWLAZGBJVRHNZMRRUAGS7VIYVU/)
+- [«Un immense gâchis» : le BHV, célèbre grand magasin parisien, fermera définitivement le 27 décembre](https://www.liberation.fr/economie/conso/un-immense-gachis-le-bhv-celebre-grand-magasin-parisien-fermera-definitivement-le-27-decembre-20261225_EEVPPJSDNBG47LKAH3BEZWYDTQ/)
+- [Junior Mesa, Sault, Findom… Qu’est-ce qu’on écoute à Noël ?](https://www.liberation.fr/culture/musique/junior-mesa-sault-findom-quest-ce-quon-ecoute-a-noel-20261225_BR4LI6UKFJHHPM2LJUNBXW2OI4/)
+- [Mon angoisse de Noël : «Je ne veux pas que mon père ou ma mère se sente lésé, moins aimé ou moins important que l’autre»](https://www.liberation.fr/lifestyle/parentalites/mon-angoisse-de-noel-je-ne-veux-pas-que-mon-pere-ou-ma-mere-se-sente-lese-moins-aime-ou-moins-important-que-lautre-20261225_YI5OVHC74VBNTHWNJHDL7R5EQE/)
+- [Mémoire des paysages : «En forêt, on marche très souvent sur des anciennes terres agricoles»](https://www.liberation.fr/environnement/biodiversite/memoire-des-paysages-en-foret-on-marche-tres-souvent-sur-des-anciennes-terres-agricoles-20261225_LCX72JRNUJBUHBIK3THNJOMWBY/)
 
 ## 新增第三部分（The Guardian 英国原版）
 ### The Guardian（英国原版）
-- **标题**：[Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense](https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc)
-  - **记者名**：Lucy Mangan | 2026-12-24T22:00:34+00:00
-  - **摘要**：Comedians wear bonnets, beat each other up with rolled-up newspapers and play Poor Pussy. If this festive daftness gets a full series, I’ll sue for emotional distress A disclaimer: I am evaluating the programme Celebrity Parlour Games as a one-off piece of nonsense designed for the Christmas schedu…
-- **标题**：[‘A weird lost format’: inside the UK’s last dedicated cassette shop](https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop)
-  - **记者名**：Hannah Al-Othman North of England correspondent | 2026-12-24T13:00:24+00:00
-  - **摘要**：Mars Tapes in Manchester sees new wave of young people buying cassettes as an alternative – or in addition – to streaming music With the rise in CDs, then streaming, and a concurrent resurgence in vinyl, cassettes are seen by many as a thing of the past: an inconvenient and outdated medium. But in…
-- **标题**：[Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?](https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building)
-  - **记者名**：David Smith in Washington | 2026-12-24T16:49:27+00:00
-  - **摘要**：Democrats have vowed to investigate the sale of the American Red Cross building to the president’s library foundation, which already faces legal challenge Donald Trump’s plan to buy the historic headquarters of the American Red Cross for his presidential library foundation has been branded “patentl…
-- **标题**：[Au revoir, Emily in Paris – the frothy fantasy so comforting it left me in the foetal position](https://www.theguardian.com/tv-and-radio/2026/dec/24/au-revoir-emily-in-paris-ending-comfort-tv)
-  - **记者名**：Rebecca Liu | 2026-12-24T12:00:23+00:00
-  - **摘要**：After a champagne-fuelled joyride, the marketing exec bids adieu. But this was so much more than ambient trash – even if the final chapter includes a Mamma Mia holiday I remember the bright red beret, the mean local Parisians, the attempted yet ultimately ineffective Rosetta Stone French course on…
-- **标题**：[How Christians and the Manchester counterculture came together to protect a communist at Christmas](https://www.theguardian.com/uk-news/2026/dec/24/manchester-historic-sanctuary-campaign-viraj-mendis)
-  - **记者名**：Chris Osuh | 2026-12-24T13:00:23+00:00
-  - **摘要**：Story of Viraj Mendis, who feared he would be killed in Sri Lanka in the mid-1980s, and the sanctuary campaign that shielded him for 760 days, is being preserved It was the moment Christians joined forces with inner-city counterculture to shield a communist at Christmas. Forty years on, in an era o…
-- **标题**：[2026 from inside the newsroom with editor-in-chief Katharine Viner](https://www.theguardian.com/news/video/2026/dec/24/2026-from-inside-the-newsroom-with-editor-in-chief-katharine-viner)
-  - **记者名**：Katharine Viner, Nosheen Iqbal, Laurence Topham, David Levene, Saskia Collette… | 2026-12-24T09:00:03+00:00
-  - **摘要**：From the dramatic US attacks on Venezuela and Iran to the conviction of Russell Brand and the aggressive rise of AI – the past 12 months have seen a dizzying array of shocking news headlines. To help make sense of it all, the Guardian's editor-in-chief, Katharine Viner, speaks to Nosheen Iqbal abou…
-- **标题**：[Public warning needed as vulnerable people turn to AI chatbots, says Mind](https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind)
-  - **记者名**：Ian Sample Science editor | 2026-12-24T17:00:28+00:00
-  - **摘要**：UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI chatbots and provide guidance on the safest wa…
-- **标题**：[Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist](https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist)
-  - **记者名**：Ben Quinn Political correspondent | 2026-12-24T16:00:27+00:00
-  - **摘要**：Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government Reform UK has created a blocklist of “anti-Reform” charities and organisations including Oxfam, Shelter and the children’s commissioner and requested that its representatives not eng…
-- **标题**：[Trump says he will approve crackdown on Chinese access to advanced AI chips](https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military)
-  - **记者名**：Keely Aouga in Washington and agencies | 2026-12-25T00:33:24+00:00
-  - **摘要**：President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chi…
-- **标题**：[Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension](https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia)
-  - **记者名**：Sam Jones and agencies | 2026-12-25T02:59:32+00:00
-  - **摘要**：Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow…
+- **标题**：[Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness](https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness)
+  - **记者名**：Jack Seale | 2026-12-25T22:10:04+00:00
+  - **摘要**：Amanda sets out to host the most bougie-cool Christmas soiree ever – and, of course, it’s carnage! She’s the comedy gift that may never stop giving It’s Christmas Eve in a quite nice part of north-west London, and Amanda (Lucy Punch) has driven her somewhat challenging mother Felicity (Joanna Lumle…
+- **标题**：[This year I spoke out about predatory behaviour – and discovered an army of people who care | Lucy Beaumont](https://www.theguardian.com/commentisfree/2026/dec/25/lucy-beaumont-channel-4-christmas-message-predatory-behaviour)
+  - **记者名**：Lucy Beaumont | 2026-12-25T15:05:55+00:00
+  - **摘要**：I want to see workplaces where you can raise a concern – and be listened to. If someone trusts you with something difficult, help them This is a transcript of Channel 4’s alternative Christmas message 2026 I love everything about Christmas – falling asleep in front of the TV with all the twinkly li…
+- **标题**：[Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout](https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc)
+  - **记者名**：Leah Harper | 2026-12-25T21:10:02+00:00
+  - **摘要**：This grittier wartime prequel is set against blitz rubble and sirens. But there is still so much love and compassion at every turn – it will even tug on the most robust heartstrings In many households, it simply wouldn’t be Christmas without Call the Midwife. Since 2012, it has been a festive const…
+- **标题**：[Love Naturally review – Richard Curtis’s animal documentary is tawdry and irritating](https://www.theguardian.com/tv-and-radio/2026/dec/25/love-naturally-review-richard-curtis-bill-nighy-animal-documentary-bbc)
+  - **记者名**：Sarah Dempster | 2026-12-25T16:35:57+00:00
+  - **摘要**：Poor Bill Nighy … why did he agree to appear in this asinine romance-based wildlife show? It seems to exist only to fill a gap in Christmas schedules “Hello,” says Bill Nighy, wearily. He’s here to tell us about the love lives of animals, because it’s Christmas and the script from which he is compe…
+- **标题**：[We can be heroes: the inspiring people we met around the world in 2026](https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026)
+  - **记者名**：Guardian reporters | 2026-12-25T13:00:53+00:00
+  - **摘要**：From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out Edwin Lusichi had planned on being a priest. As a young man, he left his Kenyan countryside home for the capital city to join a s…
+- **标题**：[Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable](https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review)
+  - **记者名**：Michael Hogan | 2026-12-25T10:45:50+00:00
+  - **摘要**：​Bigger, better and far more fun than the films, the starry (and goosebump-inducing) new series about The Boy Who Lived casts a spectacular spell indeed It’s been six years and 40,000 auditions in the making. It cost a reported £20m an episode. Trailers called it “the most eagerly awaited series in…
+- **标题**：[100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target](https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target)
+  - **记者名**：Andrew Gregory Health editor | 2026-12-25T18:06:22+00:00
+  - **摘要**：Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients were d…
+- **标题**：[Nato to bolster defences after suspected Russian missile shot down over Finland](https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland)
+  - **记者名**：Jane Clinton | 2026-12-25T22:54:57+00:00
+  - **摘要**：Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “W…
+- **标题**：[King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity)
+  - **记者名**：Geneva Abdul | 2026-12-25T15:10:36+00:00
+  - **摘要**：Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional…
+- **标题**：[‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave](https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock)
+  - **记者名**：Alexandra Topping Political correspondent | 2026-12-25T13:00:54+00:00
+  - **摘要**：Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a week Neil Kinnock has joined senior politicians in urging Andy Burnham to overhaul paternity leave, admitting that he regrets not having spent more time with his children. Ahead of the publi…
+- **标题**：[Potent US Christmas storm knocks out power and disrupts travel](https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas)
+  - **记者名**：Edward Helmore | 2026-12-25T15:00:48+00:00
+  - **摘要**：Fights delayed or cancelled as forecasters warn of falling temperatures after intense rain in central and eastern US More than 230,000 homes and businesses were without power in the American north-east on Christmas morning, and more than 1,200 flights are delayed and 320 cancelled across the countr…
+- **标题**：[No money, no homes, no hope: Nepal flood survivors despair at slow progress](https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress)
+  - **记者名**：Hannah Ellis-Petersen in Delhi and Gaurav Pokharel in Devighat | 2026-12-25T05:00:43+00:00
+  - **摘要**：Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs Thousands of families in Nepal are still without proper housing more than three months after devastating floods wiped away entire villages, as anger at the government mounts…
+- **标题**：[Kinshasa floods kill at least 115 as clogged rivers in DR Congo burst their banks](https://www.theguardian.com/environment/2026/dec/26/kinshasa-floods-deadly-clogged-rivers-overflow-dr-congo)
+  - **记者名**：Agence France-Presse | 2026-12-26T01:43:49+00:00
+  - **摘要**：Downpour causes landslides and widespread havoc in the huge city that is stricken with poor drainage and infrastructure Four days of torrential rain have flooded the Democratic Republic of the Congo’s capital Kinshasa, sweeping away roads, burying homes in mud and killing at least 115 people, offic…
+- **标题**：[Italian town votes on granting rights to bees as sentient beings in European first](https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe)
+  - **记者名**：Damien Gayle Environment correspondent | 2026-12-25T14:00:56+00:00
+  - **摘要**：Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the Amazon and is spreading…
+- **标题**：[Wham!’s Last Christmas becomes UK Christmas No 1 for third time](https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1)
+  - **记者名**：Geneva Abdul | 2026-12-25T15:30:56+00:00
+  - **摘要**：Group’s hit song tops festive singles chart on 10th anniversary of George Michael’s death Wham! have secured this year’s UK Christmas No 1 with their festive classic Last Christmas, coinciding with the 10th anniversary of George Michael’s death. Michael and his fellow Wham! star, Andrew Ridgeley, h…
+- **标题**：[Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027](https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027)
+  - **记者名**：Julia Kollewe | 2026-12-25T13:00:53+00:00
+  - **摘要**：Inflation has stymied sales in southern England as talk of a ‘quiet property crash’ in London splits opinion The “tale of two halves” in the British property market is forecast to carry on into 2027, with prices in northern England and Scotland expected to keep rising – but warnings of a “silent ho…
+- **标题**：[Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027](https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans)
+  - **记者名**：Richard Luscombe | 2026-12-25T13:00:53+00:00
+  - **摘要**：Next month could see un-crewed return of Boeing’s Starliner as timeline looms over Trump’s directive to land Americans on the moon A problematic crew capsule back from the dead, a new home for the world’s most powerful rocket and an ambitious orbital rendezvous featuring next-generation moon lander…
+- **标题**：[The party that went wrong: I ate some cake. Then some more. Suddenly I was catatonic](https://www.theguardian.com/lifeandstyle/2026/dec/25/the-party-that-went-wrong-i-ate-some-cake-then-some-more-suddenly-i-was-catatonic)
+  - **记者名**：Fanny Johnstone | 2026-12-25T12:00:53+00:00
+  - **摘要**：My crush had left the celebration with another woman, and there was nothing to do but console myself. But what was actually in the cake? This party was going to be a corker. Our hosts’ mum was away and it was at a massive house in London. Also, this guy that I was potty about was going to be there…
+- **标题**：[The gift that changed me: I opened the music box – and was suddenly in another world](https://www.theguardian.com/lifeandstyle/2026/dec/25/the-gift-that-changed-me-i-opened-the-music-box-and-was-suddenly-in-another-world)
+  - **记者名**：Remona Aly | 2026-12-25T14:00:55+00:00
+  - **摘要**：As a child, the jewellery box my father gave me fired my imagination. The roses in my garden were no longer just roses, but where flower fairies lived There’s a whisper of my seven-year-old self whenever I look at the musical jewellery box my dad gave me as a surprise gift in 1985. I traced the cas…
+- **标题**：[Phone sick: can a weekend away at a silent retreat calm my algorithm-addled brain?](https://www.theguardian.com/lifeandstyle/2026/dec/26/phone-sick-can-a-weekend-away-at-a-silent-retreat-calm-my-algorithm-addled-brain)
+  - **记者名**：Caitlin Cassidy | 2026-12-25T14:00:56+00:00
+  - **摘要**：There are no clocks here. The striking of a gong in the morning announces it’s time for ‘mindful movement’ My world is, by design, never silent. Walking, bathing, cooking, exercising, even sleeping – every moment has music or the dulcet tones of a man on a podcast in the background explaining the f…
+- **标题**：[From Robert Pattinson to Grand Theft Auto VI: it’s the 2026 pop culture quiz](https://www.theguardian.com/culture/2026/dec/26/grand-theft-auto-vi-robert-pattinson-2026-pop-culture-quiz-trivia)
+  - **记者名**：Steph Harmon and Sian Cain | 2026-12-25T14:00:56+00:00
+  - **摘要**：Consider yourself a bit of a culture expert? Test your knowledge with the Guardian’s pop quiz Continue reading...
+- **标题**：[Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026](https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026)
+  - **记者名**：Dominik Diamond | 2026-12-25T10:00:49+00:00
+  - **摘要**：Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapse It’s been strange writing this year’s Diamond Family Review of the Year. For much of 2026 I have felt like we’re teetering on the edge of…
+- **标题**：[So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope | Jonathan Freedland](https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia)
+  - **记者名**：Jonathan Freedland | 2026-12-25T05:00:45+00:00
+  - **摘要**：Three unwise men – Netanyahu, Orbán and Trump – got their electoral deserts, while populists lost out in Brazil and Serbia. Amid the festive lights, let’s take the wins When it comes to following annual traditions, some years are easier than others. I am only partly referring to the festivities cur…
+- **标题**：[Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher](https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit)
+  - **记者名**：Helen Pilcher | 2026-12-25T12:00:52+00:00
+  - **摘要**：A forced smile might lift a flagging festive spirit, but research tells us it can eventually bring out your inner Scrooge IT’S CHRISTMAS! The season of compulsory cheer, when even the most determined grinch is expected to crack a smile. For me, that means saying “cheese” for the 14th family photo a…
+- **标题**：[2026: a year in political cartoons – from a slithering Nigel Farage to the rise of AI | Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings](https://www.theguardian.com/commentisfree/2026/dec/25/2026-year-political-cartoons-nigel-farage-rise-ai)
+  - **记者名**：Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings | 2026-12-25T07:00:47+00:00
+  - **摘要**：Our cartoonists look back at a year of covering a new PM and emerging tech threats – along with old favourites Trump and Farage If it has been a tumultuous year for writers, Guardian cartoonists have also been obliged to draw on all their ingenuity and dexterity to keep up with an unceasing news ag…
+- **标题**：[The best year: In 1986, my lab made a discovery that would change our understanding of life | Paul Nurse](https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes)
+  - **记者名**：Paul Nurse | 2026-12-25T06:00:45+00:00
+  - **摘要**：A moonshot experiment proved that human and yeast cells were controlled by similar genes – which are shared, therefore, by all life forms in between When the Guardian asked me to write something about my “best year” in scientific research, I thought back over the years I have worked on cells, the b…
+- **标题**：[What other tests can you do on Boxing Day? | Jess Harwood](https://www.theguardian.com/commentisfree/picture/2026/dec/26/what-other-tests-can-you-do-on-boxing-day)
+  - **记者名**：Jess Harwood | 2026-12-25T14:00:55+00:00
+  - **摘要**：Did anything get hacked during Christmas lunch? Continue reading...
+- **标题**：[The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial](https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human)
+  - **记者名**：Editorial | 2026-12-25T17:30:01+00:00
+  - **摘要**：Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of…
+- **标题**：[Clare Balding will give a new lease of life to Desert Island Discs | Letters](https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs)
+  - **记者名**：Guardian Staff | 2026-12-25T17:27:00+00:00
+  - **摘要**：Brigid Reid and Jacqueline Douglas respond to the news that Clare Balding will be the next presenter of the Radio 4 show Your editorial on Desert Island Discs ( 18 December ) says that Clare Balding, its new host, “is sure to have a Thermos mug of tea, with milk and sugar – her luxury item when she…
+- **标题**：[Give Infinite Jest a go at your book club | Letter](https://www.theguardian.com/books/2026/dec/25/give-infinite-jest-a-go-at-your-book-club)
+  - **记者名**：Guardian Staff | 2026-12-25T17:29:00+00:00
+  - **摘要**：David Foster Wallace’s novel speaks in astounding ways to modern life, writes Jack Chellman Ioan Marc Jones writes about the joy of book clubs ( Kink, wine or walking: which of the new book clubs is right for you?, 19 December ). As someone who co-hosts reading groups with institutions such as the…
+- **标题**：[Replacing the House of Lords has to be done the right way | Letters](https://www.theguardian.com/politics/2026/dec/25/replacing-the-house-of-lords-has-to-be-done-the-right-way)
+  - **记者名**：Guardian Staff | 2026-12-25T17:30:00+00:00
+  - **摘要**：Readers respond to plans to reform the UK parliament’s upper chamber and the king’s intervention on the topic Much has been written in recent days about the expertise of the House of Lords and the risk to good scrutiny of the government if it is lost ( Andy Burnham stands his ground over plan to ab…
+- **标题**：[OpenAI’s rogue model must do better, just like me | Brief letters](https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me)
+  - **记者名**：Guardian Staff | 2026-12-25T17:26:00+00:00
+  - **摘要**：Wayward AI and school reports | Dirty drinking | Clint Eastwood | Health queries | Church donation | Nominative determinism I was delighted to hear the poetic creativity of OpenAI’s latest rogue model described by its creators as “unexpected goal drift” ( OpenAI shuts down test model after it creat…
+- **标题**：[Punch’s monkey looks back at 2026: the Stephen Collins cartoon](https://www.theguardian.com/lifeandstyle/picture/2026/dec/25/punchs-monkey-looks-back-at-2026-the-stephen-collins-cartoon)
+  - **记者名**：Stephen Collins | 2026-12-25T10:30:50+00:00
+  - **摘要**：Monkey see, monkey who? Continue reading...
+- **标题**：[Australia v New Zealand: third men’s cricket Test, day one – live](https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates)
+  - **记者名**：Geoff Lemon (now) and Jonathan Howcroft (later) | 2026-12-26T02:59:58+00:00
+  - **摘要**：Updates from the Boxing Day Test at the MCG Get our newsletter The Spin | Get in touch on email New Zealand confirm their moves: Rae keeps his spot, though it might have been Fisher if not for a slight injury, so they’ve gone with the durable man. Duffy gone as well. Henry and Jamieson return. Aust…
+- **标题**：[United in struggle: how Lausanne, another Ineos club, also sit rock bottom](https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom)
+  - **记者名**：Billy Munday | 2026-12-25T22:30:04+00:00
+  - **摘要**：Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’es…
+- **标题**：[The real vs the phoney: in a frightening year, sport mattered more than ever | Barney Ronay](https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever)
+  - **记者名**：Barney Ronay | 2026-12-25T17:00:01+00:00
+  - **摘要**：Through transcendence and connection, sport was the light in a dark, worried world – it’s never been more important OK, thanks for that, Christmas. Off you go then. You’re sure you’ll be all right here? If we just leave you on this bench, slumped into your beard, hat askew, stinking of sherry, meat…
+- **标题**：[De Zerbi says Tottenham must spend in January to keep up with competition](https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition)
+  - **记者名**：David Hytner | 2026-12-25T22:30:05+00:00
+  - **摘要**：‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the squad after the brus…
+- **标题**：[‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far](https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far)
+  - **记者名**：Guardian sport | 2026-12-25T08:00:48+00:00
+  - **摘要**：The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consistency. We’ve produced some…
+- **标题**：[Clarence Munyai, South Africa’s 200m record holder, dies aged 28](https://www.theguardian.com/sport/2026/dec/25/clarence-munyai-south-africa-200m-record-holder-dies-aged-28)
+  - **记者名**：Agencies | 2026-12-25T15:38:56+00:00
+  - **摘要**：He ran 19.69 and later won African championship bronze Family say ‘passing has left a great void in our hearts’ Clarence Munyai, South Africa’s national 200 ⁠metres record holder, has died at the age of ⁠28, his ⁠family have ​said. Munyai set the record in 2018, clocking ⁠19.69 seconds in Pretoria,…
+- **标题**：[‘We don’t mind being underdogs up north’: Alex Sanderson smiling again as Sale Sharks bite back](https://www.theguardian.com/sport/2026/dec/25/rugby-union-prem-sale-gloucester-alex-sanderson)
+  - **记者名**：Aaron Bower | 2026-12-25T11:00:52+00:00
+  - **摘要**：Wins over Leinster and Leicester have lifted the mood: Sale are targeting the Prem playoffs before hosting Gloucester If you are looking for some Christmas cheer across the Prem this festive period then there are few places quite as jovial as Sale Sharks right now, a reality that would have defied…
+- **标题**：[Lowly trainer aims for fairytale Christmas gift with Kingofthefrontier at Aintree](https://www.theguardian.com/sport/2026/dec/25/lowly-trainer-john-dawson-fairytale-christmas-gift-kingofthefrontier-aintree-horse-racing)
+  - **记者名**：Greg Wood | 2026-12-25T11:00:50+00:00
+  - **摘要**：John Dawson saddled his first winner outside point-to-point racing only a year ago but has a Group One prize in his sights The most heartwarming story of the 2026 festive season on the racecourse begins, appropriately enough, at Charm Park. John Dawson’s gelding Hydromatic was the 6-4 favourite for…
+- **标题**：[Epstein scandal to continue in 2027 after Congress overrides Trump veto](https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans)
+  - **记者名**：Victoria Bekiempis | 2026-12-25T12:00:54+00:00
+  - **摘要**：Political and legal experts say voters will want concrete results after passage of Epstein Files Transparency Act II The Jeffrey Epstein controversy is set to continue in 2027 with Democrats going on the offensive and Republicans potentially rejecting an intransigent Donald Trump as he appears comm…
+- **标题**：[Alarm at US building new Jerusalem embassy on Palestinian land](https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land)
+  - **记者名**：Andrew Roth in Jerusalem | 2026-12-25T06:00:44+00:00
+  - **摘要**：Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no greater illustration o…
+- **标题**：[Most Britons uncomfortable over use of smart glasses, poll finds](https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds)
+  - **记者名**：Robert Booth, UK technology editor | 2026-12-25T06:00:45+00:00
+  - **摘要**：Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer…
+- **标题**：[Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role](https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs)
+  - **记者名**：Edward Helmore | 2026-12-25T16:49:53+00:00
+  - **摘要**：Pentagon chief accused of abuse of power as evangelical Christian Ryan Higgins appointed as director of new office Pete Hegseth, the secretary of defense, has named an evangelical Christian activist with a reported history of making homophobic and racist comments to head the Pentagon’s newly create…
+- **标题**：[Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
+  - **记者名**：Chris Baraniuk | 2026-12-25T05:00:46+00:00
+  - **摘要**：Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-whi…
+- **标题**：[‘They call us cut and flop merchants’: into the groove with the ancient craft of hedgelaying](https://www.theguardian.com/environment/2026/dec/25/hedgelaying-course-ancient-craft-conservation)
+  - **记者名**：Sandra Laville | 2026-12-25T06:00:46+00:00
+  - **摘要**：A course in a skill that dates back to the bronze age brings stories, solace and wildlife encounters After three hours, there is a rhythm developing. Cut near the base of the stem at a 45-degree angle, insert a billhook to prise open the split, flop the trunk down across the soil bank, still attach…
+- **标题**：[Former head of civil service says he is ‘big into’ power of AI to transform state](https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai)
+  - **记者名**：Rowena Mason Whitehall editor | 2026-12-25T05:00:45+00:00
+  - **摘要**：Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service…
 - **标题**：[Several UK festive swims cancelled over new water safety guidelines](https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines)
-  - **记者名**：Press Association | 2026-12-24T18:29:53+00:00
+  - **记者名**：Geneva Abdul | 2026-12-25T09:45:58+00:00
   - **摘要**：Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar events last year. Swims in Carmarthenshire, Cornwall and Cumbria have all referenced…
-- **标题**：[Man arrested over fatal stabbing of 17-year-old boy in south-east London](https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london)
-  - **记者名**：Priya Bharadia | 2026-12-24T18:55:36+00:00
-  - **摘要**：Nineteen-year-old held on suspicion of murder after Archie Cruxton found with stab wounds following car crash A 19-year-old man has been arrested on suspicion of murder after a 17-year-old boy was found with stab wounds following a car crash in south-east London. The Metropolitan police said the ma…
-- **标题**：[Index on Censorship blocked by countries named on its ‘tyrant of the year’ list](https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list)
-  - **记者名**：Geneva Abdul | 2026-12-24T18:00:30+00:00
-  - **摘要**：Non-profit’s chief executive says political youth movements in Serbia and Nepal may explain ‘unprecedented’ response Index on Censorship said it had been blocked in Vietnam and Turkey after publishing its “tyrant of the year” list and had faced threats that it had reported to UK police. The London-…
-- **标题**：[Kate says need for connection ‘never greater’ in Christmas message](https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message)
-  - **记者名**：Press Association | 2026-12-24T23:31:04+00:00
-  - **摘要**：Princess of Wales hails ‘greatest gift’ of supporting others during television broadcast of her annual carol service The Princess of Wales has said the “need for genuine human connection has never been greater” in a Christmas message. Catherine said there were “times when grief, illness, loneliness…
-- **标题**：[Stunning supermoon lights up Christmas Eve sky](https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018)
-  - **记者名**：Patrick Daly | 2026-12-24T13:51:01+00:00
-  - **摘要**：Met Office says December’s ‘cold moon’, which was at its fullest at 1.28am, was the closest to the Earth of 2026 Those up early – or possibly up late from the night before – were treated to a glowing supermoon in the sky on Christmas Eve . In the early hours, the night sky was lit up by what foreca…
-- **标题**：[‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward](https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward)
-  - **记者名**：Seham Tantesh in Gaza and Tess McClure | 2026-12-24T12:00:24+00:00
-  - **摘要**：Al-Sahaba is one of few operational neonatal intensive care units in Gaza, and doctors face impossible decisions to help babies survive In the white-panelled room lie seven small arcs, beeping. Each one holds a newborn, some of them tiny with prematurity, others yellow with extreme levels of jaundi…
-- **标题**：[If the Commonwealth must change to survive, what could it become?](https://www.theguardian.com/world/2026/dec/24/if-the-commonwealth-must-change-to-survive-what-could-it-become)
-  - **记者名**：Aamna Mohdin Community affairs correspondent | 2026-12-24T15:00:27+00:00
-  - **摘要**：Visions for the future of the institution range from a shining example of reparative justice to an opportunity for shared buying power Will the Commonwealth survive? The answers to that question are almost as varied as its membership. But there is broad agreement on one thing: something needs to ch…
-- **标题**：[I’ve been stressed for weeks ahead of Christmas. How do I tolerate my intolerable family? | Leading questions](https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-stress-how-do-i-tolerate-my-intolerable-family)
-  - **记者名**：Eleanor Gordon-Smith | 2026-12-24T14:00:28+00:00
-  - **摘要**：Behind the wreathed doors a lot of people feel like you do, writes advice columnist Eleanor Gordon-Smith. Don’t let your family’s expectations become your own Read more Leading questions How do I tolerate an intolerable family? I have never sat comfortably with my adopted parents and sister, and se…
-- **标题**：[Overstuffed? How to reduce that bloated feeling when you’re too full at Christmas](https://www.theguardian.com/lifeandstyle/2026/dec/25/overstuffed-how-to-reduce-that-bloating-feeling-when-youre-too-full-at-christmas)
-  - **记者名**：Natalie Parletta | 2026-12-24T23:00:36+00:00
-  - **摘要**：Washing the dishes, playing games and sipping tea can all help when your waistband feels tight, and there are plenty of ways to prevent it too Get our weekend culture and lifestyle email ’Tis the season when an extra serving can be hard to resist. Being tempted by a wafer-thin after-dinner mint may…
-- **标题**：[‘Collective independence’: how one UK department store has bucked the trend to thrive](https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving)
-  - **记者名**：Sarah Butler | 2026-12-24T10:00:02+00:00
-  - **摘要**：Jarrolds of Norwich works with local businesses to boost their profiles and offer unusual products and services The restaurants and coffee shops are buzzing, there’s a crowd in the basement perusing local food and drink gifts and teenagers in Santa hats are excitedly scanning the Norwich City footb…
-- **标题**：[‘Taking control back’: the local communities prepping for climate catastrophe](https://www.theguardian.com/environment/2026/dec/24/community-resilience-prepping-nature-climate-breakdown)
-  - **记者名**：Joe Pinner | 2026-12-24T15:10:04+00:00
-  - **摘要**：From first aid lessons to food sharing, people across the UK are joining forces to build resilience in face of climate breakdown When Polly Kemp heard that a local charity wanted people in her area to revive the street WhatsApp groups and community spirit of the Covid lockdowns, it was exactly what…
-- **标题**：[Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?](https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow)
-  - **记者名**：Linda Geddes | 2026-12-24T11:45:47+00:00
-  - **摘要**：Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth, scientists have documented a similarly puzzling behaviour…
-- **标题**：[We need longer tables to counter hate crime in the UK – not higher walls | Aamna Mohdin](https://www.theguardian.com/commentisfree/2026/dec/24/hate-crime-uk-community-sarah-mullally-archbishop-canterbury)
-  - **记者名**：Aamna Mohdin | 2026-12-24T14:00:28+00:00
-  - **摘要**：Interfaith work, particularly around food, bears fruit. What if we invested as seriously in bringing communities together as we do in protecting them from attack? Earlier this month, as Westminster pored over Hope for Britain , Andy Burnham’s 10-year plan, I was across the Thames at Lambeth Palace,…
-- **标题**：[Who runs Britain? Andy Burnham assisted by Tigger, two chatterboxes and a suck-up | Emma Brockes](https://www.theguardian.com/commentisfree/2026/dec/24/who-runs-britain-andy-burnham-lucy-powell-cabinet)
-  - **记者名**：Emma Brockes | 2026-12-24T10:00:06+00:00
-  - **摘要**：Lucy Powell reveals a UK cabinet exhibiting all the characters one might find in a lively school classroom – and I find I like them more Very occasionally, life gives us an opportunity to think of politicians as regular people and to preserve against cynicism – the very idea! It is probably wise to…
-- **标题**：[Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley](https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco)
-  - **记者名**：Nils Pratley | 2026-12-24T13:33:50+00:00
-  - **摘要**：After rejecting four earlier offers from the same bidders, the company is about to become another gift for foreign buyers Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals Business live – latest updates Pass the Rizlas for a celebratory Golden Virginia and let’s b…
-- **标题**：[The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea](https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted)
-  - **记者名**：Ben Child | 2026-12-24T11:58:18+00:00
-  - **摘要**：While some fans were treated to an extra scene after the credits of the latest Marvel instalment, others were left baffled and sitting around until the cleaners turned up. What was Disney thinking? Spoiler warning: contains details on Avengers: Doomsday’s post-credit sequence For nearly two decades…
-- **标题**：[A mystery in my apartment building offered a twist on the Christmas story | Yahia Lababidi](https://www.theguardian.com/commentisfree/2026/dec/24/baby-jesus-christmas-nativity)
-  - **记者名**：Yahia Lababidi | 2026-12-24T11:00:04+00:00
-  - **摘要**：When the baby Jesus went missing from our nativity scene, the ensuing explanations inspired some spiritual reflection A Christmas past, a rather curious crime was committed in the lobby of our apartment building in Florida: the theft of the infant Jesus. Whoever had made off with the little fellow…
-- **标题**：[Ella Baron on Christmas with Donald Trump – cartoon](https://www.theguardian.com/commentisfree/picture/2026/dec/24/ella-baron-christmas-donald-trump-cartoon)
-  - **记者名**：Ella Baron | 2026-12-24T14:52:02+00:00
-  - **摘要**：Continue reading...
-- **标题**：[Premier League: 10 things to look out for this weekend](https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend)
-  - **记者名**：Guardian sport | 2026-12-24T20:00:32+00:00
-  - **摘要**：History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but…
-- **标题**：[Fearless Tribe’s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash](https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook)
-  - **记者名**：Mark Ramprakash | 2026-12-24T20:00:32+00:00
-  - **摘要**：The Glamorgan batter excelled in the tricky No 3 spot and it would be cruel if illness ruled him out of the second Test England go into the second Test knowing the opportunity to win the series is here and now. They will be aware that when South Africa played Australia in Cape Town in October, Simo…
-- **标题**：[Manchester United can look to rivals Forest for a sane recruitment strategy](https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy)
-  - **记者名**：Will Unwin | 2026-12-24T18:00:30+00:00
-  - **摘要**：Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham Forest saw their opportunity and took it. It was a calculated risk, but the club…
-- **标题**：[‘Unfinished business’: Kyle Sinckler to join Saracens from Toulon on one-year deal](https://www.theguardian.com/sport/2026/dec/24/kyle-sinckler-saracens-toulon-england-rugby-union)
-  - **记者名**：Agence France-Presse | 2026-12-24T15:42:39+00:00
-  - **摘要**：Prop eligible again for England before 2027 World Cup ‘I left to improve my craft. It was my intention to return’ The England prop Kyle Sinckler will join Saracens from the French side Toulon on a one-year deal for the 2027-28 season, the English Prem club announced on Thursday. The tighthead prop,…
-- **标题**：[Jack Draper to miss Australian Open as he continues recovery from arm injury](https://www.theguardian.com/sport/2026/dec/24/tennis-jack-draper-misses-australian-open-arm-injury)
-  - **记者名**：Reuters | 2026-12-24T20:45:53+00:00
-  - **摘要**：Briton has not played since August due to bone bruising Draper plans to ‘build up gradually’ rather than play slam Jack Draper will miss the upcoming Australian Open as he works his way ⁠back from longstanding injury issues, the Briton announced via social media on Thursday. Draper has not competed…
-- **标题**：[Forget the Muppets: here are six winter sports movies to save your Christmas | Emma John](https://www.theguardian.com/sport/2026/dec/24/forget-the-muppets-here-are-six-winter-sports-movies-to-save-your-christmas)
-  - **记者名**：Emma John | 2026-12-24T14:00:27+00:00
-  - **摘要**：Winter sports are estranged enough from the British sporting vernacular that they seem – to my non-skiing, non-skating relatives – entirely fantastical Watching films has always been a communal activity in my family – watching sport, less so. The same group of people who will happily drape themselv…
-- **标题**：[Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’](https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter)
-  - **记者名**：Suzanne Wrack | 2026-12-24T12:17:26+00:00
-  - **摘要**：Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were forced out…
-- **标题**：[Cowboys’ CeeDee Lamb vents about NFL fines: ‘If you don’t want me here just say dat’](https://www.theguardian.com/sport/2026/dec/24/ceedee-lamb-dallas-cowboys-nfl-fines-200000)
-  - **记者名**：Agencies | 2026-12-24T19:05:42+00:00
-  - **摘要**：Lamb says he’s paid ‘well over’ $200,000 in fines Receiver says he has been fined for every game Five-time Pro Bowler tied for NFL lead in receptions Dallas Cowboys wide receiver CeeDee Lamb feels as though he has been in the giving spirit far too often – and we’re not just talking about the holida…
-- **标题**：[Planned strike by tube workers on New Year’s Eve called off](https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off)
-  - **记者名**：Priya Bharadia | 2026-12-24T18:16:54+00:00
-  - **摘要**：Union says it has secured ‘sufficient concessions’ from TfL amid dispute over a former worker’s dismissal A planned strike by London Underground workers on New Year’s Eve has been suspended. Members of the Transport Salaried Staffs’ Association (TSSA) union were due to strike on the Piccadilly line…
-- **标题**：[Make it easier for women to have babies, says Bridget Phillipson](https://www.theguardian.com/money/2026/dec/24/bridget-phillipson-women-more-babies-better-conditions-for-parents-parental-leave-birthrates)
-  - **记者名**：Alexandra Topping, Jessica Murray, Andrew Gregory and Denis Campbell | 2026-12-24T14:25:57+00:00
-  - **摘要**：Minister for women and equalities says declining fertility rate is ‘bad for society’ and will make planning public services harder in long run Ministers must invest in better-paid parental leave, childcare and maternal safety to prevent a demographic “catastrophe waiting to happen”, campaigners hav…
-- **标题**：[Dutch court bans sale of Meta smart glasses over personal privacy concerns](https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns)
-  - **记者名**：Associated Press | 2026-12-24T14:01:14+00:00
-  - **摘要**：Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and…
-- **标题**：[Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens](https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india)
-  - **记者名**：Saptarshi Ray in Kolkata | 2026-12-24T11:29:23+00:00
-  - **摘要**：Actor’s return after three-year hiatus leads to dawn screenings, flashmobs and a 40ft paper effigy at one event From Mumbai to the Malabar Coast, the multiplexes of Pune to the village halls of rural Punjab, Indian film fans are out in their droves because of the return of one man: Shah Rukh Khan.…
-- **标题**：[How Trump’s wall could flood the darkest skies on the US-Mexico border with light](https://www.theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light)
-  - **记者名**：Benjamin Swift in Boquillas del Carmen, Mexico | 2026-12-24T12:00:23+00:00
-  - **摘要**：Those living in the world’s largest international dark sky reserve worry about the impact on livelihoods and wildlife after the US high court allowed construction to resume The darkness of night is the only reprieve from the infernal Chihuahuan desert summers in Boquillas del Carmen, a village of c…
-- **标题**：[‘It’s an odd feeling to be studied by a wild animal’: life at a remote penguin research station in Antarctica](https://www.theguardian.com/environment/2026/dec/24/remote-penguin-research-station-antarctica-petrel-island)
-  - **记者名**：Joe Pinner | 2026-12-24T09:00:01+00:00
-  - **摘要**：Close encounters, a chick’s first cry and heartbreaking loss, one researcher describes the highs and lows of monitoring emperor and Adélie colonies on Petrel Island as Christmas approaches When Milan Chabin first heard the cry of a penguin chick, he knew it was a moment he would always remember. “I…
-- **标题**：[Could placing datacenters at sea avoid the environmental harms they pose on land?](https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms)
-  - **记者名**：Hilary Beaumont | 2026-12-24T12:00:22+00:00
-  - **摘要**：Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them. Datacenters on US soil ar…
-- **标题**：[Pedestrian, 18, dies after being hit by marked police car in south London](https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london)
-  - **记者名**：Priya Bharadia | 2026-12-24T20:47:19+00:00
-  - **摘要**：Man declared dead at scene of collision in Hayes Lane, Bromley An 18-year-old man has died after being hit by a police car in south London, with the police watchdog launching an investigation into the collision. The Metropolitan police said that at around 6pm on 23 December, two marked police vehic…
-- **标题**：[Russia summons former UK defence secretary Ben Wallace to military court](https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court)
-  - **记者名**：Ben Quinn Political correspondent | 2026-12-24T09:55:17+00:00
-  - **摘要**：Wallace says charge of ‘assisting terrorism’ is part of ‘rather desperate’ attempt to intimidate political opponents The former defence secretary Sir Ben Wallace said he had been told that he was scheduled to appear in a court in Moscow on Thursday, in what he described as a “desperate” tactic by R…
-- **标题**：[Race-fixers give greyhounds cocaine or tight jackets, documentary claims](https://www.theguardian.com/news/2026/dec/24/race-fixers-give-greyhounds-cocaine-or-tight-jackets-documentary-claims)
-  - **记者名**：Helena Horton and Rob Davies | 2026-12-24T09:00:02+00:00
-  - **摘要**：MPs call for Gambling Commission inquiry after undercover footage obtained by animal rights charity Greyhounds have been given cocaine to make them run faster, or put in undersized jackets and forced to run on treadmills before races to slow them down as part of race-fixing, a new documentary claim…
-- **标题**：[Labour MP hopes ‘justice will descend’ on thieves who stole his military service medals](https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals)
-  - **记者名**：Ben Quinn Political correspondent | 2026-12-24T10:10:41+00:00
-  - **摘要**：Former minister Al Carns hits out at ‘scum of the earth’ criminals as Tory peer offers £50,000 reward The Labour MP and veteran Al Carns has said he hopes a £50,000 reward will mean that “justice will descend” on thieves who stole 11 medals awarded to him during his military career. The medals, mar…
-- **标题**：[Two men found dead after bodies of three children located in search for missing boat off Tasmania](https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb)
-  - **记者名**：Ben Smee | 2026-12-25T02:23:50+00:00
-  - **摘要**：The men, aged 62 and 57, were among a group of five which set out from Bicheno to check cray pots on 23 December Get our breaking news email , free app or daily news podcast Authorities have found the bodies of two men who had been missing after a boating disaster off Tasmania’s east coast, followi…
-- **标题**：[26 Bolivian miners trapped by El Niño floods rescued after two days underground](https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground)
-  - **记者名**：Tiago Rogero South America correspondent | 2026-12-24T15:23:55+00:00
-  - **摘要**：One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomeno…
-- **标题**：[‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia](https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather)
-  - **记者名**：Ben Smee | 2026-12-25T02:43:10+00:00
-  - **摘要**：Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Australians have woken to heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid…
-- **标题**：[Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan](https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza)
-  - **记者名**：Emma Graham-Harrison in Jerusalem, Seham Tantesh in Gaza, and Lucy Swan | 2026-12-24T10:28:57+00:00
-  - **摘要**：Humanitarian supplies reaching territory are far below agreed minimum thresholds Israel has been choking off aid to Gaza for months, its own military data shows, keeping shipments far below minimum thresholds agreed under Donald Trump’s plan for the territory. That 20-point agreement the US preside…
-- **标题**：[What is a Santa rally and why does it happen?](https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets)
-  - **记者名**：Lauren Almeida | 2026-12-24T13:09:06+00:00
-  - **摘要**：The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve A “Santa rally” drove the UK’s stock market towards a record high on Christmas Eve, the last trading day before Christmas. The FTSE 100 share index – which tracks the biggest listed companies in the UK – rose b…
-- **标题**：[King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation](https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan)
-  - **记者名**：Mike McCahill | 2026-12-24T17:51:08+00:00
-  - **摘要**：The Bollywood star returns after a three-year break – starring alongside his daughter Suhana as he plays a hitman seeking vengeance Shah Rukh Khan’s all-star Christmas action extravaganza runs to three hours 20 minutes, because the success of March’s four-hour Dhurandhar sequel shows that overridin…
-- **标题**：[The 10 best folk albums of 2026](https://www.theguardian.com/music/2026/dec/24/the-10-best-folk-albums-of-2026)
-  - **记者名**：Jude Rogers | 2026-12-24T14:00:26+00:00
-  - **摘要**：Radie Peat offered endless, edifying depths, Sairie dazzled in shades of 1970s folk-rock, while Shovel Dance Collective’s epic endeavour cranked things up to 11 • More on the best music of 2026 • More on the best culture of 2026 A magical album in two distinct halves, showing the potential for cham…
-- **标题**：[Wintering by Katherine May audiobook review – finding joy in the season](https://www.theguardian.com/books/2026/dec/24/wintering-by-katherine-may-audiobook-review-finding-joy-in-the-season)
-  - **记者名**：Fiona Sturges | 2026-12-24T15:00:26+00:00
-  - **摘要**：A lyrical and evocative memoir that seeks warmth and comfort in the coldest months Not everyone loves winter. For some, the months from November to March represent too much clothing, an absence of light, carb cravings, reduced socialising and an upsurge in alcohol consumption. But in Wintering, the…
-- **标题**：[40 video games you may have missed in 2026](https://www.theguardian.com/games/2026/dec/24/40-video-games-you-may-have-missed-in-2026)
-  - **记者名**：Guardian Staff | 2026-12-24T10:00:04+00:00
-  - **摘要**：In the year of that big release, plenty of fantastic video games flew under the radar. Our games critics pick this year’s hidden gems • More on the best culture of 2026 PC Continue reading...
-- **标题**：[Márta Mészáros obituary](https://www.theguardian.com/film/2026/dec/24/marta-meszaros-obituary)
-  - **记者名**：Ronald Bergan | 2026-12-24T16:23:22+00:00
-  - **摘要**：Hungarian film director acclaimed for her intimate, skilful films on women’s lives and her homeland’s history Although female film directors have existed since the dawn of cinema, there is still debate about how the “female gaze” differs (if at all) from the male one. The films of Márta Mészáros, w…
-- **标题**：[‘Like cuddling an oversized fluffy teddy bear’: the best electric blankets and heated throws in the UK – tested](https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws)
-  - **记者名**：Emily Peck | 2026-12-24T10:00:15+00:00
-  - **摘要**：Whether you’re looking to cut energy bills or simply cosy up on the sofa, we put 36 warming blankets to the test • The best heated clothes airers Aside from hugging a fluffy hot-water bottle , sipping the Christmas whisky and ramping up the thermostat, an electric blanket or heated throw is the bes…
-- **标题**：[We still don’t know what ultra processed foods really are - video](https://www.theguardian.com/science/video/2026/dec/24/we-still-dont-know-what-ultra-processed-foods-really-are-video)
-  - **记者名**：presented by Madeleine Finlay , with Ian Sample , produced by Joshan Chana , vi… | 2026-12-24T12:06:08+00:00
-  - **摘要**：A new definition of ultra-processed foods has recently been announced by the US health secretary, Robert F Kennedy Jr, aiming to try and make it clearer what they are, but has it actually helped? The Guardian’s science editor Ian Sample joins Madeleine Finlay to discuss the new definition and what…
-- **标题**：[The gift that changed me – the 2ft dinosaur that gave me confidence on my first day at school](https://www.theguardian.com/lifeandstyle/2026/dec/24/the-gift-that-changed-me-the-2ft-dinosaur-that-gave-me-confidence-on-my-first-day-at-school)
-  - **记者名**：Dylan B Jones | 2026-12-24T12:00:25+00:00
-  - **摘要**：I was able to tell my new friends everything they needed to know about my massive brachiosaurus. It may have been eccentric – but so was I Growing up, I was a different kid. We lived in a fairly conservative village in the West Country. There was one pub with a mummified cat behind the bar and one…
-- **标题**：[Cocktail of the week: Three Sheets’ Christmas Irish coffee – recipe](https://www.theguardian.com/food/2026/dec/24/christmas-irish-coffee-recipe-cocktail-of-the-week-three-sheets)
-  - **记者名**：Max Venning | 2026-12-24T13:00:25+00:00
-  - **摘要**：A warming drink combining your favourite flavours of the festive season All the flavours of Christmas in a familiar after-dinner favourite. You’ll need to make the mince pie whiskey infusion the day before. Max Venning, co-founder, Three Sheets, London Continue reading...
-- **标题**：[How to turn Christmas leftovers into a brilliant Boxing Day brunch – recipe | Waste not](https://www.theguardian.com/food/2026/dec/24/how-to-turn-christmas-leftovers-into-a-brilliant-boxing-day-brunch-recipe-zero-waste-cooking)
-  - **记者名**：Tom Hunt | 2026-12-24T11:00:03+00:00
-  - **摘要**：A fabulous way to turn roasting tray odds and ends into a chewy-crisp patty Christmas Day leftovers are one of the season’s ultimate joys, especially when they’re crushed up and fried into a Boxing Day bubble and squeak. Anything goes, from brussels sprouts to roast jerusalem artichokes, but make s…
-- **标题**：[When the US banned Christmas](https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history)
-  - **记者名**：Rich Tenorio | 2026-12-24T13:00:24+00:00
-  - **摘要**：Puritans banned all Christmas observances for two decades in Massachusetts and fined revelers who defied it Utter the phrase ‘war on Christmas’ and chances are, you’ll think of secular Scrooges saying happy holidays. But there was a time – in colonial Massachusetts – when a successful anti-Christma…
-- **标题**：[Supermoon and Christmas Eve: photos of the day – Thursday](https://www.theguardian.com/news/gallery/2026/dec/24/supermoon-and-christmas-eve-photos-of-the-day-thursday)
-  - **记者名**：Matt Fidler | 2026-12-24T17:46:57+00:00
+- **标题**：[Iran designates Australian Navy as terrorist organisation in political retaliation](https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb)
+  - **记者名**：Cait Kelly | 2026-12-26T02:14:08+00:00
+  - **摘要**：Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a…
+- **标题**：[‘Kept in the dark’: family of woman shot dead by Oregon police demand answers](https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting)
+  - **记者名**：Sara Braun | 2026-12-25T19:15:56+00:00
+  - **摘要**：Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26 The family of a 26-year-old woman who was shot and killed by Oregon police while traveling for Christmas are demanding answers from law enforcement officials, who they claim have provided fe…
+- **标题**：[Queen, Bowie and the Beatles: British invasion sweeps Brazil’s carnival groups](https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos)
+  - **记者名**：Tom Phillips in Rio de Janeiro | 2026-12-25T08:00:47+00:00
+  - **摘要**：Street party bands inspired by the classic British music stars have been multiplying in recent years The unmistakable two-note bass line from David Bowie and Queen’s Under Pressure filled the auditorium in downtown Rio. But when the drums kicked in, it wasn’t Roger Taylor’s punchy rock beat driving…
+- **标题**：[Time and a great healer: Italy’s oldest doctor still practising aged 102](https://www.theguardian.com/society/2026/dec/25/italy-oldest-doctor-antonio-castracane)
+  - **记者名**：Angela Giuffrida in Villa Santa Maria | 2026-12-25T09:00:48+00:00
+  - **摘要**：Dr Antonio Castracane says he has patients that have been with him for more than 50 years and one, who is in her 70s, points out that he delivered her Entering Dr Antonio Castracane’s surgery is like stepping back in time. The spacious waiting room is neatly lined with wicker chairs, and in a glass…
+- **标题**：[Could an exit tax end Italy’s position as a haven for the super-rich?](https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni)
+  - **记者名**：Lauren Almeida | 2026-12-25T08:00:47+00:00
+  - **摘要**：Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising…
+- **标题**：[HMRC was owed £27bn in overdue tax this autumn amid economic squeeze](https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye)
+  - **记者名**：Joanna Partridge | 2026-12-25T08:00:47+00:00
+  - **摘要**：Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggling to find money to…
+- **标题**：[Christmas Day TV: Richard Curtis returns with a new romcom – and the leading lady is a penguin](https://www.theguardian.com/tv-and-radio/2026/dec/25/christmas-day-tv-richard-curtis-new-romcom)
+  - **记者名**：Hollie Richardson, Jack Seale, Leah Harper, Phil Harrison and Simon Wardell | 2026-12-25T06:20:44+00:00
+  - **摘要**：Bill Nighy narrates this gorgeous tale of animal romances. Plus: Call the Midwife goes back in time to 1939, while Mog gets into trouble. Here’s what to watch today 3.35pm, BBC One A female king penguin has a Bridget Jones moment. An unimpressed peacock jumping spider with “exceptionally high stand…
+- **标题**：[The 10 best experimental albums of 2026](https://www.theguardian.com/music/2026/dec/25/the-10-best-experimental-albums-of-2026)
+  - **记者名**：Safi Bugel | 2026-12-25T14:00:54+00:00
+  - **摘要**：Vanishing Twin find their sweet spot, Sofie Birch channels joy and the Tara Clerkin Trio push their spacey instrumentals into song-like forms • More on the best music of 2026 • More on the best culture of 2026 The first outing from Melbourne duo Synergy Trilogy is a collection of 11 lo-fi dream-pop…
+- **标题**：[Children’s and teens roundup – the best new picture books and novels](https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels)
+  - **记者名**：Imogen Russell Williams | 2026-12-25T12:00:51+00:00
+  - **摘要**：Memory and music; lost in Japan; Michael Rosen poems; a deadly game; a supernatural thriller and more Granny Is a Rockstar by Issy Emeney and Sandhya Prabhat, Templar, £7.99 Granny has always been a rockstar to Bonnie – but when her brain begins to play tricks on her, a visit from her old bandmates…
+- **标题**：[How to Begin by Edmund de Waal review – what does it take to become an artist?](https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist)
+  - **记者名**：Kathryn Hughes | 2026-12-25T07:00:48+00:00
+  - **摘要**：The ceramicist once again mines his extraordinary family history to uncover the story of a frustrated poet When Edmund de Waal was training to be a potter in the early 1980s, his teacher Geoffrey Whiting told him that “the first thirty thousand pots are the worst”. How to Begin is a book about two…
+- **标题**：[The 12 streams of Christmas – it’s the best TV shows to binge this break](https://www.theguardian.com/tv-and-radio/2026/dec/25/best-tv-shows-christmas-streaming)
+  - **记者名**：Hannah J Davies | 2026-12-25T12:00:54+00:00
+  - **摘要**：Evil Stephen Graham, sexy satanic panic, double Jamie Dornan – and a certain Harry Potter … here are a dozen TV delights to keep you going till the new year Presents have been opened and the recycling bin is already overflowing with paper that won’t be collected for three weeks: happy Christmas! It…
+- **标题**：[The Christmas I broke the rules: I had Covid and spent the day alone, with a vegan cheeseboard](https://www.theguardian.com/food/2026/dec/25/the-christmas-i-broke-the-rules-i-had-covid-and-spent-the-day-alone-with-a-vegan-cheeseboard)
+  - **记者名**：Leah Harper | 2026-12-25T07:00:45+00:00
+  - **摘要**：After testing positive for the virus, I called my mother and told her to abandon the Christmas pudding for two. Could I get some classic festive food delivered to my flat? I could not ... I always thought that if I were to spend Christmas alone, it would be because I’d packed up my mince pies and t…
+- **标题**：[10 great UK winter walks with a cosy pub en route](https://www.theguardian.com/travel/2026/dec/21/10-great-uk-winter-walks-with-cosy-pub)
+  - **记者名**：Sarah Baxter, Ed Douglas, Natalie Berry, Ben Lerwill, Sara Hudston, Amy-Jane Be… | 2026-12-25T12:11:01+00:00
+  - **摘要**：From the Devon coast to the Highland glens, our writers share scenic circular rambles that blow away the Christmas cobwebs and end with festive cheers Start/end Kirkham The pub Stone Trough Inn Distance 6-8 miles Duration 3 hours; 4-5 hours with detours Continue reading...
+- **标题**：[The gift that changed me: my mother made me a recipe book for my 21st – and gave me a new sense of self](https://www.theguardian.com/lifeandstyle/2026/dec/25/the-gift-that-changed-me-my-mother-made-me-a-recipe-book-for-my-21st-and-gave-me-a-new-sense-of-self)
+  - **记者名**：Fanny Johnstone | 2026-12-25T05:00:45+00:00
+  - **摘要**：The cookbook was both family history and culinary education. I was pretty messy at the time, but it provided an interesting glimpse into where my life could go When I turned 21 in 1989, my mother gave me a beautiful hand-bound book called Recipes for My Daughter . Her initials were debossed on the…
+- **标题**：[‘Open the window afterwards’: how festive candles and incense could be a health risk](https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk)
+  - **记者名**：Linda Geddes | 2026-12-25T11:00:51+00:00
+  - **摘要**：Study of London homes finds everyday use of scented products – while cosy – can significantly affect air quality Had the three wise men been shopping for gifts today, they might have plumped for a frankincense reed diffuser or a myrrh-scented candle, rather than chunks of aromatic tree resin. From…
+- **标题**：[What should gardeners do at Twixmas? Take a breath and relish the peace](https://www.theguardian.com/lifeandstyle/2026/dec/25/what-should-gardeners-do-at-twixmas-take-a-breath-and-relish-the-peace)
+  - **记者名**：Alice Vincent | 2026-12-25T11:00:50+00:00
+  - **摘要**：Instead of planting seeds and cleaning tools, I’ll be taking a moment to enjoy what I’ve already got Have you noticed how Christmas, as a one-day-event-that-takes-over-six-weeks-of-our-lives thing, has shuffled forward? Obviously the shops start bringing in festive tat as soon as the plastic Hallow…
+- **标题**：[Chilly dips and a playful prince: photos of the day – Christmas Day](https://www.theguardian.com/news/gallery/2026/dec/25/chilly-dips-and-snowy-scenes-photos-of-the-day-christmas-day)
+  - **记者名**：Pejman Faratin | 2026-12-25T15:19:18+00:00
   - **摘要**：The Guardian’s picture editors select photographs, updated throughout the day, from around the world Continue reading...
-- **标题**：[What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse](https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia)
-  - **记者名**：Josh Taylor Technology reporter | 2026-12-24T14:00:27+00:00
-  - **摘要**：Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire Get our breaking news email , free app or daily news podcast A Melbourne developer’s Grand Theft Auto-esque game with a detailed virtual reconstruction of his home city gi…
-- **标题**：[When will house prices stop falling in Australia? Your burning property questions, answered](https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin)
-  - **记者名**：Luca Ittimani | 2026-12-24T14:00:26+00:00
-  - **摘要**：As property prices in Australia’s capital cities and elsewhere continue dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking news email , free app or daily news podcast Australia’s biggest property price drop in decades is set to…
-- **标题**：[Bodies of three children found in search for missing boat off Tasmania’s east coast](https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast)
-  - **记者名**：Guardian reporters | 2026-12-24T08:50:31+00:00
-  - **摘要**：Police say the group of five, including children aged 11, 12 and 14, was checking cray pots when it set out from Bicheno Get our breaking news email , free app or daily news podcast The bodies of three children have been found during a major search operation for a group of five people after a boat…
-- **标题**：[Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened](https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates)
-  - **记者名**：Taz Ali | 2026-12-24T14:06:53+00:00
-  - **摘要**：Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security serv…
-- **标题**：[Hegseth reportedly approves Pentagon support for ICE deportation flights](https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights)
-  - **记者名**：Edward Helmore and agency | 2026-12-24T22:56:45+00:00
-  - **摘要**：Internal memo said military brass had approved 800 flight mission hours for support for next year Pete Hegseth , the US defense secretary, has approved Pentagon support of US Immigration and Customs Enforcement ( ICE ) deportation flights from the US next year, according to reports on Thursday. An…
-- **标题**：[Christmas storm brings snow and rain and threatens US holiday travelers](https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us)
-  - **记者名**：Keely Aouga and agencies | 2026-12-24T22:30:27+00:00
-  - **摘要**：Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US saw their plans snarled by a stormy Christmas Eve that delayed thousands of flights nationwide and caused hazardous road conditions. In the nort…
-- **标题**：[‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight](https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai)
-  - **记者名**：Associated Press | 2026-12-24T18:55:21+00:00
-  - **摘要**：Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperfo…
-- **标题**：[Judge tosses legal challenge to Trump’s planned Miami presidential library](https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami)
-  - **记者名**：Edward Helmore | 2026-12-24T15:06:36+00:00
-  - **摘要**：Win for president as Trump appointee tells plaintiffs ‘just because you dislike something doesn’t mean you can sue’ A lawsuit challenging Florida’s gift of land in downtown Miami for Donald Trump’s planned presidential library has been dismissed, with a federal judge writing that “just because you…
+- **标题**：[From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil](https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil)
+  - **记者名**：Josh Taylor Technology reporter | 2026-12-25T14:00:54+00:00
+  - **摘要**：Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a reputation globally of taking on big tech in 2026, after the introduction of the under 16s social m…
+- **标题**：[Mainland Australia experiences rare Christmas snow in midst of summer](https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer)
+  - **记者名**：Brendan Wood | 2026-12-25T08:50:57+00:00
+  - **摘要**：Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving east to the south of Aust…
+- **标题**：[Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms](https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb)
+  - **记者名**：Kat Wong | 2026-12-25T05:24:13+00:00
+  - **摘要**：NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australians gather around the table with their families for Christmas lunch, others are…
+- **标题**：[‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia](https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather)
+  - **记者名**：Ben Smee | 2026-12-25T04:15:30+00:00
+  - **摘要**：Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Millions of Australians have endured heavy rain, damaging winds and unseasonably chilly conditions on Christma…
+- **标题**：[Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes](https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations)
+  - **记者名**：Sam Jones and agencies | 2026-12-25T21:54:32+00:00
+  - **摘要**：First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls…
+- **标题**：[Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message](https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message)
+  - **记者名**：Angela Giuffrida and agencies | 2026-12-25T14:57:53+00:00
+  - **摘要**：Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo address…
+- **标题**：[Queen Camilla to miss Christmas Day church service as she recovers from flu](https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu)
+  - **记者名**：Press Association | 2026-12-25T10:51:45+00:00
+  - **摘要**：King Charles expected to lead other members ​of the royal family at traditional service in Sandringham The queen will miss this year’s Christmas Day church service with the royal family at Sandringham as she recovers from the flu, Buckingham Palace has said. Camilla was “greatly disappointed” to be…
+- **标题**：[New York governor extends moratorium on datacenters until end of 2027](https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters)
+  - **记者名**：Edward Helmore | 2026-12-25T20:12:36+00:00
+  - **摘要**：Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning ce…
